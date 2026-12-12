@@ -1,0 +1,1000 @@
+Food
+  Fruit [1] | fruits
+    Citrus [2] | citrus fruit
+      Lemon [1]
+        Meyer lemon [3] | meyer
+        Ponderosa lemon [5] | ponderosa
+      Lime [1]
+        Key lime [2] | mexican lime | keylime
+        Finger lime [5] | caviar lime | australian finger lime
+      Orange [1]
+        Navel orange [1] | navel
+        Hamlin orange [5] | hamlin
+      Grapefruit [1]
+        Ruby Red [3] | ruby red grapefruit | rio red
+        Oroblanco [5] | sweetie | oro blanco
+      Mandarin [2] | mandarin orange | mandarine
+        Clementine [1] | cutie | cuties | halo
+        Satsuma [3] | satsuma mandarin | mikan | unshiu
+        Dekopon [4] | sumo | sumo citrus | shiranui | hallabong
+      Kumquat [3] | cumquat
+      Yuzu [3]
+      Buddha's hand [5] | buddhas hand | fingered citron | budda's hand | buddha hand
+      Calamansi [4] | calamondin | kalamansi | philippine lime
+      Sweet lime [5] | mosambi | limetta | sweet lemon
+    Berry [2] | berries
+      Strawberry [1] | strawberries
+        Alpine strawberry [5] | fraise des bois | wild strawberry | woodland strawberry
+        White strawberry [5] | pineberry
+      Blueberry [1]
+        Wild blueberry [3] | lowbush blueberry
+        Rabbiteye blueberry [5] | rabbiteye
+      Raspberry [1] | rasberry | raspbery
+        Red raspberry [3]
+        Golden raspberry [4] | yellow raspberry
+      Blackberry [1]
+      Cranberry [2]
+      Goji berry [3] | goji | wolfberry
+      Lingonberry [4] | cowberry | partridgeberry
+      Jostaberry [5]
+    Stone fruit [2] | drupe | drupes
+      Peach [1]
+        Yellow peach [3]
+        Freestone peach [4] | freestone
+      Plum [1]
+        Damson [4] | damson plum
+        Mirabelle [4] | mirabelle plum
+      Cherry [1]
+        Rainier cherry [2] | rainier
+        Morello cherry [4] | morello
+      Apricot [2]
+      Nectarine [2]
+      Aprium [5]
+    Pome fruit [4] | pome | pomes
+      Apple [1]
+        Granny Smith [1] | granny smith apple
+        Honeycrisp [1] | honey crisp
+        Gala [1] | gala apple
+        Fuji [1] | fuji apple
+        Ambrosia [3] | ambrosia apple
+        Northern Spy [5]
+        Zestar [5]
+      Pear [1]
+        Bartlett [1] | bartlett pear | williams pear | williams
+        Bosc [2] | bosc pear
+        Asian pear [2] | nashi | nashi pear | apple pear | korean pear
+        Seckel [4] | seckel pear | sugar pear
+      Quince [3]
+      Medlar [5]
+    Tropical fruit [2] | tropical fruits
+      Mango [1]
+        Alphonso [3] | hapus | alphonso mango
+        Nam Dok Mai [5] | nam dok mai mango
+      Banana [1]
+        Cavendish [2] | cavendish banana
+        Burro banana [5] | burro
+      Pineapple [1] | ananas
+      Papaya [2] | pawpaw
+      Coconut [2]
+      Passion fruit [2] | passionfruit | maracuya | lilikoi | granadilla
+      Lychee [2] | litchi | lichee | lichi
+      Durian [3]
+      Dragon fruit [2] | pitaya | pitahaya | dragonfruit
+      Mangosteen [3]
+      Jackfruit [3]
+      Guava [2] | guayaba
+      Longan [4] | dragon eye
+      Sapodilla [5] | chikoo | chiku | naseberry
+      Wax apple [5] | rose apple | jambu | java apple
+    Melon [2] | melons
+      Watermelon [1]
+        Seedless watermelon [3]
+        Crimson Sweet [5]
+      Honeydew [1] | honeydew melon | honey dew
+      Horned melon [4] | kiwano | jelly melon
+      Cantaloupe [1] | muskmelon | rockmelon | cantelope | canteloupe
+      Yubari King [5] | yubari king melon | yubari melon
+    Grape [2] | grapes
+      Concord [2] | concord grape
+      Thompson Seedless [3] | sultana | thompson seedless grape
+      Autumn Royal [5]
+    Dried fruit [3] | dried fruits
+      Raisin [1]
+        Golden raisin [3] | golden sultana
+        Currant raisin [4] | zante currant | dried currant
+      Candied fruit [4] | glacé fruit | glace fruit | crystallized fruit
+    Fig [3]
+      Black Mission fig [3] | mission fig | black mission
+      Calimyrna fig [5] | calimyrna | smyrna fig
+    Pomegranate [3]
+    Persimmon [3]
+      Fuyu [3] | fuyu persimmon
+      American persimmon [5]
+    Avocado [3]
+      Hass [1] | hass avocado | haas
+      Lamb Hass [5] | lamb haas
+    Olive [4]
+      Kalamata [2] | kalamata olive | calamata
+      Gaeta olive [5] | gaeta
+    Pawpaw [5] | asimina | papaw fruit | indiana banana
+  Vegetable [1] | vegetables | veggie | veggies | veg
+    Leafy green [2] | greens | leafy greens | salad greens
+      Lettuce [1]
+        Romaine [1] | cos | cos lettuce | romaine lettuce
+        Celtuce [5] | stem lettuce | asparagus lettuce | wosun
+      Spinach [1]
+        Baby spinach [2]
+        Savoy spinach [4]
+      Kale [1]
+        Curly kale [2]
+        Redbor kale [5] | redbor
+      Arugula [2] | rocket | roquette | rucola | aragula
+      Swiss chard [2] | chard | silverbeet
+        Rainbow chard [3]
+      Watercress [3] | cress
+      Dandelion greens [4] | dandelion
+      Miner's lettuce [5] | miners lettuce | claytonia
+    Cruciferous vegetable [3] | cruciferous | crucifer | brassica | cole crop
+      Broccoli [1] | brocoli | brocolli
+        Broccolini [3] | baby broccoli | aspabroc
+        Purple sprouting broccoli [5] | sprouting broccoli
+      Cauliflower [1] | califlower | cauliflour
+        Romanesco [4] | romanesco broccoli | roman cauliflower
+      Cabbage [1]
+        Red cabbage [2] | purple cabbage
+        Napa cabbage [3] | chinese cabbage | wombok | nappa
+        Savoy cabbage [3] | savoy
+      Brussels sprouts [1] | brussel sprouts | brussel sprout | brussels sprout
+      Bok choy [2] | pak choi | bok choi | pak choy
+      Kohlrabi [4] | german turnip
+      Choy sum [5] | yu choy | cai xin
+    Root vegetable [2] | roots | root veg
+      Potato [1] | potatoes | spud | tater
+        Russet [1] | russet potato | idaho potato | russet burbank
+        Yukon Gold [2] | yukon | yukon gold potato
+        Vitelotte [5] | truffle potato
+      Sweet potato [1] | sweet potatoes
+        Japanese sweet potato [3] | satsumaimo | murasaki
+        Hannah sweet potato [5] | hannah
+      Carrot [1]
+        Paris Market carrot [5] | parisian carrot | round carrot
+        Baby carrot [2]
+      Beet [2] | beetroot | beets
+        Chioggia beet [4] | candy cane beet | candy stripe beet
+      Radish [2]
+        Daikon [3] | mooli | white radish | japanese radish
+        Watermelon radish [4] | red meat radish
+      Turnip [2]
+      Parsnip [2]
+      Cassava [3] | yuca | manioc | tapioca root | yucca
+      Jerusalem artichoke [4] | sunchoke | sunroot | topinambur
+      Ulluco [5] | olluco
+    Allium [3] | onion family | alliums
+      Onion [1] | onions
+        Yellow onion [1] | brown onion
+        Tropea onion [5] | cipolla di tropea
+      Garlic [1]
+        Black garlic [4]
+        Elephant garlic [4]
+      Shallot [2] | eschalot
+      Leek [2]
+      Scallion [2] | green onion | spring onion | salad onion
+      Ramp [4] | ramps | wild leek | ramson
+    Squash [2]
+      Summer squash [3]
+        Zucchini [1] | courgette | zuchini | zucchinni
+        Pattypan [3] | patty pan | scallop squash
+      Winter squash [3]
+        Butternut squash [1] | butternut
+        Acorn squash [2] | acorn
+        Banana squash [5]
+      Pumpkin [1]
+        Sugar pumpkin [3] | pie pumpkin | sugar pie pumpkin
+        Musquee de Provence [5] | fairytale pumpkin | musquée de provence
+    Cucumber [2] | cuke | cucumbers
+      English cucumber [3] | hothouse cucumber | seedless cucumber | telegraph cucumber
+      Armenian cucumber [5] | snake melon | yard long cucumber
+    Nightshade [4] | nightshades | solanaceae
+      Tomato [1] | tomatoe | tomatos
+        Cherry tomato [1]
+        Better Boy [4] | better boy tomato
+      Eggplant [1] | aubergine | brinjal | egg plant
+        Japanese eggplant [3] | nasu
+        Thai eggplant [4] | makheua
+      Bell pepper [1] | sweet pepper | capsicum | bell peppers
+      Chili pepper [1] | chile | chili | chilli | hot pepper | chile pepper
+        Jalapeño [1] | jalapeno | jalepeno | jalapino
+        Habanero [2] | habenero | habañero
+        Scotch bonnet [3]
+        Ghost pepper [3] | bhut jolokia | ghost chili
+        Carolina Reaper [3] | reaper
+        Shishito [3] | shishito pepper
+        Datil [5] | datil pepper
+        Chiltepin [5] | chiltepín | bird pepper
+      Tomatillo [3] | husk tomato | tomate verde
+    Mushroom [2] | mushrooms | shroom | fungi | fungus
+      Button mushroom [1] | white mushroom | champignon | white button
+      Shiitake [2] | shitake | shiitake mushroom
+      Morel [3] | morels | morchella
+      Chanterelle [3] | girolle | chanterelles
+      Porcini [3] | cep | king bolete | penny bun | boletus edulis
+      Cremini [2] | crimini | baby bella | brown mushroom | chestnut mushroom
+      Portobello [2] | portabella | portobella | portabello
+      Chicken of the woods [4] | sulphur shelf | chicken mushroom
+      Cauliflower mushroom [5] | sparassis
+    Seaweed [4] | sea vegetable | sea vegetables
+      Nori [2] | laver
+      Sea lettuce [5] | ulva | aonori
+    Asparagus [2] | sparrow grass
+      Green asparagus [2]
+      Purple asparagus [4]
+    Celery [2]
+    Artichoke [3] | globe artichoke | artichoke heart
+    Luffa [5] | loofah | ridge gourd | sponge gourd | silk squash
+  Legume [3] | legumes | pulse | pulses
+    Bean [1] | beans
+      Black bean [1] | turtle bean | frijoles negros
+      Kidney bean [1] | red kidney bean
+      Green bean [1] | string bean | snap bean
+        Haricot vert [3] | french bean | haricots verts | filet bean
+        Yardlong bean [4] | long bean | snake bean | asparagus bean | chinese long bean
+      Borlotti bean [3] | cranberry bean | roman bean | borlotti
+      Christmas lima [5] | christmas lima bean | chestnut lima
+    Lentil [2] | lentils
+      Red lentil [1] | masoor dal | red split lentil
+      Urad dal [4] | black gram | urad
+    Pea [1] | peas
+      Garden pea [1] | green pea | english pea | sweet pea
+      Marrowfat pea [4] | marrowfat | mushy peas
+    Chickpea [1] | garbanzo | garbanzo bean | chick pea | chana | ceci
+      Kabuli chickpea [4] | kabuli
+      Desi chickpea [4] | desi chana | kala chana | bengal gram
+    Peanut [2] | groundnut | goober | monkey nut
+      Virginia peanut [4] | virginia
+      Valencia peanut [5]
+  Nut [2] | nuts | tree nut
+    Almond [1]
+      Marcona almond [3] | marcona
+      Bitter almond [5]
+    Walnut [1]
+      English walnut [3] | persian walnut | california walnut
+      Black walnut [3]
+    Pecan [1]
+    Cashew [1]
+    Pistachio [1] | pistacio | pistashio
+    Hazelnut [2] | filbert | cobnut
+    Macadamia [2] | macadamia nut | macadamian | queensland nut
+    Pine nut [3] | pignoli | pinon | piñon | pignolia
+    Baru nut [5] | baru
+  Seed [3] | seeds
+    Sunflower seed [1] | sunflower seeds
+    Sesame seed [2] | sesame | benne
+      Black sesame [3]
+      White sesame [3]
+    Basil seed [5] | sabja | tukmaria | sweet basil seed
+  Grain [2] | grains | cereal grain | cereal
+    Rice [1]
+      Basmati [1] | basmati rice
+      Jasmine rice [1] | jasmine | thai fragrant rice | hom mali
+      Brown rice [1]
+      Matta rice [5] | rosematta | kerala red rice
+    Wheat [1]
+      Durum wheat [3] | durum
+      Freekeh [4] | frikeh | farik
+    Corn [1] | maize
+      Sweet corn [1] | corn on the cob
+        Silver Queen [4] | silver queen corn
+        Peaches and cream corn [5] | bicolor corn
+      Flour corn [5] | soft corn
+    Barley [2]
+      Pearl barley [3] | pearled barley
+      Hulled barley [4]
+    Oat [1] | oats
+      Rolled oats [2] | old-fashioned oats | old fashioned oats | oat flakes
+      Scottish oats [5] | scotch oats
+    Rye [2]
+    Quinoa [2] | keen-wah | kinoa
+      White quinoa [3]
+      Black quinoa [4]
+    Millet [3]
+      Pearl millet [4] | bajra
+      Proso millet [5]
+    Job's tears [5] | jobs tears | hato mugi | coix
+  Bread [1] | breads
+    Sourdough [1] | sourdough bread
+    White bread [1] | sandwich bread | sliced bread
+    Whole wheat bread [1] | wholemeal bread | brown bread | whole grain bread
+    Baguette [1] | french bread | french stick
+    Bagel [2]
+      Everything bagel [2]
+      Bialy [5]
+    Rye bread [2] | rye
+      Pumpernickel [2]
+      Vollkornbrot [5] | volkornbrot
+    Flatbread [2] | flat bread
+      Pita [1] | pitta | pita bread
+      Naan [1] | nan | naan bread
+      Tortilla [1]
+        Flour tortilla [2]
+        Corn tortilla [2]
+      Bhatura [4] | bhature
+      Pane carasau [5] | carta da musica
+    Bread roll [2] | roll | rolls | bun
+      Dinner roll [1] | parker house roll | parkerhouse
+      Hamburger bun [1] | burger bun
+    Quick bread [3] | quickbread
+      Cornbread [1] | corn bread
+      Damper [5]
+    Boule [4]
+    Zopf [5] | butterzopf
+  Pasta [1]
+    Long pasta [3]
+      Spaghetti [1] | spagetti | spaghetti noodles
+      Linguine [1] | linguini
+      Fettuccine [1] | fettucine | fettuccini
+      Lagane [5]
+    Short pasta [3]
+      Penne [1] | penne rigate
+      Rigatoni [1]
+      Fusilli [1]
+      Farfalle [1] | bow tie | bowtie pasta | butterfly pasta
+      Cavatelli [4]
+      Sagne [5] | sagne torte
+    Soup pasta [4] | pastina
+      Orzo [2] | risoni
+      Anelli [5] | anelletti
+    Stuffed pasta [3] | filled pasta
+      Ravioli [1]
+      Tortellini [1]
+      Fagottini [5] | sacchetti
+    Lasagna [1] | lasagne
+    Gnocchi [2] | nyoki | nokki
+      Potato gnocchi [2]
+      Gnudi [5] | malfatti
+  Noodle [2] | noodles | asian noodles
+    Ramen [1]
+      Tonkotsu [2] | tonkotsu ramen | pork bone ramen
+      Hakata ramen [5]
+    Udon [1]
+      Sanuki udon [5]
+      Kitsune udon [4]
+    Soba [2] | buckwheat noodle
+      Zaru soba [4] | mori soba
+      Yakisoba [3] | yaki soba
+    Somen [3] | sōmen
+    Rice noodle [2] | rice noodles
+      Rice vermicelli [2] | bun | bún | mai fun | bee hoon
+      Khanom jeen [5] | kanom jeen
+    Egg noodle [2] | egg noodles
+      Lo mein [2]
+      Mee pok [5]
+    Glass noodle [3] | cellophane noodle | bean thread | mung bean noodle | fensi
+      Dangmyeon [4] | sweet potato noodle | japchae noodle
+    Kalguksu [5]
+    Pad thai [2] | phad thai
+  Dumpling [2] | dumplings
+    Gyoza [1] | potsticker | pot sticker
+    Wonton [1] | wantan | won ton | huntun
+    Pierogi [1] | pierogies | perogies | perogy | pirogi | pierógi
+    Varenyky [4] | vareniki
+    Knödel [4] | knoedel | kloesse | klöße | german dumpling
+      Semmelknödel [5] | bread dumpling
+      Germknödel [5]
+    Kopytka [5]
+  Meat [1] | meats
+    Beef [1]
+      Steak [1] | steaks
+        Ribeye [1] | rib eye | rib-eye | scotch fillet | delmonico
+        Sirloin [1] | top sirloin
+        Filet mignon [1] | tenderloin | beef tenderloin | fillet steak | eye fillet
+        Spider steak [5] | oyster steak
+      Ground beef [1] | minced beef | mince | hamburger meat
+      Round [4] | eye of round | top round | bottom round | silverside | topside
+    Pork [1]
+      Bacon [1]
+        Canadian bacon [2] | peameal bacon | cottage bacon
+        Jowl bacon [5] | hog jowl
+      Ham [1]
+        Prosciutto [1] | prosciutto di parma | parma ham | proscuitto | prosciutto crudo
+        Culatello [5]
+      Iberico pork [4] | iberico secreto | secreto
+    Lamb [2]
+      Lamb chop [1] | lamb chops | lamb cutlet
+      Hogget [5]
+    Goat [3] | goat meat | chevon | cabrito
+    Poultry [2] | fowl
+      Chicken [1]
+        Chicken breast [1] | breast
+        Chicken thigh [1] | thigh
+        Silkie chicken [5] | silkie | black chicken | wu gu ji
+      Turkey [1]
+        Heritage turkey [4] | bourbon red | narragansett
+        Turkey breast [2]
+    Game meat [3] | game | wild game
+      Venison [1] | deer | deer meat
+      Bison [2] | buffalo
+      Turtle [5] | turtle meat
+    Offal [3] | organ meat | variety meat | organ meats
+      Liver [1] | chicken liver | beef liver | calf liver
+      Foie gras [2]
+    Sausage [2] | sausages | banger
+      Bratwurst [1] | brat | brats
+      Chorizo [2]
+        Spanish chorizo [3] | chorizo español
+        Mexican chorizo [3]
+      Italian sausage [1]
+        Sweet Italian sausage [3] | mild italian
+        Luganega [5] | luganiga
+      Hot dog [1] | frankfurter | wiener | frank | weiner | weenie
+      Merguez [3]
+      Chipolata [4]
+      Landjäger [5] | landjaeger
+    Cured meat [3] | charcuterie | cold cuts
+      Jerky [1] | beef jerky
+      Pastırma [5] | basturma | pastirma
+  Seafood [1] | sea food
+    Fish [1]
+      Salmon [1]
+        Atlantic salmon [2]
+        Chum salmon [4] | keta | dog salmon
+      Tuna [1]
+        Bluefin tuna [2] | bluefin | hon maguro | maguro
+        Bigeye tuna [4] | bigeye
+      Cod [1]
+        Atlantic cod [2]
+        Salt cod [3] | bacalao | bacalhau | baccalà | baccala
+      Halibut [2]
+      Tilapia [1]
+      Trout [2]
+        Rainbow trout [2]
+        Brown trout [4]
+      Sole [3] | dover sole | lemon sole
+      Sardine [2] | pilchard | sardines
+      Mackerel [2]
+        Atlantic mackerel [3]
+        Saba [4] | japanese mackerel | chub mackerel
+      Carp [4]
+      Wahoo [5] | ono
+      Milkfish [5] | bangus
+      Pomfret [5]
+    Shellfish [2]
+      Shrimp [1] | prawn | prawns | shrimps
+        Tiger shrimp [3] | tiger prawn | black tiger
+        Mantis shrimp [5]
+      Lobster [1]
+        Maine lobster [2] | american lobster
+        Slipper lobster [5] | moreton bay bug | bay bug
+      Crab [1]
+        Blue crab [2] | maryland blue crab
+        Dungeness crab [2] | dungeness
+        Peekytoe crab [5] | peekytoe | rock crab
+      Gooseneck barnacle [5] | percebes | goose barnacle
+    Sea urchin [4] | uni
+    Jellyfish [5]
+    Roe [3] | fish eggs
+      Caviar [1]
+        Beluga caviar [2] | beluga
+        Kaluga [5]
+      Bottarga [5] | botargo | mullet roe
+  Dairy [1] | dairy product
+    Cheese [1] | cheeses
+      Cheddar [1] | chedder
+        Sharp cheddar [2] | mature cheddar | extra sharp
+        Clothbound cheddar [5] | cloth-bound cheddar | montgomery's cheddar
+      Brie [1]
+      Feta [1] | fetta
+      Goat cheese [2] | chèvre | chevre | goats cheese
+        Crottin de Chavignol [5] | crottin
+        Humboldt Fog [4]
+      Mozzarella [1] | mozarella | mozzerella | mozzarela
+        Fresh mozzarella [2] | fior di latte
+        Buffalo mozzarella [3] | mozzarella di bufala | bufala
+        Ciliegine [5]
+      Swiss cheese [1] | swiss
+      American cheese [1] | american | processed cheese | kraft singles
+      Monterey Jack [2] | jack cheese | monterey
+        Pepper jack [2] | pepperjack
+        Dry Jack [5]
+      Havarti [3]
+      Halloumi [3] | haloumi | hellim
+      Blue cheese [2] | bleu cheese | blue
+        Roquefort [2]
+        Gorgonzola [1] | gorgonzola dolce | gorgonzola piccante
+        Stilton [2]
+        Danish blue [3] | danablu
+        Fourme d'Ambert [5] | fourme dambert
+        Picón [5] | picon bejes-tresviso
+      Hard cheese [3] | aged cheese
+        Parmesan [1] | parmigiano reggiano | parmigiano | parmesean | parmigiano-reggiano | parm
+        Pecorino [2]
+          Pecorino Romano [2] | romano
+          Pecorino Siciliano [5]
+        Asiago [2]
+        Manchego [2]
+        Gruyère [2] | gruyere
+        Piave [5]
+        Cantal [5]
+        Montasio [5]
+        Cotija [3] | queso cotija
+    Milk [1]
+      Whole milk [1] | full cream milk | full-fat milk
+      Skim milk [1] | skimmed milk | nonfat milk | fat-free milk
+      2% milk [2] | two percent milk | reduced-fat milk | semi-skimmed
+      Buttermilk [2]
+      Buffalo milk [4] | water buffalo milk
+      Condensed milk [3] | sweetened condensed milk
+    Yogurt [1] | yoghurt | yogourt | yoghourt
+      Greek yogurt [1] | greek yoghurt | strained yogurt
+      Skyr [3] | icelandic yogurt
+      Matsoni [5] | matzoon
+    Butter [1]
+      Salted butter [2]
+      Unsalted butter [2] | sweet butter
+      Smen [5] | smen butter
+    Cream [2]
+      Heavy cream [1] | double cream | heavy whipping cream
+      Whipping cream [2]
+      Sour cream [1] | soured cream
+      Crème fraîche [3] | creme fraiche
+      Kaymak [5] | kaimaki | qashta | ashta
+    Kefir [3] | kephir | milk kefir
+  Egg [2] | eggs
+    Chicken egg [1]
+    Duck egg [2]
+    Ajitama [5] | ramen egg | ajitsuke tamago | soy egg
+    Egg dish [3] | egg dishes
+      Omelette [1] | omelet
+        Frittata [2]
+        Kuku [5] | kuku sabzi
+      Scrambled eggs [1] | scrambled
+      Fried egg [1]
+        Sunny side up [1] | sunny-side up
+        Basted egg [5]
+      Çılbır [5] | cilbir | turkish eggs
+  Dessert [1] | desserts
+    Cake [1] | cakes
+      Chocolate cake [1]
+        Devil's food cake [3] | devils food
+        Mississippi mud cake [4] | mud cake
+      Cheesecake [1]
+        New York cheesecake [2] | new york style cheesecake
+        Käsekuchen [5] | kasekuchen
+      Sponge cake [2]
+        Angel food cake [2] | angel cake
+        Castella [4] | kasutera
+      Carrot cake [1]
+      Red velvet cake [1] | red velvet
+      Baumkuchen [5] | tree cake
+      Pandan cake [5] | pandan chiffon
+    Cookie [1] | biscuit | cookies | biscuits
+      Chocolate chip cookie [1] | choc chip | toll house
+      Oatmeal raisin cookie [2] | oatmeal cookie
+      Sugar cookie [1]
+      Snickerdoodle [2]
+      Linzer cookie [4] | linzer
+      Thumbprint cookie [3] | thumbprint
+      Springerle [5]
+      Custard cream [4]
+      Oreo [1] | oreos
+      Chrusciki [5] | angel wings | faworki
+    Bar cookie [3] | bars | traybake
+      Brownie [1] | brownies
+      Date square [5] | matrimonial cake
+    Tiramisu [2] | tiramisù
+    Ice cream [1] | icecream
+      Vanilla [1]
+      Chocolate ice cream [1]
+      Strawberry ice cream [1]
+      Rum raisin [4]
+      Stracciatella gelato [5]
+    Frozen dessert [3]
+      Gelato [2]
+      Sorbet [2] | sorbetto
+      Sundae [2]
+        Banana split [2]
+        Hot fudge sundae [2]
+      Choc ice [5] | eskimo pie
+    Pudding [2] | custard
+      Rice pudding [2]
+        Kheer [3] | payasam | payesh
+        Risalamande [5]
+      Bread pudding [2]
+      Crème brûlée [2] | creme brulee
+      Junket [5]
+    Fruit dessert [3]
+      Cobbler [1] | peach cobbler
+      Crisp [2] | apple crisp
+      Crumble [2] | apple crumble
+      Summer pudding [5]
+    Indian sweet [4] | mithai | indian dessert
+      Gulab jamun [2] | gulab jamon
+      Jalebi [2] | jilapi | zalabia
+      Chikki [5]
+    Wagashi [5] | japanese sweet | japanese confection
+      Mochi [1] | mochi cake
+        Daifuku [3] | ichigo daifuku
+        Kusa mochi [5] | yomogi mochi
+      Nerikiri [5]
+    Brigadeiro [4] | brigadeiros
+    Doughnut [1] | donut | donuts | doughnuts
+      Glazed doughnut [1] | glazed
+      Jelly doughnut [2] | jelly donut | jam doughnut | berliner | bismarck
+      Boston cream doughnut [2] | boston cream
+      Krapfen [5]
+  Pastry [2] | pastries
+    Viennoiserie [5]
+      Croissant [1] | crossiant | croisant
+      Morning bun [4]
+    Choux pastry [4] | choux | pâte à choux | pate a choux
+      Éclair [1] | eclair
+      Saint-Honoré [5] | gâteau st honoré | st honore cake
+    Puff pastry [3]
+      Mille-feuille [3] | napoleon | mille feuille | vanilla slice | custard slice
+      Jesuite [5]
+    Tart [2] | tarts
+      Fruit tart [2]
+      Tarte Tatin [3] | tatin
+      Lemon tart [2] | tarte au citron
+      Pastiera [5] | pastiera napoletana
+    Strudel [2] | apple strudel | apfelstrudel
+    Turnover [2] | apple turnover
+    Empanada [2] | empanadas | empanadilla
+    Bourekas [5] | burekas
+  Pie [2] | pies
+    Sweet pie [4] | dessert pie | fruit pie
+      Apple pie [1]
+        Dutch apple pie [3] | apple crumb pie
+      Pumpkin pie [1]
+      Pecan pie [1]
+      Cherry pie [1]
+      French silk pie [3] | chocolate cream pie
+      Grasshopper pie [5]
+      Huckleberry pie [5]
+    Savory pie [4] | savoury pie | meat pie
+      Pot pie [1] | chicken pot pie | potpie
+      Shepherd's pie [1] | shepherds pie | cottage pie
+      Australian meat pie [3] | aussie meat pie | four'n twenty
+      Stargazy pie [5]
+  Pizza [1] | pizzas | pizza pie | za
+    Margherita [1] | margarita pizza | margherita pizza
+    Pepperoni pizza [1] | pepperoni
+    Cheese pizza [1] | plain pizza
+    Hawaiian pizza [2] | hawaiian | ham and pineapple
+    Neapolitan pizza [2] | neapolitan | pizza napoletana | napoli
+    New York-style pizza [2] | new york pizza | ny style | ny pizza
+    Chicago deep-dish [2] | deep dish | chicago pizza | deep-dish pizza
+    Quattro stagioni [4] | four seasons pizza
+    St. Louis-style pizza [5] | st louis pizza | st. louis style
+    Pizza al padellino [5] | tegamino
+  Sandwich [1] | sandwiches | sammich | sarnie
+    BLT [1] | bacon lettuce and tomato
+    Club sandwich [2] | club | clubhouse
+    Grilled cheese [1] | cheese toastie | toastie | grilled cheese sandwich
+    Reuben [2] | reuben sandwich
+    Cuban sandwich [2] | cubano | cuban
+    Philly cheesesteak [1] | cheesesteak | philly cheese steak | philly
+    Croque monsieur [3]
+      Croque madame [4]
+    Lobster roll [3]
+    Torta [3] | mexican torta
+      Torta ahogada [5]
+      Pambazo [5]
+    Panini [2] | panino | panini sandwich
+    Pan bagnat [5]
+    Bacon butty [4] | bacon sarnie | bacon sandwich | bacon roll
+    Francesinha [5]
+    Peanut butter and jelly [1] | pb&j | pbj | pb and j | peanut butter and jam
+    Mitraillette [5]
+    Döner kebab [2] | doner | donair | doner kebab
+    Bunny chow [5]
+  Burger [1] | hamburger | burgers
+    Cheeseburger [1]
+    Bacon cheeseburger [2] | bacon burger
+    Smash burger [2] | smashburger | smashed burger
+    Veggie burger [2] | vegetarian burger | garden burger
+  Taco [2] | tacos
+    Al pastor [2] | tacos al pastor | pastor
+    Carnitas [2]
+    Carne asada [2] | asada
+    Birria [2] | birria taco | quesabirria
+    Fish taco [2] | baja fish taco | taco de pescado
+    Tripas [4] | taco de tripas
+    Tacos de canasta [5] | basket taco | tacos sudados
+    Sesos taco [5]
+  Sushi [2] | sushis | susi
+    Nigiri [2] | nigirizushi
+    Maki [2] | maki roll | makizushi | sushi roll | roll
+      California roll [1] | cali roll
+      Spicy tuna roll [2]
+      Philadelphia roll [2] | philly roll
+      Natto maki [5] | natto roll
+    Oshizushi [5] | pressed sushi | hakozushi
+      Battera [5]
+    Kakinoha sushi [5] | kakinoha
+  Salad [1] | salads
+    Caesar salad [1] | caesar | ceasar salad
+    Greek salad [1] | horiatiki | village salad
+    Cobb salad [2] | cobb
+    Garden salad [1] | green salad | side salad | house salad | tossed salad
+    Potato salad [1]
+    Coleslaw [1] | slaw | cole slaw
+    Chicken salad [2]
+      Coronation chicken [5]
+      Chinese chicken salad [4]
+    Shuba [5] | herring under a fur coat | dressed herring
+  Soup [1] | soups
+    Chicken noodle soup [1] | chicken soup
+    Tomato soup [1]
+    Minestrone [2]
+    French onion soup [2] | onion soup | soupe à l'oignon
+    Chowder [2]
+      Clam chowder [1]
+        New England clam chowder [2] | white clam chowder | boston clam chowder
+        Rhode Island clam chowder [5] | clear clam chowder
+      Cullen skink [5]
+    Bisque [3]
+      Lobster bisque [1]
+      Butternut squash bisque [4]
+    Cold soup [4] | chilled soup
+      Gazpacho [1]
+      Naengguk [5]
+    Borscht [2] | borsch | borshch | barszcz
+    Pho [2] | phở | pho bo | pho ga
+    Miso soup [2]
+    Laksa [3]
+      Curry laksa [4]
+      Sarawak laksa [5]
+    Shchi [5] | cabbage soup
+    Caldo de res [4] | beef soup
+    Mohinga [5]
+  Curry [2] | curries
+    Indian curry [3]
+      Butter chicken [1] | murgh makhani | chicken makhani
+      Chicken tikka masala [1] | tikka masala | ctm
+      Korma [2] | chicken korma | qorma
+      Vindaloo [2] | vindalho
+      Paneer butter masala [3] | paneer makhani
+      Goan fish curry [4] | fish curry
+      Avial [5] | aviyal
+    Thai curry [3]
+      Green curry [1] | gaeng keow wan | kaeng khiao wan | thai green curry
+      Kaeng hang le [5] | hung lay curry
+    Japanese curry [2] | kare raisu | curry rice
+      Katsu curry [2] | katsukare
+    Kari ayam [5] | malaysian chicken curry
+  Breakfast food [2] | breakfast
+    Pancake [1] | pancakes | hotcake | flapjack | griddle cake
+      Buttermilk pancake [1]
+      Crêpe [2] | crepe | crepes
+      Apam balik [5] | martabak manis | peanut pancake
+      Galette [4] | buckwheat crêpe | galette bretonne
+    Waffle [1] | waffles | wafel
+      Belgian waffle [1]
+      Scandinavian heart waffle [5] | vafler | heart waffle
+    French toast [1] | eggy bread | pain perdu
+      Stuffed French toast [3]
+      Hong Kong French toast [5] | sai do si
+    Cereal [1] | breakfast cereal
+      Corn flakes [1] | cornflakes
+      Cheerios [1]
+      Froot Loops [1] | fruit loops
+      Frosted Flakes [1] | frosties
+      Muesli [3] | bircher muesli
+    Hash brown [2] | hash browns | hashbrown | rosti | rösti
+    Pork roll [5] | taylor ham
+  Fried food [3] | fried foods
+    French fries [1] | fries | chips | french fry | pommes frites | frites
+      Curly fries [2] | curly fry
+      Waffle fries [2] | waffle fry
+      Salt and pepper chips [5]
+    Fried chicken [1]
+      Chicken tender [1] | chicken strips | chicken fingers | tenders
+      Chicken nugget [1] | nuggets | mcnuggets
+    Onion rings [1] | onion ring
+    Mozzarella sticks [2] | mozz sticks | cheese sticks
+    Tater tots [2] | tots | potato gems | potato puffs
+    Fritter [3] | fritters
+      Corn fritter [3]
+      Bacalaitos [5]
+    Crab rangoon [3] | cheese wonton
+    Fried ravioli [5] | toasted ravioli
+  Sauce [2] | sauces
+    Pasta sauce [3] | spaghetti sauce | red sauce
+      Marinara [1] | marinara sauce
+      Pesto [1]
+        Pesto alla genovese [2] | basil pesto | genovese pesto
+        Pistou [5]
+      Gricia [5] | alla gricia
+    Mother sauce [4] | french mother sauce | mother sauces
+      Béchamel [1] | bechamel | white sauce | besciamella
+        Mornay [3] | mornay sauce
+        Nantua [5]
+      Espagnole [3] | brown sauce
+        Demi-glace [2] | demi glace
+        Sauce Robert [5]
+    Barbecue sauce [2] | bbq sauce | barbeque sauce
+      Kansas City barbecue sauce [3] | kansas city | kc bbq sauce
+      Lexington dip [5] | piedmont sauce | western carolina
+    Hot sauce [2] | hot sauces | chili sauce | pepper sauce
+      Sriracha [1] | rooster sauce
+      Tabasco [1]
+      Frank's RedHot [2] | franks red hot | franks
+      Datil pepper sauce [5]
+    Soy sauce [2] | soya sauce
+      Light soy sauce [3]
+      White soy sauce [5] | shiro shoyu
+    Gravy [2]
+      Brown gravy [2] | beef gravy
+      Chocolate gravy [5]
+    Hoisin [2] | hoisin sauce
+    Oyster sauce [2]
+    Fish sauce [2] | nam pla | nuoc mam | nước mắm | patis
+    Teriyaki [2] | teriyaki sauce
+    Sweet chili sauce [2] | sweet chilli | thai sweet chili
+    Black bean sauce [3] | douchi sauce
+    Piccata [4]
+    Eel sauce [3] | unagi sauce | nitsume
+    Tkemali [5]
+  Condiment [2] | condiments
+    Ketchup [1] | catsup | tomato ketchup | ketsup
+      Banana ketchup [5] | banana sauce
+      Mushroom ketchup [5]
+    Mustard [1]
+      Yellow mustard [1] | american mustard | ballpark mustard
+      Karashi [5] | japanese mustard
+    Mayonnaise [1] | mayo | mayonaise | mayonnaisse
+      Kewpie mayo [3] | japanese mayo | kewpie
+      Duke's [4] | dukes mayo
+    Relish [2]
+      Sweet pickle relish [2] | sweet relish | pickle relish
+      Chicago relish [5] | neon relish
+    Pickle [2] | pickles
+      Dill pickle [1] | dill
+      Pickled watermelon rind [5]
+    Chutney [3] | chutneys
+      Mango chutney [2]
+      Major Grey's chutney [5] | major grey
+    Vinegar [2]
+      Balsamic vinegar [1] | balsamic | aceto balsamico
+      Ume vinegar [5] | umezu
+    Salad dressing [2] | dressing | dressings
+      Ranch [1] | ranch dressing
+      Maple dijon [5]
+    Horseradish sauce [3] | prepared horseradish | creamed horseradish
+    Miso [3] | miso paste
+      White miso [3] | shiro miso
+      Barley miso [5] | mugi miso
+    Gomasio [5] | gomashio | sesame salt
+    Honey [2]
+      Clover honey [2]
+      Sidr honey [5]
+    Syrup [3] | syrups
+      Maple syrup [1]
+      Brown rice syrup [5] | rice malt syrup
+    Jam [2] | jelly | preserves | jams
+      Strawberry jam [1]
+      Grape jelly [1]
+      Mayhaw jelly [5]
+    Spread [3] | sweet spread
+      Peanut butter [1]
+        Creamy peanut butter [2] | smooth peanut butter
+        Natural peanut butter [3]
+      Walnut butter [5]
+  Oil [3] | cooking oil | oils
+    Olive oil [1] | extra virgin olive oil | evoo
+    Vegetable oil [1]
+    Canola oil [2] | rapeseed oil
+    Hazelnut oil [5]
+  Seasoning [3] | seasonings
+    Herb [2] | herbs
+      Basil [1]
+        Sweet basil [2] | genovese basil
+        African blue basil [5]
+      Parsley [1]
+        Flat-leaf parsley [2] | italian parsley | flat leaf parsley
+        Curly parsley [2]
+      Cilantro [1] | coriander leaf | coriander | fresh coriander | chinese parsley
+      Mint [1]
+        Peppermint [2]
+        Water mint [5]
+      Kaffir lime leaf [4] | makrut lime leaf | lime leaf
+    Spice [2] | spices
+      Black pepper [1] | pepper | peppercorn
+        Tellicherry pepper [5] | tellicherry
+        Kampot pepper [5]
+      Cinnamon [1]
+        Ceylon cinnamon [3] | true cinnamon
+        Cassia [3] | chinese cinnamon | saigon cinnamon | korintje
+      Cumin [1] | jeera | comino
+        Black cumin [5] | shahi jeera | kala jeera
+      Paprika [1]
+        Smoked paprika [2] | pimentón | pimenton | pimentón de la vera
+        Hot paprika [3]
+      Ginger [1] | ground ginger | fresh ginger
+      Coriander seed [3] | ground coriander
+      Gochugaru [4] | korean chili flakes
+      Espelette pepper [5] | piment d'espelette
+      Tonka bean [5] | tonka
+    Spice blend [3] | spice mix | seasoning blend | masala
+      Garam masala [2]
+      Curry powder [2]
+      Chinese five-spice [2] | five spice | five-spice powder | wu xiang fen
+      Ichimi togarashi [5] | ichimi
+      Cajun seasoning [2] | cajun spice | creole seasoning
+      Pumpkin pie spice [2] | pumpkin spice
+      Tandoori masala [3]
+      Fines herbes [5]
+    Salt [2] | salts
+      Table salt [1] | iodized salt
+      Sea salt [1]
+      Persian blue salt [5]
+    MSG [4] | monosodium glutamate | ajinomoto | accent
+  Snack [2] | snacks | snack food
+    Chips [1] | crisps | potato chips
+      Potato chip [1] | crisp | potato crisp
+        Kettle chips [2] | kettle cooked | kettle-cooked chips
+        Honey butter chips [5]
+      Tortilla chip [1] | nacho chips | totopos
+        Doritos [1]
+        Blue corn chips [4]
+    Popcorn [1] | pop corn
+      Butter popcorn [1] | movie theater popcorn | buttered popcorn
+      Furikake popcorn [5] | hurricane popcorn
+    Pretzel [1] | pretzels
+      Soft pretzel [1] | bavarian pretzel | brezel | brezn
+      Philly pretzel [4] | philadelphia soft pretzel
+    Cracker [1] | crackers
+      Saltine [1] | soda cracker | saltines | premium crackers
+      Graham cracker [1] | graham
+      Ritz [1] | ritz cracker | butter cracker
+    Trail mix [2] | gorp | scroggin | student food | studentenfutter
+    Cheese puff [2] | cheetos | cheese doodle | cheese curls | cheezies | wotsits
+    Bhujia [4] | aloo bhujia | sev
+    Chaat [3]
+      Pani puri [3] | golgappa | puchka | gol gappa
+      Jhalmuri [5]
+  Candy [2] | sweets | confectionery | lolly | lollies | candies
+    Chocolate [1]
+      Gianduja [4] | gianduia | gianduiotto
+      Chocolate bar [1] | candy bar
+        Snickers [1]
+        Kit Kat [1] | kitkat
+        Reese's [1] | reeses | reese's peanut butter cup | peanut butter cup
+        Big Turk [5]
+    Hard candy [2] | boiled sweet | boiled sweets
+      Lollipop [1] | sucker | lolly | dum dums | tootsie pop
+      Candy cane [1]
+      Pear drops [5]
+    Gummy candy [2] | gummies | gummy | jelly sweets | gummi
+      Gummy bear [1] | gummi bear | gummy bears | haribo
+      Gummy worm [1] | gummi worm | sour worms
+      Sour Patch Kids [1] | sour patch
+      Jelly bean [1] | jellybean | jelly beans | jelly belly
+      Hi-Chew [3] | hichew
+    Licorice [2] | liquorice | licorice candy
+      Black licorice [2]
+      Panda licorice [5]
+    Caramel [2] | caramels
+      Sea salt caramel [3]
+    Toffee [2]
+      English toffee [3]
+      Treacle toffee [5] | bonfire toffee
+    Fudge [2]
+      Chocolate fudge [2]
+      Tablet [5] | scottish tablet
+    Nougat [3]
+      Torrone [4]
+      Gaz [5] | persian nougat
+    Cotton candy [1] | candy floss | fairy floss | candyfloss
+    Brittle [3]
+      Peanut brittle [2]
+      Pecan brittle [4]
+    Chewing gum [2] | gum | bubblegum | bubble gum
+      Bubble gum [1] | bubblegum | hubba bubba | bazooka
+    Mint [3] | mints | breath mint
+      Tic Tac [1] | tic tacs
+      Mint Imperials [5] | imperials
+    Candied nuts [3]
+      Candied pecans [3] | glazed pecans
+      Burnt almonds [5] | gebrannte mandeln | caramelized almonds
+    Churchkhela [5] | georgian snickers

@@ -1,0 +1,1243 @@
+Clothing
+  Shirt [1]
+    T-shirt [1] | tshirt | tee | tee shirt | t shirt
+      V-neck t-shirt [3] | v-neck | vneck | v neck | v-neck tee
+      Crew neck t-shirt [3] | crew neck tee | crewneck tee
+      Graphic tee [3] | graphic t-shirt
+      Pocket tee [4] | pocket t-shirt
+      Ringer tee [5] | ringer t-shirt
+      Raglan shirt [4] | raglan | baseball tee
+      Henley [3] | henley shirt
+      Long-sleeve t-shirt [2] | long sleeve tee | longsleeve | long sleeve shirt
+      Oversized t-shirt [3] | oversized tee
+      Baby tee [4] | baby t-shirt
+      Tie-dye shirt [3] | tie dye shirt | tie-dye tee
+    Dress shirt [2] | button-down | button down | button-up | button up shirt | button-down shirt
+      Oxford shirt [3] | oxford cloth shirt | OCBD
+      Tuxedo shirt [4] | wing collar shirt | wingtip collar shirt
+      French cuff shirt [4] | double cuff shirt
+      Spread collar shirt [5] | cutaway collar shirt
+      Band collar shirt [5] | mandarin collar shirt | grandad collar shirt | collarless shirt
+    Polo shirt [1] | polo | golf shirt | tennis shirt
+      Rugby shirt [3] | rugby jersey | rugby top
+      Long-sleeve polo [4] | long sleeve polo
+    Flannel shirt [2] | flannel | plaid shirt | lumberjack shirt
+    Hawaiian shirt [2] | aloha shirt
+    Camp shirt [4] | camp collar shirt | cuban collar shirt
+    Bowling shirt [4]
+    Western shirt [3] | cowboy shirt | pearl snap shirt | snap shirt
+    Chambray shirt [4] | chambray
+    Denim shirt [3] | jean shirt
+    Guayabera [4] | mexican wedding shirt | guayabera shirt
+    Poet shirt [4] | pirate shirt | poet's shirt
+    Overshirt [4] | shacket | shirt jacket
+    Linen shirt [3]
+    Work shirt [3] | workshirt
+    Jersey [2]
+      Football jersey [2]
+      Basketball jersey [2]
+      Hockey jersey [3] | hockey sweater
+      Soccer jersey [2] | football shirt | soccer shirt
+      Baseball jersey [3]
+      Cycling jersey [4]
+  Top [2] | tops
+    Blouse [1]
+      Peasant blouse [3] | peasant top | boho blouse
+      Wrap blouse [3] | wrap top
+      Pussy-bow blouse [4] | pussy bow blouse | bow blouse | tie-neck blouse
+      Ruffled blouse [3] | ruffle blouse
+      Sailor blouse [5] | middy blouse | middy
+      Silk blouse [3]
+      Shell top [4] | shell blouse
+    Tank top [1] | tank | singlet | vest top | a-shirt | sleeveless shirt
+      Racerback tank [3] | racerback
+      Muscle tank [3] | muscle shirt | muscle tee
+      Ribbed tank [3] | ribbed tank top
+      Stringer [4] | stringer tank
+    Camisole [2] | cami | spaghetti strap top
+    Crop top [1] | cropped top | croptop | belly shirt | midriff top
+      Cropped tee [3] | crop tee
+      Cropped tank [3] | crop tank
+    Tube top [2] | boob tube | bandeau | bandeau top
+    Halter top [2] | halter | halterneck
+    Off-the-shoulder top [2] | off shoulder top | bardot top
+    Cold-shoulder top [3] | cold shoulder top
+    One-shoulder top [3] | one shoulder top
+    Bodysuit [2] | body suit
+    Tunic [2] | tunic top
+    Peplum top [3] | peplum
+    Corset top [3]
+    Bustier [3] | bustier top
+    Babydoll top [4]
+    Mesh top [4] | fishnet top | sheer top
+    Long-sleeve top [2] | long sleeve top
+    Smock top [4] | smocked top
+    Puff-sleeve top [4] | puff sleeve top
+    Tie-front top [4] | knot-front top | tie front top
+    Sequin top [4] | sequined top
+  Sweater [1] | jumper | pullover
+    Cardigan [1] | cardi | cardigan sweater
+      Boyfriend cardigan [3]
+      Cropped cardigan [3]
+      Shawl-collar cardigan [4] | shawl collar cardigan
+      Duster cardigan [4] | long cardigan
+      Grandpa cardigan [4] | grandad cardigan
+    Crewneck sweater [2] | crew neck sweater | crew neck jumper
+    V-neck sweater [2] | v neck sweater | v-neck jumper
+    Turtleneck [1] | polo neck | turtle neck | roll neck | turtleneck sweater
+      Mock turtleneck [3] | mock neck | mockneck
+    Cable-knit sweater [2] | cable knit sweater | cable knit
+      Aran sweater [3] | fisherman sweater | aran jumper | fisherman's sweater
+    Fair Isle sweater [3] | fair isle
+    Nordic sweater [3] | norwegian sweater | ski sweater
+    Lopapeysa [5] | icelandic sweater
+    Ugly Christmas sweater [2] | christmas sweater | holiday sweater | christmas jumper | ugly sweater
+    Sweater vest [2] | sleeveless sweater | slipover
+    Cowl-neck sweater [3] | cowl neck sweater | cowl neck
+    Argyle sweater [4] | argyle jumper
+    Quarter-zip sweater [3] | quarter zip | half zip | 1/4 zip | quarter-zip
+    Cashmere sweater [2] | cashmere jumper
+    Mohair sweater [4]
+    Oversized sweater [3] | slouchy sweater | chunky sweater
+    Cropped sweater [3]
+    Shrug [3]
+    Twinset [4] | twin set
+    Guernsey [4] | gansey
+    Tennis sweater [4] | cricket sweater | cricket jumper
+    Cowichan sweater [5] | cowichan
+    Letterman sweater [5] | varsity sweater
+    Wrap sweater [4]
+    Polo sweater [4] | knit polo
+    Off-the-shoulder sweater [4] | off shoulder sweater
+  Sweatshirt [2] | sweat shirt
+    Hoodie [1] | hoody | hooded sweatshirt
+      Zip-up hoodie [1] | zip hoodie | zipper hoodie | zip up hoodie | full zip hoodie
+      Pullover hoodie [2] | pullover hoody
+      Cropped hoodie [3] | crop hoodie
+      Oversized hoodie [3]
+      Sleeveless hoodie [4]
+    Crewneck sweatshirt [2] | crewneck | crew sweatshirt | crew neck sweatshirt
+    Fleece pullover [3] | half-zip fleece
+    Raglan sweatshirt [5]
+  Pants [1] | trousers | trouser | pant
+    Jeans [1] | denim | blue jeans | denims
+      Skinny jeans [1] | skinnies
+      Straight-leg jeans [2] | straight jeans | straight leg jeans
+      Bootcut jeans [2] | boot cut jeans | boot-cut jeans
+      Flare jeans [2] | flared jeans
+      Mom jeans [2]
+      Boyfriend jeans [3]
+      Wide-leg jeans [3] | wide leg jeans
+      Ripped jeans [2] | distressed jeans
+      Slim-fit jeans [2] | slim jeans | slim fit jeans
+      Relaxed-fit jeans [3] | relaxed jeans | loose jeans
+      Baggy jeans [2] | baggies
+      Tapered jeans [3]
+      High-waisted jeans [3] | high waisted jeans | high rise jeans
+      Low-rise jeans [3] | low rise jeans | hip huggers | hiphuggers
+      Carpenter jeans [4]
+      Raw denim jeans [4] | selvedge jeans | selvage jeans | dry denim
+      Cropped jeans [4] | ankle jeans
+      Barrel jeans [5] | horseshoe jeans
+      Acid-wash jeans [4] | acid wash jeans | acid wash
+      Black jeans [3]
+      White jeans [4]
+    Chinos [1] | chino | khakis | khaki pants
+    Sweatpants [1] | sweats | sweat pants | jogging bottoms
+      Joggers [1] | jogger pants | jogger
+      Open-hem sweatpants [4] | straight leg sweatpants
+    Track pants [3] | tracksuit bottoms | trackies | trackpants
+    Cargo pants [2] | cargos | cargo trousers | combat trousers
+    Dress pants [2] | dress trousers | suit pants | slacks | suit trousers
+      Pleated trousers [3] | pleated pants
+      Flat-front trousers [4] | flat front pants
+      Tuxedo trousers [4] | tuxedo pants
+    Leggings [1] | legging
+      Yoga pants [1] | yoga leggings
+      Jeggings [2] | jegging
+      Capri leggings [4]
+      Fleece-lined leggings [4] | fleece leggings
+      Faux leather leggings [3] | leather leggings | pleather leggings
+      Stirrup leggings [4] | stirrup pants
+      Running tights [3] | running leggings
+    Capri pants [3] | capris | capri | pedal pushers | clamdiggers
+    Culottes [3] | culotte
+    Gaucho pants [4] | gauchos
+    Palazzo pants [3] | palazzos | palazzo trousers
+    Wide-leg pants [3] | wide leg trousers | wide-leg trousers
+    Harem pants [3] | genie pants | hammer pants
+    Bell-bottoms [2] | bell bottoms | bellbottoms
+    Flare pants [3] | flared trousers | flares
+    Corduroy pants [2] | cords | corduroys
+    Leather pants [3] | leather trousers
+    Snow pants [3] | ski pants | salopettes
+    Rain pants [4] | rain trousers | waterproof trousers
+    Hiking pants [3] | convertible pants | zip-off pants
+    Paperbag pants [4] | paper bag pants | paperbag waist trousers
+    Parachute pants [3]
+    Cigarette pants [4] | cigarette trousers
+    Jodhpurs [3] | jodphurs | riding breeches | riding pants
+    Sailor pants [4] | sailor trousers
+    Linen pants [3] | linen trousers
+    Work pants [3] | carpenter pants | work trousers
+    Tactical pants [4] | tactical trousers
+    Tearaway pants [5] | tear-away pants | breakaway pants
+  Shorts [1]
+    Denim shorts [1] | jean shorts | jorts
+      Cutoffs [3] | cut-offs | daisy dukes
+    Cargo shorts [2]
+    Bermuda shorts [2] | bermudas | walking shorts
+    Gym shorts [2] | athletic shorts
+    Running shorts [3] | split shorts
+    Basketball shorts [2]
+    Bike shorts [2] | cycling shorts | biker shorts | spandex shorts
+    Chino shorts [3]
+    Sweat shorts [3] | sweatshorts
+    Hot pants [3] | hotpants | booty shorts | short shorts
+    Paperbag shorts [4] | paper bag shorts
+    Dolphin shorts [4]
+    Pleated shorts [4]
+    Hiking shorts [4]
+    Compression shorts [3]
+    Rugby shorts [4]
+    Linen shorts [4]
+  Skirt [1]
+    Miniskirt [1] | mini skirt | mini
+      Micro miniskirt [4] | microskirt | micro mini | micro skirt
+    Midi skirt [2] | midi
+    Maxi skirt [2] | maxi
+    Pencil skirt [2]
+    A-line skirt [2] | a line skirt | aline skirt
+    Pleated skirt [2]
+      Tennis skirt [3] | pleated tennis skirt
+      Accordion skirt [5] | accordion-pleated skirt
+    Tutu [3]
+      Classical tutu [4] | pancake tutu
+      Romantic tutu [5]
+    Wrap skirt [3]
+    Circle skirt [3]
+    Skater skirt [3]
+    Tulip skirt [4]
+    Tiered skirt [3] | ruffle skirt
+    Prairie skirt [4]
+    Peasant skirt [4]
+    Broomstick skirt [5]
+    Denim skirt [2] | jean skirt
+    Leather skirt [3]
+    Slip skirt [4] | satin skirt | bias-cut skirt
+    Skort [3] | skirt shorts
+    Bubble skirt [4] | puffball skirt
+    Mermaid skirt [4] | trumpet skirt | fishtail skirt
+    Tulle skirt [3]
+    High-low skirt [4] | asymmetrical skirt | hi-lo skirt
+    Cargo skirt [4]
+    Godet skirt [5]
+    Poodle skirt [3]
+    Hobble skirt [5]
+    Grass skirt [4] | hula skirt
+    Sarong skirt [4]
+  Dress [1] | frock
+    Maxi dress [2]
+    Midi dress [3]
+    Mini dress [2] | minidress
+    Sundress [1] | sun dress
+    Cocktail dress [2]
+    Little black dress [2] | LBD
+    Sheath dress [3]
+    Shift dress [3]
+    Wrap dress [2]
+    A-line dress [3] | a line dress
+    Bodycon dress [2] | bodycon | bandage dress
+    Slip dress [3]
+    Shirt dress [3] | shirtdress | shirtwaist dress | shirtwaister
+    Sweater dress [3] | knit dress
+    T-shirt dress [3] | tee dress | tshirt dress
+    Halter dress [3] | halterneck dress
+    Strapless dress [3] | tube dress
+    Off-the-shoulder dress [3] | off shoulder dress | bardot dress
+    One-shoulder dress [3] | one shoulder dress
+    Babydoll dress [3] | baby doll dress
+    Skater dress [3]
+    Fit-and-flare dress [3] | fit and flare dress
+    Empire waist dress [4] | empire dress | empire line dress
+    Peplum dress [4]
+    Mermaid dress [4] | trumpet dress | fishtail dress
+    Prom dress [2]
+    Wedding dress [1] | bridal gown | wedding gown | bridal dress
+    Bridesmaid dress [2]
+    Pinafore dress [4] | pinafore | jumper dress
+    Smock dress [4] | smocked dress
+    Tea dress [4] | tea-length dress | tea length dress
+    Prairie dress [4]
+    Peasant dress [4]
+    Kaftan [3] | caftan
+    Muumuu [4] | mumu | muu muu | muu-muu
+    Housedress [4] | house dress
+    Flapper dress [3] | 1920s dress
+    Sequin dress [3] | sequined dress
+    Lace dress [3]
+    Sailor dress [5]
+    Wiggle dress [4] | pencil dress
+    Backless dress [4] | open-back dress | open back dress
+    Sack dress [5] | chemise dress
+    Trapeze dress [5]
+    Drop-waist dress [4] | drop waist dress
+    Denim dress [4] | jean dress
+    Party dress [3]
+    Polo dress [5]
+    Tennis dress [3]
+    Tunic dress [4]
+  Jumpsuit [2] | jump suit | one-piece outfit
+    Romper [1] | playsuit | romper suit
+    Catsuit [3] | cat suit
+    Wide-leg jumpsuit [3] | wide leg jumpsuit
+    Denim jumpsuit [4]
+    Utility jumpsuit [4]
+    Strapless jumpsuit [4]
+  Formalwear [3] | formal wear | formal clothing | black tie
+    Suit [1]
+      Business suit [2] | lounge suit
+      Two-piece suit [2] | two piece suit
+      Three-piece suit [2] | three piece suit
+      Tuxedo [1] | tux | dinner suit
+        Shawl-collar tuxedo [4] | shawl lapel tuxedo
+        White tuxedo [4] | white tux
+      Pantsuit [2] | pant suit | trouser suit
+      Skirt suit [3]
+      Morning suit [4] | morning dress
+      Zoot suit [3]
+      Leisure suit [4]
+      Double-breasted suit [3] | double breasted suit
+      Single-breasted suit [4] | single breasted suit
+      Seersucker suit [4]
+      Mao suit [4] | zhongshan suit
+      Safari suit [5]
+      Linen suit [4]
+      Tweed suit [4]
+      Power suit [4]
+      Velvet suit [4]
+    Gown [2] | formal gown
+      Ball gown [1] | ballgown
+      Evening gown [2] | evening dress
+      Christening gown [3] | baptism gown | christening dress
+      Quinceañera dress [3] | quinceanera dress | quince dress | xv dress
+      Academic gown [3] | graduation gown | cap and gown | graduation robe
+      Hospital gown [3] | patient gown
+      Judicial robe [4] | judge's robe | judges robe
+    Waistcoat [2] | suit vest | weskit | dress vest
+    Cummerbund [3] | cummerbun
+    Dinner jacket [3] | white dinner jacket
+    Tailcoat [3] | tails | swallowtail coat | evening tailcoat
+    Morning coat [4] | cutaway
+  Outerwear [2] | outer wear | coats and jackets
+    Coat [1]
+      Trench coat [1] | trenchcoat | trench
+      Peacoat [2] | pea coat | reefer jacket
+      Overcoat [2] | topcoat
+      Greatcoat [4] | great coat
+      Parka [2]
+        Fishtail parka [4] | mod parka | M-51 parka
+        Snorkel parka [4] | snorkel jacket
+        Down parka [3]
+      Long puffer coat [3] | duvet coat | sleeping bag coat | long puffer
+      Raincoat [1] | rain coat | mac | mackintosh
+        Slicker [3] | rain slicker
+        Oilskin [4] | oilskin coat | drizabone
+      Fur coat [2]
+        Mink coat [2] | mink
+        Faux fur coat [2] | fake fur coat
+        Shearling coat [3] | sheepskin coat
+        Sable coat [4]
+      Duffle coat [3] | duffel coat | toggle coat | montgomery
+      Chesterfield coat [4] | chesterfield
+      Wrap coat [3]
+      Cocoon coat [4]
+      Car coat [4]
+      Polo coat [5]
+      Teddy coat [3] | teddy bear coat
+      Ulster coat [5] | ulster
+      Inverness coat [5] | inverness cape
+      Covert coat [5]
+      Balmacaan [5]
+      Crombie [5] | crombie coat
+      Coatigan [4] | coat cardigan
+      Swing coat [4]
+      Cape coat [4]
+      Opera coat [5]
+      Duster [3] | duster coat | drover coat
+      Loden coat [5] | loden
+      Camel coat [3] | camel hair coat
+    Jacket [1]
+      Leather jacket [1]
+        Biker jacket [2] | motorcycle jacket | moto jacket | perfecto
+        Racer jacket [4] | cafe racer jacket | café racer jacket
+      Denim jacket [1] | jean jacket | trucker jacket
+      Bomber jacket [2] | bomber | flight jacket | MA-1
+        Aviator jacket [3] | shearling aviator | B-3 jacket | sheepskin flight jacket
+      Varsity jacket [2] | letterman jacket | letter jacket | baseball jacket
+      Windbreaker [2] | windcheater | wind breaker | wind jacket
+      Rain jacket [2] | waterproof jacket
+      Shell jacket [4] | hardshell | hard shell jacket
+      Softshell jacket [4] | soft shell jacket | softshell
+      Puffer jacket [1] | puffer | puffy jacket | down jacket
+      Quilted jacket [3]
+      Fleece jacket [2] | fleece | polar fleece
+      Anorak [3] | cagoule | kagoul | cagoul | pullover jacket
+      Blazer [1] | sport coat | sports jacket | suit jacket | sportcoat
+        Navy blazer [3]
+        Double-breasted blazer [3] | double breasted blazer
+        Tweed jacket [3] | tweed blazer
+        Velvet blazer [4] | velvet jacket
+        Oversized blazer [4] | boyfriend blazer
+        Nehru jacket [3] | mandarin collar jacket
+        Norfolk jacket [5]
+        Hacking jacket [5]
+        Mess jacket [5]
+        School blazer [3]
+      Smoking jacket [4]
+      Field jacket [3] | M-65 | m65 jacket
+      Utility jacket [4]
+      Chore coat [4] | chore jacket | french work jacket | work jacket
+      Harrington jacket [3] | harrington | G9 jacket
+      Waxed jacket [4] | wax jacket | barbour jacket
+      Track jacket [2] | tracksuit top | track top | warm-up jacket
+      Ski jacket [2]
+      Safari jacket [4] | bush jacket
+      Suede jacket [3]
+      Coach jacket [4] | coaches jacket
+      Sherpa jacket [3]
+      Cropped jacket [3]
+      Bolero [3] | bolero jacket
+      Spencer [5] | spencer jacket
+      Hunting jacket [4]
+      Military jacket [3] | army jacket
+      Flak jacket [4]
+      Barn jacket [4] | barn coat
+      Ike jacket [5] | eisenhower jacket
+      Liner jacket [5] | quilted liner
+    Vest [2] | gilet | body warmer | bodywarmer
+      Puffer vest [1] | down vest | puffy vest
+      Fleece vest [2]
+      Quilted vest [3]
+      Fishing vest [3]
+      Hunting vest [4] | blaze orange vest
+      Safety vest [2] | hi-vis vest | high-visibility vest | reflective vest | high vis vest
+      Tactical vest [4] | load-bearing vest
+      Denim vest [3] | jean vest | battle vest
+      Leather vest [3] | biker vest
+    Cape [3]
+      Capelet [3]
+      Opera cape [4] | evening cape
+      Superhero cape [3]
+    Cloak [3]
+      Hooded cloak [2]
+      Mantle [3]
+      Burnous [5] | burnoose
+    Poncho [2]
+      Rain poncho [1]
+      Serape [3] | sarape
+      Ruana [4]
+      Knit poncho [3]
+    Shawl [3] | wrap
+      Pashmina [2] | cashmere shawl
+      Stole [3] | fur stole
+      Rebozo [4]
+      Piano shawl [5] | manton | mantón de manila
+      Fichu [5]
+    Snowsuit [3] | snow suit
+  Footwear [1] | shoe
+    Sneaker [1] | trainer | tennis shoe | kicks | runners
+      Running shoe [2]
+      Basketball shoe [2] | basketball sneaker
+      High-top sneaker [3] | high tops | hightops | high-tops
+      Low-top sneaker [4] | low tops | low-tops
+      Slip-on sneaker [3] | slip-ons | slip ons
+      Skate shoe [3]
+      Canvas sneaker [3] | plimsoll | canvas shoe
+      Cross-trainer [4] | cross trainer | training shoe
+      Platform sneaker [4]
+      Chunky sneaker [4] | dad shoe | dad sneaker
+      Trail running shoe [4] | trail runner | trail shoe
+      Walking shoe [3]
+    Boot [1]
+      Chelsea boot [3]
+      Cowboy boot [2] | western boot
+      Combat boot [2] | army boot | military boot
+      Work boot [2] | steel toe boot | steel-toe boot | steel toes
+      Hiking boot [2]
+      Rain boot [2] | wellington | wellies | wellington boot | gumboot | rubber boot
+      Snow boot [2] | winter boot
+      Sheepskin boot [3] | ugg | uggs | ugg boot
+      Ankle boot [2] | bootie | bootee
+      Knee-high boot [3] | knee high boot
+      Thigh-high boot [3] | over-the-knee boot | OTK boot | thigh high boot
+      Riding boot [3] | equestrian boot
+      Chukka boot [4] | chukka | chukkas
+      Desert boot [4]
+      Engineer boot [5]
+      Jodhpur boot [5]
+      Moon boot [4] | moon boots
+      Go-go boot [4] | gogo boot | go go boot
+      Mukluk [5]
+      Duck boot [4] | bean boot
+      Logger boot [5]
+      Jackboot [5]
+      Platform boot [4]
+      Motorcycle boot [4] | biker boot
+      Harness boot [5]
+      Lace-up boot [3] | lace up boot
+      Sock boot [5]
+      Hessian boot [5] | hessians
+    Sandal [1]
+      Flip-flop [1] | flip flop | flipflop | thong sandal | jandal | thongs
+      Slide [2] | pool slide | slider
+      Gladiator sandal [3]
+      Huarache [4] | huarache sandal
+      Sport sandal [3] | hiking sandal
+      Fisherman sandal [4]
+      Wedge sandal [4]
+      Footbed sandal [5] | birkenstocks | birks
+      Jelly sandal [4] | jellies | jelly shoe
+      T-strap sandal [4] | t strap sandal
+      Geta [4]
+      Zori [4]
+      Kolhapuri chappal [5] | kolhapuri | chappal | chappals
+      Paduka [5]
+      Platform sandal [4]
+    High heel [2] | heels | high heels | heel
+      Stiletto [1] | stiletto heel
+      Pump [2] | court shoe | pumps
+      Kitten heel [3]
+      Wedge [3] | wedge heel | wedges
+      Platform heel [3] | platforms
+      Block heel [3] | chunky heel
+      Slingback [3] | sling back | sling-back
+      Peep-toe [3] | peep toe | peeptoe
+      D'Orsay pump [5] | dorsay | d'orsay
+      Ankle strap heel [4]
+      Spool heel [5]
+      Louis heel [5]
+    Dress shoe [2] | formal shoe
+      Oxford [1] | oxford shoe | balmoral
+      Derby [2] | derby shoe | blucher
+      Brogue [2] | wingtip | wing tip
+      Loafer [1]
+        Penny loafer [1] | penny loafers
+        Tassel loafer [2]
+        Horsebit loafer [3] | bit loafer | gucci loafer
+        Kiltie loafer [4] | kiltie
+      Monk strap [3] | monk shoe | monkstrap | double monk
+      Opera pump [5] | patent opera pump
+      Whole-cut [5] | wholecut
+      Saddle shoe [4]
+      Spectator shoe [5] | spectators | correspondent shoe
+    Flat [2] | flats | flat shoe
+      Ballet flat [1] | ballerina flat | ballerinas | ballerina shoe
+      Mary Jane [2] | mary janes | maryjane
+      Moccasin [2] | mocassin | moccasins | mocs
+      Boat shoe [2] | deck shoe | topsider | top-sider
+      Espadrille [3]
+      Driving moccasin [4] | driving shoe | driver
+      Mule [3] | backless shoe
+      Jutti [5] | mojari
+      Babouche [5]
+      Pointed-toe flat [4] | pointy flats
+    Clog [3]
+      Wooden clog [3] | klompen | sabot
+      Foam clog [2] | crocs | croc
+      Nursing clog [5] | professional clog
+      Garden clog [4]
+    Slipper [2] | house shoe
+      Moccasin slipper [3]
+      Scuff [5] | scuff slipper
+      Slipper sock [4]
+      Smoking slipper [4] | velvet slipper | albert slipper
+      Bootie slipper [4] | slipper boot
+      Mule slipper [4] | slip-on slipper
+    Sports shoe [3] | athletic shoe
+      Cleat [1] | studs
+        Soccer cleat [2] | soccer boot | football boot
+        Football cleat [2]
+        Baseball cleat [3]
+        Golf spike [5]
+      Track spike [3] | spikes
+      Golf shoe [2]
+      Bowling shoe [2]
+      Climbing shoe [3] | rock climbing shoe
+      Cycling shoe [3] | clipless shoe
+      Wrestling shoe [4]
+      Ice skate [2] | skates
+        Figure skate [2]
+        Hockey skate [2]
+        Speed skate [4]
+      Roller skate [2]
+        Quad skate [4] | quads
+        Inline skate [2] | rollerblade | rollerblades | inline skates
+      Ski boot [2]
+      Snowboard boot [3]
+    Dance shoe [3]
+      Ballet slipper [2] | ballet shoe
+      Pointe shoe [2] | pointes
+      Tap shoe [2]
+      Jazz shoe [3]
+      Character shoe [4]
+      Ballroom shoe [4]
+    Galosh [4] | galoshes | overshoe | rubbers
+    Water shoe [3] | aqua shoe | reef shoe
+    Barefoot shoe [5] | toe shoes | five finger shoes | vibram fivefingers
+    Platform shoe [4]
+    Orthopedic shoe [4] | orthopaedic shoe
+  Headwear [2] | headgear | head wear
+    Hat [1]
+      Fedora [1]
+      Trilby [3]
+      Panama hat [3] | panama
+      Porkpie hat [3] | pork pie hat | porkpie
+      Bowler hat [2] | bowler | derby hat
+      Top hat [1] | tophat
+        Stovepipe hat [3] | stovepipe
+        Opera hat [5] | gibus | collapsible top hat
+      Cowboy hat [1] | stetson | ten-gallon hat | 10 gallon hat | ten gallon hat
+      Sombrero [2]
+      Beret [2]
+      Bucket hat [2] | fisherman hat | fishing hat
+      Sun hat [2] | sunhat
+      Floppy hat [3] | wide brim hat
+      Straw hat [2]
+      Boater [4] | straw boater | skimmer
+      Homburg [4]
+      Boonie hat [4] | boonie | jungle hat | bush hat
+      Fez [3] | tarboosh
+      Beanie [1] | toque | tuque | knit cap | stocking cap | knit hat | woolly hat | watch cap
+        Pom-pom beanie [3] | bobble hat | pom pom hat | bobble beanie
+        Slouchy beanie [3] | slouch beanie
+        Fisherman beanie [4] | fisherman's beanie
+      Trapper hat [3] | trapper | aviator hat | bomber hat
+      Ushanka [4] | russian hat | shapka
+      Cloche [4] | cloche hat
+      Pillbox hat [4] | pillbox
+      Bonnet [3]
+        Poke bonnet [5]
+        Calash [5] | calèche
+        Sun bonnet [4] | sunbonnet | prairie bonnet
+      Deerstalker [3] | sherlock holmes hat
+      Conical hat [3] | rice hat | asian conical hat | non la | nón lá
+      Bicorne [4] | bicorn
+      Tricorne [3] | tricorn | three-cornered hat | three cornered hat
+      Tam o' shanter [4] | tam | tam-o'-shanter | tammy
+      Glengarry [5]
+      Mortarboard [3] | graduation cap | grad cap | square academic cap
+      Chef's hat [2] | toque blanche | chef hat
+      Party hat [3]
+      Wizard hat [4]
+      Witch hat [3] | witch's hat
+      Sou'wester [4] | southwester | souwester
+      Papakha [5] | cossack hat
+      Coonskin cap [4] | raccoon hat
+      Jester hat [4] | fool's cap | jester cap | cap and bells
+      Phrygian cap [5] | liberty cap
+      Capotain [5] | pilgrim hat
+      Bearskin [4] | busby
+      Shako [5]
+      Campaign hat [4] | smokey bear hat | drill sergeant hat
+      Slouch hat [5]
+      Chullo [4] | chullo hat
+      Mob cap [4] | mobcap
+      Cocktail hat [5]
+      Hennin [4] | steeple hat | princess hat
+    Cap [1]
+      Baseball cap [1] | ball cap | ballcap
+      Snapback [2] | snap back
+      Trucker hat [2] | trucker cap | mesh cap
+      Fitted cap [3] | fitted hat
+      Dad hat [3] | dad cap
+      Flat cap [3] | ivy cap | scally cap | paddy cap | driving cap
+      Newsboy cap [3] | baker boy cap | newsie cap | gatsby cap
+      Peaked cap [4] | service cap
+      Five-panel cap [5] | five panel hat
+      Kepi [4] | képi
+      Mao cap [5]
+      Sailor cap [4] | dixie cup
+      Captain's hat [3] | skipper cap | yachting cap | captain hat
+      Garrison cap [5] | side cap
+      Patrol cap [5]
+      Skullcap [4] | skull cap
+    Helmet [2]
+      Bike helmet [1] | bicycle helmet | cycling helmet
+      Motorcycle helmet [1]
+        Full-face helmet [2] | full face helmet
+        Open-face helmet [3] | three-quarter helmet | open face helmet
+        Half helmet [3]
+        Modular helmet [4] | flip-up helmet
+      Football helmet [1]
+      Hard hat [1] | hardhat | safety helmet | construction helmet
+      Hockey helmet [3]
+      Batting helmet [3]
+      Ski helmet [3]
+      Combat helmet [3] | military helmet | army helmet
+      Riding helmet [4] | equestrian helmet
+      Climbing helmet [4]
+      Firefighter helmet [3] | fireman's helmet
+      Diving helmet [5]
+      Pith helmet [4] | sun helmet | safari helmet
+      Pickelhaube [5]
+    Balaclava [3] | ski mask | balaklava
+    Headband [2] | head band
+      Sweatband [2] | sweat band
+      Alice band [4]
+      Knotted headband [4] | top knot headband
+    Earmuffs [2] | ear muffs | earmuff
+    Ear warmer [4] | earwarmer
+    Visor [3] | sun visor
+    Bandana [2] | bandanna
+    Headscarf [2] | head scarf | headwrap | head wrap
+      Hijab [1]
+      Durag [3] | du-rag | do-rag | doo rag
+      Tichel [5] | mitpachat
+      Babushka [4]
+      Gele [4] | gele headwrap
+    Turban [2] | pagri | pagdi
+      Dastar [3]
+      Patka [5]
+    Keffiyeh [3] | kufiya | shemagh | ghutra | kaffiyeh | keffiyah
+    Religious headwear [3] | religious head covering
+      Kippah [1] | yarmulke | kipa | kippa | yarmulka
+      Kufi [2] | taqiyah | prayer cap
+      Mitre [3] | miter
+      Zucchetto [4]
+      Wimple [4]
+      Biretta [5]
+      Kamilavka [5]
+    Veil [3]
+      Wedding veil [1] | bridal veil
+      Mantilla [3]
+      Birdcage veil [4]
+      Niqab [3]
+      Blusher veil [5] | blusher
+    Headpiece [4]
+      Tiara [2]
+      Crown [1]
+      Fascinator [3]
+      Flower crown [3] | flower wreath
+      Feather headdress [3]
+      Circlet [5]
+      Kokoshnik [5]
+    Hood [4]
+      Cowl [3]
+      Chaperon [5]
+      Coif [4]
+      Gable hood [5] | english hood
+      French hood [5]
+  Neckwear [3] | neck wear
+    Tie [1] | necktie
+      Skinny tie [2]
+      Bow tie [1] | bowtie | dickie bow
+        Self-tie bow tie [3] | freestyle bow tie | self tie bow tie
+        Pre-tied bow tie [3] | clip-on bow tie | pretied bow tie
+      Clip-on tie [3] | clip on tie
+      Knit tie [3] | knitted tie
+      Bolo tie [3] | bola tie | bootlace tie | string tie
+      Ascot [3] | ascot tie
+      Cravat [3]
+      Kipper tie [5]
+      Seven-fold tie [5] | seven fold tie
+      Stock tie [5] | stock
+    Scarf [1] | muffler
+      Infinity scarf [2] | circle scarf | loop scarf
+      Blanket scarf [3]
+      Silk scarf [2]
+      Knit scarf [2] | wool scarf | knitted scarf
+      Snood [4] | cowl scarf
+      Feather boa [3] | boa
+      Skinny scarf [4]
+      Neckerchief [4] | kerchief
+    Neck gaiter [3] | buff | neck warmer | neck tube
+    Jabot [5]
+    Detachable collar [5]
+    Dickey [5] | dickie | dicky
+  Handwear [3] | gloves | hand wear
+    Glove [1]
+      Leather glove [2]
+      Winter glove [2]
+      Work glove [2]
+      Driving glove [3]
+      Opera glove [3] | evening glove | long gloves
+      Rubber glove [2] | dishwashing gloves | kitchen gloves | marigolds
+      Latex glove [2] | medical glove | exam glove | nitrile glove | surgical glove
+      Boxing glove [2]
+      Baseball glove [2] | baseball mitt | catcher's mitt
+      Golf glove [3]
+      Gardening glove [3] | garden glove
+      Ski glove [3]
+      Cycling glove [4] | bike glove
+      Touchscreen glove [4]
+      Lace glove [4]
+      Goalkeeper glove [3] | goalie glove
+      Batting glove [3]
+      Welding glove [4]
+      Fingerless glove [2] | fingerless gloves | half-finger glove
+    Mitten [1] | mitt
+      Convertible mitten [4] | flip-top mitten | glittens
+      Scratch mitten [5] | scratch mitts
+    Gauntlet [4]
+    Muff [4] | hand muff
+    Wrist warmer [4] | wristwarmer
+  Sock [1]
+    Ankle sock [2]
+    No-show sock [2] | no show sock | invisible sock | liner sock | footie | footsie
+    Crew sock [2]
+    Knee-high sock [2] | knee sock | knee highs | knee high sock
+    Over-the-knee sock [3] | otk sock | thigh-high sock
+    Tube sock [3]
+    Dress sock [2]
+    Athletic sock [2] | sports sock | gym sock
+    Compression sock [3]
+    Toe sock [4] | five-toe sock | five toe socks
+    Tabi [4] | tabi socks | split-toe sock
+    Wool sock [3] | hiking sock | merino sock
+    Fuzzy sock [3] | fluffy socks | cozy socks
+    Grip sock [4] | grippy socks | non-slip socks
+    Bed sock [4] | bedsocks
+    Argyle sock [4]
+    Quarter sock [3]
+    Diabetic sock [5]
+    Soccer sock [4] | football sock
+    Stirrup sock [5] | stirrups
+  Hosiery [3] | nylons
+    Pantyhose [1] | panty hose | tights
+      Sheer tights [3] | sheer pantyhose
+      Opaque tights [3]
+      Footless tights [4]
+      Control-top pantyhose [4] | control top
+    Stocking [2]
+      Thigh-high stocking [3] | thigh highs | hold-ups | holdups | stay-ups
+      Fishnet stocking [3] | fishnets | fishnet tights
+      Compression stocking [4] | support stockings | TED hose
+      Seamed stocking [4] | back seam stockings
+    Garter [4]
+    Garter belt [3] | suspender belt
+  Legwear [4] | leg coverings
+    Leg warmer [3] | legwarmers | leg warmers
+    Gaiter [3] | gaiters
+    Spats [4] | spatterdashes | spat
+    Puttee [4] | puttees | putties
+    Chaps [3] | chaparajos
+      Shotgun chaps [5]
+      Batwing chaps [5]
+      Chinks [5]
+    Waders [3] | fishing waders
+      Hip waders [3] | thigh waders
+      Chest waders [3]
+  Underwear [1] | undergarment | undies | underclothes | smalls
+    Boxers [1] | boxer shorts | boxer
+    Boxer briefs [1] | boxer brief
+    Trunks [3] | trunk underwear
+    Briefs [1] | tighty-whities | tighty whities | y-fronts | jockeys
+    Jockstrap [3] | jock strap | athletic supporter | jock
+    Panties [1] | knickers | panty
+      Bikini panty [2] | bikini underwear | bikini brief
+      Thong [1]
+      G-string [3] | gstring | g string
+      Hipster [3] | hipster panties
+      Boyshorts [2] | boy shorts | boyshort
+      Full brief [3] | granny panties | granny pants
+      Cheeky [3] | cheekies | cheeky panties
+      High-cut brief [4] | french cut | high leg brief
+      Tanga [4]
+      Period underwear [4] | period panties
+      Seamless underwear [3]
+      C-string [5]
+    Bra [1] | brassiere
+      Sports bra [1]
+      Push-up bra [1] | push up bra | pushup bra
+      Strapless bra [2]
+      Bralette [2]
+      Underwire bra [2] | underwired bra
+      Wireless bra [3] | wire-free bra | soft cup bra
+      T-shirt bra [3] | tshirt bra
+      Balconette bra [3] | balconette | balcony bra
+      Plunge bra [3]
+      Demi bra [3] | demi-cup bra | demi cup bra
+      Training bra [2] | first bra
+      Nursing bra [3] | maternity bra
+      Minimizer bra [4] | minimiser bra
+      Racerback bra [4]
+      Convertible bra [4] | multiway bra
+      Adhesive bra [3] | stick-on bra | sticky bra
+      Longline bra [4]
+      Front-closure bra [4] | front closure bra
+      Bandeau bra [4]
+      Triangle bra [4]
+      Full-coverage bra [4] | full cup bra
+      Bullet bra [5] | cone bra
+      Mastectomy bra [5]
+    Undershirt [2] | under shirt
+    Long underwear [2] | long johns | longjohns | thermals | thermal underwear | base layer
+      Union suit [4]
+      Thermal top [3]
+    Shapewear [3] | body shaper | shaper
+      Corset [2]
+        Overbust corset [4]
+        Underbust corset [4]
+      Girdle [2]
+      Waist trainer [2] | waist cincher
+      Shaping bodysuit [3] | shapewear bodysuit
+      Shaping shorts [3] | thigh shaper
+      Merry widow [5]
+    Slip [2]
+      Full slip [3]
+      Half slip [3] | waist slip
+      Petticoat [3] | underskirt
+      Chemise [3]
+    Lingerie [2] | intimates
+      Teddy [3]
+      Babydoll [2] | baby doll
+      Negligee [3] | negligé | neglige
+      Bodystocking [4] | body stocking
+      Basque [4]
+      Peignoir [4] | peignoir set
+    Nipple cover [4] | pasties | nipple pasties
+  Sleepwear [2] | nightwear | nightclothes | sleep wear
+    Pajamas [1] | pyjamas | pjs | pj's | jammies | jim-jams | jimjams
+      Pajama pants [1] | pajama bottoms | pyjama bottoms | pj pants | pyjama pants
+      Pajama top [3] | pajama shirt | pyjama top
+      Pajama shorts [3] | sleep shorts
+      Footed pajamas [2] | footie pajamas | footies | blanket sleeper
+      Flannel pajamas [3]
+      Silk pajamas [3] | satin pajamas
+    Nightgown [1] | nightie | nighty | night gown | nightdress
+    Nightshirt [3] | night shirt | sleep shirt | sleepshirt
+    Nightcap [3] | night cap | sleeping cap
+    Sleep mask [3] | eye mask | eyemask
+    Robe [1] | bathrobe | dressing gown | housecoat | bath robe
+      Terry robe [3] | terrycloth robe | towel robe
+      Kimono robe [3]
+      Silk robe [3] | satin robe
+      Waffle robe [4]
+      Fleece robe [3] | plush robe
+    Onesie [2] | adult onesie
+      Kigurumi [3]
+    Sleep bonnet [3] | satin bonnet | hair bonnet
+  Loungewear [3] | lounge wear | leisurewear
+    Lounge pants [2]
+    Lounge set [3] | matching set | co-ord
+    Sweatsuit [2] | sweat suit
+  Swimwear [2] | swimsuit | bathing suit | swimming costume | cozzie | swimmers | swim wear
+    One-piece swimsuit [1] | one piece | one-piece | maillot | tank suit
+      Monokini [3] | cutout swimsuit
+      Swim dress [3] | swimdress | swimsuit dress
+      High-cut swimsuit [4] | high leg swimsuit
+      Racing swimsuit [3] | competition swimsuit | racerback swimsuit
+      Plunge swimsuit [4]
+    Bikini [1]
+      String bikini [2]
+      Triangle bikini [3]
+      Bandeau bikini [3]
+      High-waisted bikini [3] | high waisted bikini
+      Tankini [2]
+      Micro bikini [3] | microkini
+      Halter bikini [3]
+      Brazilian bikini [3] | brazilian cut | thong bikini
+      Sporty bikini [4]
+    Swim trunks [1] | swimming trunks | swim shorts
+    Board shorts [2] | boardshorts | boardies
+    Speedo [2] | swim briefs | budgie smugglers | racing briefs
+    Jammers [3] | jammer
+    Wetsuit [2] | wet suit
+      Full wetsuit [3] | steamer
+      Shorty wetsuit [3] | spring suit | shorty
+    Drysuit [4] | dry suit
+    Rash guard [2] | rashguard | rashie | rash vest | swim shirt
+    Burkini [3] | burqini | modest swimsuit
+    Swim cap [3] | swimming cap | bathing cap
+    Cover-up [2] | coverup | beach cover-up
+      Pareo [3] | pareu | beach sarong
+      Beach kaftan [4] | beach caftan
+      Beach tunic [4]
+    Swim skirt [4]
+    Mankini [5]
+  Activewear [2] | athletic wear | sportswear | athleisure | gym clothes | workout clothes
+    Tracksuit [1] | track suit | jogging suit
+      Shell suit [4]
+      Velour tracksuit [3]
+    Leotard [2] | leo
+    Unitard [3]
+    Wrestling singlet [3]
+    Compression shirt [3] | compression top
+    Cycling bib [4] | bib shorts | bibs
+    Martial arts uniform [3] | gi
+      Karategi [3] | karate gi | karate uniform
+      Judogi [3] | judo gi | judo uniform
+      BJJ gi [4] | jiu-jitsu gi | jiu jitsu gi
+      Dobok [4] | taekwondo uniform
+    Ski suit [3] | one-piece ski suit
+    Fencing jacket [5] | fencing whites
+    Racing suit [4] | fire suit | firesuit
+    Skinsuit [5] | speed suit
+  Uniform [3]
+    School uniform [1]
+      Seifuku [4] | sailor fuku | japanese school uniform
+      Gakuran [5]
+    Military uniform [1] | army uniform
+      Camouflage uniform [2] | camo | fatigues | BDU | combat uniform | ACU
+      Dress uniform [2] | dress blues
+      Flight suit [3] | flightsuit
+      Ghillie suit [3] | gilly suit | ghillie
+      Sailor suit [3] | sailor uniform | navy whites
+    Police uniform [2]
+    Nurse uniform [2] | nurse's uniform
+    Scrubs [1] | medical scrubs
+      Scrub top [3]
+      Scrub pants [3] | scrub bottoms
+    Chef's whites [2] | chef uniform | chef's uniform
+      Chef's jacket [2] | chef coat | chef jacket
+      Chef's pants [4] | chef pants | checkered pants
+    Cheerleading uniform [3] | cheer uniform
+    Sports uniform [2] | kit | team uniform
+    Prison uniform [3] | prison jumpsuit | orange jumpsuit
+    Maid uniform [3] | maid outfit | french maid
+    Flight attendant uniform [4] | stewardess uniform
+    Firefighter uniform [3] | turnout gear | bunker gear
+    Band uniform [4] | marching band uniform
+    Scout uniform [4]
+    Pilot uniform [4]
+  Workwear [3] | work clothes
+    Coveralls [2] | coverall | boilersuit | boiler suit
+    Overalls [1] | dungarees | bib overalls | bib and brace
+      Shortalls [3] | short overalls
+      Overall dress [4] | dungaree dress
+    Apron [1] | pinny
+      Bib apron [3]
+      Waist apron [3] | half apron | bistro apron
+      Leather apron [4] | blacksmith apron
+      Cobbler apron [5]
+    Lab coat [1] | laboratory coat | white coat
+    Hazmat suit [3] | hazmat | biohazard suit
+    Cleanroom suit [5] | bunny suit
+    Welding jacket [4]
+    Smock [3] | artist smock | painter's smock
+    Space suit [3] | spacesuit
+    Beekeeping suit [4] | bee suit | beekeeper suit
+  Accessories [3] | accessory
+    Belt [1]
+      Leather belt [2]
+      Dress belt [3]
+      Braided belt [3] | woven belt
+      Western belt [4] | cowboy belt
+      Chain belt [3]
+      Web belt [4] | military belt | canvas belt
+      Utility belt [3]
+      Tool belt [3]
+      Waist belt [3] | cinch belt
+      Reversible belt [4]
+    Suspenders [2] | braces | galluses
+    Sash [3]
+    Pocket square [3] | pocket handkerchief
+    Handkerchief [3] | hankie | hanky
+    Arm warmer [4] | arm sleeve
+    Wristband [3] | wrist band | wrist sweatband
+    Armband [4] | arm band
+    Bib [3]
+    Face mask [3] | facemask | mask
+      Surgical mask [2] | medical mask
+      N95 mask [2] | n95 | respirator
+      Cloth mask [3]
+      Masquerade mask [3] | masque
+  Babywear [3] | baby clothes | infant clothing
+    Baby bodysuit [1] | baby onesie | babygrow
+    Sleepsuit [2] | babygro | footed sleeper
+    Diaper [1] | nappy
+      Cloth diaper [3] | cloth nappy
+      Swim diaper [3] | swim nappy
+      Diaper cover [4] | nappy cover | soaker
+    Baby booties [2] | booties
+    Sleep sack [3] | wearable blanket | baby sleeping bag
+    Swaddle [3] | swaddle wrap
+    Bunting [4] | pram suit | bunting bag
+    Matinee jacket [5] | matinee coat
+  Religious clothing [4] | vestments | religious garments | religious dress
+    Vestment [2]
+      Cassock [2] | soutane
+      Chasuble [3]
+      Alb [3]
+      Surplice [3]
+      Cope [4]
+      Dalmatic [5]
+      Cincture [5]
+      Clerical collar [2] | dog collar | roman collar | clergy collar
+      Mozzetta [5]
+      Rochet [5]
+    Habit [2] | nun's habit | nun habit | monk's habit
+      Scapular [4]
+    Tallit [3] | tallis | prayer shawl
+    Tzitzit [4] | tsitsit | tallit katan
+    Kittel [5]
+    Kasaya [5] | kesa | buddhist robe
+    Ihram [4]
+    Choir robe [3]
+    Temple garment [5] | mormon garment
+  Traditional clothing [3] | traditional dress | national costume | folk costume | ethnic wear
+    Kimono [1]
+      Yukata [2]
+      Furisode [4]
+      Hōmongi [5] | homongi
+      Tomesode [5]
+      Uchikake [5]
+      Shiromuku [5]
+      Komon [5]
+      Iromuji [5]
+    Haori [4]
+    Hakama [3]
+    Obi [3]
+    Jinbei [5] | jimbei
+    Happi [4] | happi coat
+    Fundoshi [4]
+    Sari [1] | saree
+      Banarasi sari [4] | banarasi saree
+      Kanjeevaram sari [4] | kanchipuram saree | kanjivaram | kanjeevaram
+      Bandhani sari [5] | bandhej
+      Paithani [5]
+      Patola sari [5] | patola
+      Half sari [4] | half saree | langa voni
+    Lehenga [2] | lehenga choli | ghagra choli | lengha | chaniya choli
+    Choli [3] | sari blouse
+    Salwar kameez [2] | shalwar kameez | salwar suit | punjabi suit | shalwar qameez
+      Anarkali [3] | anarkali suit
+      Patiala salwar [4] | patiala
+      Churidar [3] | churidar pajama
+    Kurta [2]
+      Kurti [2]
+      Kurta pajama [3] | kurta pyjama
+      Pathani suit [4] | pathani kurta
+    Sherwani [2]
+    Achkan [4]
+    Dhoti [2] | veshti | panche
+    Lungi [3] | lunghi
+    Mundu [4]
+    Dupatta [3] | chunni | odhni
+    Jodhpuri suit [5] | bandhgala
+    Phiran [5] | pheran
+    Hanbok [1]
+      Jeogori [4]
+      Chima [4]
+      Baji [5]
+      Durumagi [5]
+    Qipao [1] | cheongsam | chipao | qi pao
+    Hanfu [2]
+    Changshan [4] | chang shan
+    Tangzhuang [4] | tang suit
+    Áo dài [2] | ao dai
+    Áo bà ba [5] | ao ba ba
+    Kebaya [3]
+      Nyonya kebaya [5] | kebaya nyonya
+    Baju kurung [4]
+    Baju Melayu [4]
+    Sarong [2] | sarung
+    Barong Tagalog [3] | barong
+    Terno [5]
+    Sampot [5]
+    Longyi [4] | longi
+    Chut thai [5] | thai dress
+    Gho [4]
+    Kira [5]
+    Deel [4] | mongolian deel
+    Chuba [5] | tibetan chuba
+    Chapan [5]
+    Dirndl [1]
+    Lederhosen [1]
+    Kilt [1]
+      Great kilt [4] | feileadh mor | féileadh mòr | belted plaid | breacan
+      Utility kilt [4]
+    Sporran [3]
+    Bunad [3]
+    Gákti [5] | gakti | sami dress
+    Sarafan [4]
+    Kosovorotka [5]
+    Vyshyvanka [4] | ukrainian embroidered shirt
+    Flamenco dress [3] | traje de flamenca | flamenca dress | gitana dress
+    Traje de luces [5] | suit of lights | matador suit
+    Fustanella [4]
+    Pollera [4]
+    Huipil [3] | hipil
+    Charro suit [3] | traje de charro | mariachi suit
+    China poblana [5]
+    Dashiki [2] | dashiki shirt
+    Boubou [3] | grand boubou | bubu
+    Agbada [3]
+    Kente [3] | kente cloth
+    Kanzu [4]
+    Kitenge [4] | chitenge
+    Kanga [4] | khanga | leso
+    Shuka [5] | maasai shuka
+    Djellaba [3] | jellaba | djellabah
+    Thobe [2] | thawb | dishdasha | kandura
+    Abaya [2]
+    Bisht [4]
+    Burqa [2] | burka | burkha
+    Chador [3]
+    Jilbab [4]
+    Galabeya [4] | galabiya | jalabiya
+    Lavalava [4] | lava-lava
+    Holokū [5] | holoku
+    Amauti [5] | amautik
+    Ribbon skirt [4]
+    Jingle dress [4]
+    Loincloth [3] | breechcloth | breechclout
+  Historical clothing [4] | period costume | historical costume
+    Doublet [2]
+      Pourpoint [5]
+    Ruff [2] | ruff collar
+    Farthingale [3]
+      Spanish farthingale [5]
+      French farthingale [5] | wheel farthingale | drum farthingale
+      Bum roll [5] | bumroll
+    Hoop skirt [2] | hoopskirt
+      Crinoline [3] | cage crinoline
+    Pannier [4] | panniers | side hoops
+    Bustle [3]
+    Stays [4] | pair of stays
+    Bodice [3]
+    Codpiece [3]
+    Hose [3] | chausses
+      Trunk hose [4] | pumpkin breeches | slops
+    Breeches [2] | breeks | knee breeches
+    Knickerbockers [3] | knickerbocker
+      Plus fours [4] | plus-fours
+    Jerkin [4]
+    Toga [2]
+      Toga praetexta [5]
+      Toga virilis [5] | toga pura
+      Toga picta [5]
+      Toga candida [5]
+    Stola [4]
+    Palla [5]
+    Roman tunic [4] | tunica
+    Chiton [3]
+    Himation [4]
+    Peplos [4]
+    Chlamys [5]
+    Kalasiris [5]
+    Shendyt [5] | schenti | shenti
+    Tabard [4]
+    Surcoat [4] | surcote
+    Cotehardie [5] | cote-hardie | cote hardie
+    Houppelande [5]
+    Kirtle [4]
+    Bliaut [5]
+    Partlet [5]
+    Stomacher [4]
+    Robe à la française [5] | sack-back gown | sack back gown | robe a la francaise
+    Polonaise [5] | robe à la polonaise
+    Mantua [5]
+    Banyan [5]
+    Frock coat [3] | frockcoat
+    Redingote [5] | riding coat
+    Pantaloons [3] | pantaloon
+    Bloomers [2]
+    Pantalettes [5] | pantalets
+    Petticoat breeches [5] | rhinegraves | rhingrave
+    Tippet [5]
+    Gambeson [4] | aketon
+    Chopine [4]
+    Poulaine [4] | crakow | pike shoe
+    Pattens [4] | patten

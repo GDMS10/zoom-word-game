@@ -1,0 +1,3 @@
+# Nicknames Wikidata doesn't have. Format: Scientific name = nickname, nickname
+# The entry is filed under the same category as its genus.
+Tyrannomyrmex rex = T. rex ant, T-rex ant

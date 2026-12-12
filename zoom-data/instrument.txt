@@ -1,0 +1,1051 @@
+Musical instrument
+  String instrument [1] | strings | stringed instrument | string | chordophone
+    Guitar [1] | gitar | guitarr
+      Acoustic guitar [1] | acoustic
+        Steel-string acoustic guitar [3] | steel string guitar | folk guitar | western guitar
+        Classical guitar [1] | nylon-string guitar | nylon string guitar | spanish guitar
+        Flamenco guitar [3]
+        Twelve-string guitar [3] | 12-string guitar | 12 string guitar | twelve string
+        Resonator guitar [4] | resonator | dobro | resophonic guitar | national steel
+        Archtop guitar [4] | archtop | jazz guitar
+        Acoustic-electric guitar [3] | acoustic electric guitar | electro-acoustic guitar | electroacoustic guitar
+        Parlor guitar [4] | parlour guitar
+        Travel guitar [4]
+        Gypsy jazz guitar [5] | selmer guitar | maccaferri guitar | manouche guitar
+      Electric guitar [1] | electric | e-guitar
+        Solid-body electric guitar [3] | solid body guitar | solidbody
+        Hollow-body electric guitar [3] | hollow body guitar | hollowbody
+        Semi-hollow electric guitar [4] | semi-hollow | semi hollow | semi-acoustic guitar
+        Stratocaster [2] | strat | fender stratocaster
+        Telecaster [3] | tele | fender telecaster
+        Les Paul [2] | gibson les paul
+        Gibson SG [3] | sg
+        Flying V [4] | gibson flying v
+        Gibson Explorer [4] | explorer
+        Superstrat [5]
+        Double-neck guitar [4] | doubleneck guitar | double neck guitar
+        Headless guitar [5]
+      Bass guitar [1] | bass | electric bass | base guitar
+        Fretless bass [3] | fretless
+        Five-string bass [3] | 5-string bass | 5 string bass
+        Six-string bass [4] | 6-string bass | 6 string bass
+        Acoustic bass guitar [3] | acoustic bass
+        Precision Bass [3] | p-bass | p bass | fender precision
+        Jazz Bass [3] | j-bass | j bass | fender jazz bass
+        Short-scale bass [5] | short scale bass
+        Violin bass [4] | beatle bass | hofner bass
+        Bass VI [5] | fender bass vi
+      Steel guitar [3] | steel
+        Lap steel guitar [2] | lap steel | hawaiian guitar | hawaiian steel guitar
+        Pedal steel guitar [1] | pedal steel
+        Console steel guitar [4] | console steel | table steel
+      Seven-string guitar [3] | 7-string guitar | 7 string guitar
+      Eight-string guitar [4] | 8-string guitar | 8 string guitar
+      Baritone guitar [4]
+      Tenor guitar [4]
+      Harp guitar [4]
+      Cigar box guitar [4] | cigar-box guitar | cigarbox guitar
+      Russian guitar [5] | russian seven-string guitar | semistrunnaya
+      Requinto [5] | requinto guitar
+      Guitarrón [5] | guitarron | guitarron mexicano
+      Vihuela [4] | vihuela mexicana
+      Bajo sexto [5] | bajo quinto
+      Jarana [5] | jarana jarocha
+      Tres [4] | cuban tres | tres cubano
+      Cuatro [4] | venezuelan cuatro | puerto rican cuatro
+      Tiple [5]
+      Viola caipira [5] | viola brasileira
+      Cavaquinho [4] | cavaco
+      Timple [5]
+    Ukulele [1] | uke | ukelele | ukalele | ukulale | ukelili
+      Soprano ukulele [1] | standard ukulele | soprano uke
+      Concert ukulele [2] | concert uke
+      Tenor ukulele [2] | tenor uke
+      Baritone ukulele [3] | baritone uke
+      Bass ukulele [4] | u-bass | ubass
+      Sopranino ukulele [5]
+      Pineapple ukulele [4] | pineapple uke
+      Banjolele [4] | banjo ukulele | banjo uke | banjulele
+      Guitalele [4] | guilele | guitarlele
+      Electric ukulele [4]
+      Taropatch [5] | taropatch fiddle
+    Banjo [1] | banjoe
+      Five-string banjo [1] | 5-string banjo | 5 string banjo | bluegrass banjo
+      Tenor banjo [2] | irish banjo
+      Plectrum banjo [3]
+      Six-string banjo [3] | banjitar | guitjo | banjo guitar
+      Open-back banjo [3] | clawhammer banjo | open back banjo
+      Resonator banjo [3]
+      Banjo mandolin [4] | mandolin banjo | banjolin
+      Cello banjo [5]
+      Bass banjo [5]
+      Electric banjo [4]
+      Gourd banjo [4] | minstrel banjo
+    Mandolin family [2]
+      Mandolin [1] | mandoline | mandolino | madolin
+        Neapolitan mandolin [3] | bowl-back mandolin | bowlback mandolin | roundback mandolin
+        F-style mandolin [2] | f-style | f5 mandolin
+        A-style mandolin [2] | a-style
+        Electric mandolin [3]
+        Milanese mandolin [5] | lombardic mandolin
+      Mandola [3] | tenor mandola
+      Octave mandolin [3] | octave mandola
+      Mandocello [4]
+      Mandobass [5] | mando-bass
+    Lute family [2]
+      Lute [1] | european lute | luth | laute
+        Renaissance lute [3]
+        Baroque lute [3]
+        Archlute [4] | arch lute | arciliuto
+        Theorbo [3] | chitarrone | tiorba
+        Mandora [5] | gallichon
+        Lute-guitar [5] | lute guitar | gitarrenlaute
+      Oud [1] | ud | 'ud | ood | aoud | oude
+        Arabic oud [3]
+        Turkish oud [3]
+        Electric oud [4]
+      Sitar [1] | sitaar | citar
+        Electric sitar [4] | coral sitar
+      Sarod [3] | sarode
+      Veena [3] | vina | veenai
+        Saraswati veena [2] | sarasvati vina
+        Rudra veena [3] | been | bin | rudra vina
+        Chitra veena [4] | gottuvadhyam | chitravina
+        Vichitra veena [4] | vichitra vina
+      Tanpura [3] | tambura | tanpoora | tamboura | tanbura
+      Surbahar [5]
+      Pipa [2] | p'i-p'a | pi pa
+      Biwa [3]
+        Gakubiwa [5] | gaku biwa
+        Satsuma biwa [5]
+        Chikuzen biwa [5]
+      Shamisen [2] | samisen | sangen
+        Tsugaru-jamisen [4] | tsugaru shamisen | tsugaru jamisen
+      Sanshin [4] | jabisen
+      Sanxian [4] | san xian
+      Ruan [4] | ruanxian | ruanqin
+      Liuqin [5]
+      Yueqin [4] | moon guitar | moon lute | yue qin
+      Bouzouki [2] | buzuki | bouzouky | busuki
+        Greek bouzouki [2]
+        Irish bouzouki [3]
+      Baglama [3] | bağlama | saz
+        Cura [5] | cura saz
+      Balalaika [2] | balalaica
+        Prima balalaika [3]
+        Sekunda balalaika [4] | secunda balalaika
+        Alto balalaika [4]
+        Bass balalaika [4]
+        Contrabass balalaika [3]
+      Domra [4]
+      Tar [3] | persian tar | azerbaijani tar | tār
+      Setar [4] | sehtar
+      Dutar [4] | dotar | du tar
+      Tanbur [4] | tambur | tanboor
+      Dombra [4] | dombyra
+      Komuz [5] | qomuz
+      Rubab [4] | robab | rabob
+      Charango [3]
+        Ronroco [5]
+        Walaycho [5] | hualaycho
+      Cittern [4] | cithren
+        Portuguese guitar [3] | guitarra portuguesa | fado guitar
+        English guitar [5]
+      Gittern [5]
+      Bandura [4]
+      Kobza [5]
+      Bandurria [4]
+      Laúd [5] | laud
+      Tamburica [5] | tamburitza
+      Ngoni [3] | n'goni | koni
+      Xalam [5] | khalam
+      Gimbri [3] | guembri | sintir | hajhouj | gumbri
+      Akonting [5] | ekonting
+      Cümbüş [5] | cumbus
+      Lavta [5]
+      Sape [5] | sapeh | sampeq
+      Dranyen [5] | tibetan lute | dramyin
+      Pandura [5] | pandoura
+      Panduri [5]
+      Buzuq [5] | buzuk
+      Kabosy [5]
+    Harp [1] | harpe
+      Concert harp [1] | pedal harp | orchestral harp | classical harp
+      Lever harp [2] | celtic harp | folk harp
+      Irish harp [3] | cláirseach | clarsach
+      Welsh triple harp [4] | triple harp | telyn deires
+      Paraguayan harp [4] | arpa paraguaya
+      Arpa llanera [5] | venezuelan harp | llanera harp
+      Mexican harp [5] | arpa jarocha
+      Electric harp [3]
+      Cross-strung harp [5] | chromatic harp
+      Kora [2] | korah | cora
+      Kamale ngoni [5] | kamalen ngoni | kamele ngoni
+      Bolon [5] | bolombatto
+      Adungu [5]
+      Ennanga [5]
+      Ngombi [5]
+      Saung [4] | saung-gauk | saung gauk | burmese harp
+      Konghou [4] | kong hou
+      Chang [5] | chang harp | persian harp
+      Aeolian harp [4] | wind harp | eolian harp
+      Angular harp [5]
+      Bow harp [5] | arched harp
+      Gothic harp [5]
+    Lyre [3]
+      Kithara [3] | cithara
+      Phorminx [5]
+      Barbiton [5] | barbitos
+      Krar [4] | kirar
+      Begena [5] | bagana
+      Nyatiti [5]
+      Simsimiyya [5] | simsimiya
+      Kissar [5] | kisser
+      Anglo-Saxon lyre [4] | rotte | germanic lyre
+      Kravik lyre [5]
+      Crwth [4] | crowd | crwd | cruit
+      Jouhikko [5] | jouhikantele
+      Tallharpa [5] | stråkharpa | strakharpa
+      Lyre-guitar [5] | lyre guitar
+    Zither family [2] | zither
+      Concert zither [2] | alpine zither | austrian zither | bavarian zither
+      Autoharp [1] | chord zither | auto harp
+      Hammered dulcimer [2] | hammer dulcimer
+        Santur [3] | persian santur | santour
+        Santoor [3] | indian santoor | shata tantri veena
+        Cimbalom [2] | cymbalom | czimbalom | tsymbaly | tambal | tsimbl
+        Yangqin [3] | yang qin | chinese hammered dulcimer
+        Khim [4]
+        Hackbrett [4]
+        Salterio [5]
+        Santouri [5] | santuri
+        Đàn tam thập lục [5] | dan tam thap luc
+      Appalachian dulcimer [2] | mountain dulcimer | lap dulcimer | dulcimer | fretted dulcimer | dulcimore
+      Psaltery [3] | psaltry
+        Bowed psaltery [2]
+      Kantele [3]
+      Kanklės [5] | kankles
+      Kokle [5]
+      Kannel [5]
+      Gusli [4] | gusly | husli
+      Qanun [3] | kanun | kanoon | qanoon
+      Guzheng [2] | zheng | gu zheng | chinese zither
+      Guqin [3] | qin | ch'in | gu qin
+      Koto [2] | japanese zither
+      Gayageum [3] | kayagum | gayagum | kayageum
+      Geomungo [4] | komungo
+      Ajaeng [5]
+      Đàn tranh [4] | dan tranh
+      Đàn bầu [4] | dan bau
+      Yatga [5] | yatag
+      Kacapi [5] | kecapi
+      Valiha [4]
+      Inanga [5]
+      Mvet [5]
+      Swarmandal [4] | surmandal | swaramandal
+      Diddley bow [4] | diddly bow
+      Monochord [5]
+      Langeleik [5] | langleik
+      Scheitholt [5]
+      Épinette des Vosges [5] | epinette des vosges
+      Hummel [5] | humle
+      Marxophone [5]
+      Ukelin [5]
+    Bowed string instrument [2] | bowed strings | bowed instrument
+      Violin [1] | fiddle | vioin | violine | voilin | violen
+        Electric violin [2] | e-violin
+        Baroque violin [3]
+        Five-string violin [4] | 5-string violin
+        Hardanger fiddle [3] | hardingfele | hardanger
+        Stroh violin [4] | phonofiddle | horn violin
+        Pochette [5] | kit violin | dancing master's kit
+        Silent violin [5]
+        Violino piccolo [5]
+      Viola [1] | viola da braccio
+        Electric viola [3]
+        Baroque viola [4]
+        Tenor viola [5]
+        Viola pomposa [5]
+      Cello [1] | violoncello | chello | 'cello | cellow
+        Electric cello [2]
+        Baroque cello [3]
+        Violoncello piccolo [4] | piccolo cello
+        Five-string cello [5]
+      Double bass [2] | upright bass | contrabass | string bass | bass fiddle | stand-up bass | standup bass | doghouse bass | double base
+        Electric upright bass [2] | eub | electric double bass
+        Octobass [4] | octobasse
+        Five-string double bass [4]
+      Viol [3] | viola da gamba | gamba
+        Treble viol [3] | descant viol
+        Tenor viol [3]
+        Bass viol [2] | bass gamba
+        Violone [4] | great bass viol
+        Pardessus de viole [5] | pardessus
+        Viola d'amore [3] | viola d amore | viole d'amour
+        Lirone [5] | lira da gamba
+        Baryton [5]
+        Viola bastarda [5]
+      Huqin [4] | hu qin | chinese fiddle
+        Erhu [1] | er hu | er-hu | chinese violin
+        Gaohu [3] | yuehu
+        Zhonghu [3]
+        Banhu [3]
+        Jinghu [3]
+        Jing erhu [4]
+        Gehu [4]
+        Dahu [5]
+        Sihu [5]
+        Yehu [4]
+        Leiqin [5]
+        Haegeum [4] | haegum
+        Đàn nhị [5] | dan nhi
+      Morin khuur [3] | horsehead fiddle | horse head fiddle | matouqin | morin huur
+      Sarangi [3] | saarangi
+      Esraj [4]
+      Dilruba [4]
+      Sarinda [5]
+      Kamancheh [4] | kamancha | kamanche | kamanja | kemancheh
+      Kemenche [4] | kemençe | pontic lyra
+      Rebab [4] | rababa | rebaba | rabab
+      Rebec [4] | rebecke | rubebe
+      Lyra [4] | cretan lyra
+      Gadulka [5]
+      Gusle [5] | gusla | lahuta
+      Igil [5]
+      Kokyū [4] | kokyu
+      Masenqo [5] | masinko | masenko
+      Imzad [5]
+      Goje [5] | goge
+      Nyckelharpa [3] | keyed fiddle | nyckel harpa | key harp
+      Hurdy-gurdy [3] | hurdy gurdy | hurdygurdy | wheel fiddle | vielle à roue | vielle a roue
+        Organistrum [5]
+        Symphonia [5]
+        Electric hurdy-gurdy [5] | electric hurdy gurdy
+      Tromba marina [5] | trumpet marine | nun's fiddle
+      Vielle [5] | fidel | fiedel | medieval fiddle
+      Lira da braccio [5]
+      Arpeggione [5] | guitar violoncello
+      Ravanahatha [5] | ravanhatta | ravanastron
+      Kobyz [5] | qobyz | kyl-kobyz
+      Ghaychak [5] | ghichak | gheychak
+      Saw duang [5] | so duang
+      Saw u [5] | so u
+      Rabeca [5]
+    Musical bow [4]
+      Berimbau [2] | berimbau de barriga
+      Mouth bow [4]
+      Umakhweyana [5]
+      Uhadi [5]
+    Ektara [3] | iktar | ektar | iktara | gopichand
+    Washtub bass [4] | gutbucket | washtub | tea chest bass | tea-chest bass
+    Chapman Stick [5] | chapman stick | the stick
+  Wind instrument [1] | wind | winds | aerophone
+    Woodwind instrument [1] | woodwind | woodwinds | wood wind
+      Flute [1] | flut | floot
+        Concert flute [1] | western concert flute | c flute | transverse flute | boehm flute | silver flute
+        Piccolo [1] | picolo | piccalo | piccolo flute
+        Alto flute [2]
+        Bass flute [3]
+        Contrabass flute [4]
+        Subcontrabass flute [5]
+        Flûte d'amour [5] | flute d'amour | flauto d'amore
+        Baroque flute [3] | traverso | flauto traverso
+        Irish flute [3] | wooden flute | simple-system flute | simple system flute
+        Fife [2]
+        Bansuri [2] | bansri | basuri
+        Venu [4] | carnatic flute | kuzhal
+        Dizi [3] | di zi | chinese flute | ti-tzu
+        Xiao [4] | dongxiao | hsiao
+        Shakuhachi [3] | shakuhatchi
+        Shinobue [4] | takebue
+        Ryūteki [5] | ryuteki
+        Nohkan [5] | noh flute | nōkan
+        Daegeum [4] | taegum | daegum
+        Danso [5] | tanso
+        Ney [3] | nay
+        Kaval [4]
+        Quena [3] | kena
+        Pinkillu [5] | pinkillo
+        Tarka [5] | tarca
+        Washint [5]
+        Suling [4] | seruling
+        Atenteben [5]
+        Khlui [5]
+        Native American flute [3] | love flute | native flute | plains flute
+        Fujara [4]
+        Overtone flute [5] | koncovka | seljefløyte | willow flute
+        Tin whistle [2] | penny whistle | pennywhistle | irish whistle | tinwhistle | feadóg
+          Low whistle [3]
+        Flageolet [4]
+        Tabor pipe [4] | three-hole pipe | pipe and tabor | galoubet | txistu
+        Tonette [5]
+        Pan flute [2] | panpipe | pan pipes | syrinx | pan-pipe
+          Siku [3] | zampoña | zampona
+          Nai [3] | romanian pan flute | nai flute
+          Rondador [4]
+          Antara [4]
+          Paixiao [5] | pai xiao
+        Ocarina [2] | okarina
+          Transverse ocarina [3] | sweet potato
+          Pendant ocarina [3]
+          Multi-chamber ocarina [4] | double ocarina | triple ocarina
+          Xun [4] | hsun
+          Gemshorn [5]
+        Nose flute [4] | nasal flute | ohe hano ihu
+        Slide whistle [3] | swanee whistle | piston flute | lotus flute
+      Recorder [1] | recoder | block flute | blockflöte | blockflute | flauto dolce
+        Garklein recorder [5] | garklein
+        Sopranino recorder [3]
+        Soprano recorder [1] | descant recorder | descant
+        Alto recorder [2] | treble recorder
+        Tenor recorder [2]
+        Bass recorder [3]
+        Great bass recorder [4]
+        Contrabass recorder [4]
+        Paetzold recorder [5] | paetzold | square recorder
+      Clarinet [1] | clarinette | clarinett | clarnet | clarionet | clairnet
+        B-flat clarinet [1] | bb clarinet | soprano clarinet | b flat clarinet
+        A clarinet [3]
+        E-flat clarinet [3] | eb clarinet | e flat clarinet
+        C clarinet [4]
+        Piccolo clarinet [5] | a-flat clarinet
+        Alto clarinet [3]
+        Bass clarinet [2]
+        Contra-alto clarinet [4] | contralto clarinet
+        Contrabass clarinet [4]
+        Octocontrabass clarinet [5]
+        Basset horn [4] | basset-horn
+        Basset clarinet [5]
+        Chalumeau [4]
+        Tárogató [5] | tarogato
+        Launeddas [5]
+        Mijwiz [5] | mijwez
+        Arghul [5] | argul
+        Zummara [5] | zumarra
+        Alboka [5]
+        Pibgorn [5] | hornpipe
+        Diple [5]
+        Sipsi [5]
+        Birbynė [5] | birbyne
+      Saxophone [1] | sax | saxaphone | saxophon | saxofone | saxofon
+        Soprillo [5] | piccolo saxophone | sopranissimo saxophone
+        Sopranino saxophone [4] | sopranino sax
+        Soprano saxophone [2] | soprano sax
+        Alto saxophone [1] | alto sax
+        Tenor saxophone [1] | tenor sax
+        Baritone saxophone [2] | bari sax | baritone sax | bari
+        Bass saxophone [3] | bass sax
+        Contrabass saxophone [4] | contrabass sax
+        Subcontrabass saxophone [5] | tubax
+        C melody saxophone [4] | c-melody sax | c melody sax
+        Mezzo-soprano saxophone [5] | f mezzo-soprano saxophone
+        Xaphoon [5] | pocket sax | bamboo sax
+      Oboe [1] | hautbois | hautboy | obo
+        Cor anglais [2] | english horn
+        Oboe d'amore [3] | oboe damore
+        Oboe da caccia [4]
+        Bass oboe [4] | baritone oboe
+        Heckelphone [4] | heckelphon
+        Piccolo oboe [5] | oboe musette | piccoloboe
+        Baroque oboe [3]
+        Lupophone [5]
+      Bassoon [1] | fagott | fagotto | basoon
+        Contrabassoon [2] | double bassoon | contrafagotto | contra bassoon
+        Tenoroon [4] | tenor bassoon
+        Dulcian [4] | curtal | dulzian
+        Baroque bassoon [3]
+        French bassoon [4] | basson | buffet bassoon
+        Contraforte [5]
+      Shawm [3] | schalmei | shalmei
+        Zurna [3] | surnay | sorna | surna | zorna
+        Suona [3] | chinese shawm | haidi
+        Shehnai [2] | shahnai | shenai
+        Nadaswaram [3] | nagaswaram | nadhaswaram | nagasvaram
+        Bombarde [4]
+        Dulzaina [4]
+        Gralla [5]
+        Tenora [4]
+        Tible [5]
+        Taepyeongso [5] | hojeok | taepyungso
+        Sopila [5] | sopele
+        Mizmar [4]
+        Rhaita [5] | ghaita
+        Hne [5]
+        Piffero [5]
+      Crumhorn [4] | krummhorn | cromorne
+      Rackett [5] | racket | sausage bassoon
+      Duduk [3] | doudouk | tsiranapogh
+      Balaban [5] | balaman | balabon
+      Mey [5]
+      Hichiriki [4]
+      Piri [4]
+      Guan [5] | guanzi
+      Cornamuse [5]
+      Kortholt [5]
+      Sarrusophone [4]
+      Bagpipe [2] | bagpipes | pipes | bag pipe
+        Great Highland bagpipe [1] | highland bagpipe | scottish bagpipe | highland pipes
+        Uilleann pipes [2] | irish pipes | union pipes | uillean pipes | ullian pipes | elbow pipes
+        Northumbrian smallpipes [3] | northumbrian pipes
+        Scottish smallpipes [4] | smallpipes
+        Border pipes [4] | lowland pipes
+        Gaita [3] | gaita gallega | galician bagpipe | gaita asturiana
+        Musette de cour [5] | musette
+        Cabrette [5]
+        Biniou [5]
+        Zampogna [4]
+        Säckpipa [5] | swedish bagpipe | sackpipa
+        Dudy [5]
+        Bock [5]
+        Gaida [4] | gajde | gajda
+        Tulum [5]
+        Duda [5] | hungarian bagpipe
+        Volynka [5]
+        Tsampouna [5] | tsambouna
+        Mashak [5] | mashq
+        Dudelsack [5] | german bagpipe
+        Cornemuse [5] | french bagpipe
+    Brass instrument [1] | brass | brasswind | brass wind
+      Trumpet [1] | trumpit | trumpette | trompet
+        B-flat trumpet [1] | bb trumpet | b flat trumpet
+        C trumpet [2]
+        D trumpet [4]
+        E-flat trumpet [4] | eb trumpet
+        Piccolo trumpet [2]
+        Pocket trumpet [3]
+        Bass trumpet [3]
+        Slide trumpet [4]
+        Natural trumpet [3] | baroque trumpet
+        Herald trumpet [4] | fanfare trumpet | aida trumpet
+        Rotary trumpet [4] | rotary-valve trumpet | german trumpet
+        Plastic trumpet [5] | ptrumpet
+        Quarter-tone trumpet [5]
+        Keyed trumpet [5]
+      Cornet [2] | cornette
+        B-flat cornet [2]
+        Soprano cornet [3] | e-flat cornet | eb cornet
+        Echo cornet [5]
+      Flugelhorn [2] | flugel horn | fluegelhorn | flügelhorn | flugel
+      Trombone [1] | trombon | tromebone
+        Tenor trombone [1]
+        Bass trombone [2]
+        Alto trombone [3]
+        Soprano trombone [4]
+        Contrabass trombone [4]
+        Valve trombone [3]
+        Sackbut [3] | sacbut | sagbut
+        Superbone [5]
+        Plastic trombone [5] | pbone | p-bone
+        Buccin [5]
+      French horn [1] | horn
+        Single horn [3] | single french horn
+        Double horn [2] | double french horn
+        Triple horn [4]
+        Descant horn [4]
+        Natural horn [3] | hand horn | baroque horn
+        Vienna horn [4] | viennese horn
+        Wagner tuba [3] | wagnertuba | bayreuth tuba
+      Mellophone [2] | mello
+      Tuba [1] | tooba
+        BB-flat tuba [3] | bbb tuba | b-flat tuba
+        CC tuba [3] | c tuba
+        E-flat tuba [3] | eb tuba
+        F tuba [3]
+        Sousaphone [1] | susaphone
+        Helicon [3]
+        Subcontrabass tuba [5]
+        Cimbasso [4]
+      Euphonium [2] | euphonion | euphoneum | euph
+      Baritone horn [3] | baritone | bari horn
+      Alto horn [3] | tenor horn | e-flat horn | althorn
+      Saxhorn [4]
+      Bugle [2] | bugel
+        Keyed bugle [4] | kent bugle
+        Marching bugle [4] | drum corps bugle
+      Ophicleide [4] | ophecleide
+      Serpent [4]
+      Cornett [4] | zink | cornetto | zinck
+      Post horn [4] | posthorn
+      Hunting horn [4] | cor de chasse | trompe de chasse
+      Alphorn [3] | alpenhorn | alp horn | alpine horn
+      Didgeridoo [2] | didjeridu | didgeridu | didge | yidaki | digeridoo
+      Shofar [3] | shophar
+      Conch [3] | conch shell | shankha | seashell horn
+      Vuvuzela [3] | lepatata
+      Lur [5] | bronze lur
+      Carnyx [5]
+      Dungchen [5] | tibetan horn | radong | ragdung
+      Kudu horn [5]
+      Olifant [5] | oliphant
+      Nafir [5]
+      Karnay [5] | karnai
+    Free reed instrument [3] | free reed | free-reed
+      Harmonica [1] | mouth organ | harmonika | blues harp | french harp | harmonicca
+        Diatonic harmonica [1] | blues harmonica | richter harmonica | 10-hole harmonica
+        Chromatic harmonica [2]
+        Tremolo harmonica [3]
+        Octave harmonica [4]
+        Bass harmonica [4]
+        Chord harmonica [5]
+      Accordion [1] | accordian | acordion | accordeon | squeezebox | squeeze box | accordéon
+        Piano accordion [1]
+        Chromatic button accordion [2] | button accordion | chromatic accordion
+        Diatonic button accordion [2] | melodeon | diatonic accordion | button box
+        Bayan [3] | bajan
+        Garmon [4] | garmoshka
+        Schwyzerörgeli [5] | schwyzerorgeli
+        Steirische Harmonika [5] | steirische
+        Cajun accordion [4]
+        Club accordion [5]
+        Trikitixa [5] | trikiti
+        Digital accordion [4] | v-accordion
+        Free-bass accordion [5] | free bass accordion | converter accordion
+      Concertina [2]
+        English concertina [2]
+        Anglo concertina [2]
+        Duet concertina [3]
+        Bandoneón [2] | bandoneon | bandonion | bandonéon
+        Chemnitzer concertina [4] | chemnitzer
+      Melodica [2] | pianica | blow-organ | keyboard harmonica
+      Accordina [5]
+      Sheng [3] | chinese mouth organ
+      Shō [4] | sho
+      Saenghwang [5]
+      Khaen [3] | khene | khen | kaen | khène
+      Hulusi [3] | cucurbit flute | gourd flute
+      Bawu [4] | ba wu
+      Pitch pipe [5]
+    Whistle [3]
+      Pea whistle [3] | referee whistle | sports whistle
+      Bird whistle [4] | warbler | water whistle
+      Train whistle [4]
+      Bosun's whistle [5] | boatswain's call | bosun pipe
+      Samba whistle [5] | apito
+    Kazoo [2] | kazzoo | gazoo
+    Bullroarer [4] | bull-roarer | turndun
+    Jug [4] | jug band jug | moonshine jug
+  Percussion instrument [1] | percussion
+    Drum [1] | drumm
+      Snare drum [1] | snare | side drum | snaredrum
+        Marching snare drum [2] | marching snare
+        Piccolo snare drum [3] | piccolo snare
+        Field drum [4] | parade drum
+        Caixa [4] | caixa de guerra
+      Bass drum [1] | kick drum | kick | bassdrum | base drum
+        Concert bass drum [3] | gran cassa
+        Marching bass drum [2]
+        Bombo legüero [5] | bombo leguero | bombo
+        Surdo [3]
+        Davul [4] | tapan | tupan | daouli
+        Zabumba [5]
+      Tom-tom [1] | tom | tomtom | tom tom
+        Floor tom [1] | floor tom-tom
+        Rack tom [2] | mounted tom | hanging tom
+        Roto-tom [4] | rototom
+        Octoban [5]
+        Concert tom [4] | single-headed tom
+        Gong drum [5] | gong bass drum
+      Drum kit [1] | drum set | drumset | trap set | trap kit | drumkit | traps
+        Acoustic drum kit [2] | acoustic drums
+        Electronic drum kit [2] | electronic drums | e-drums | electric drums | e-kit
+        Jazz kit [4] | bebop kit
+        Hybrid drum kit [4] | hybrid kit
+        Cocktail drum kit [5] | cocktail kit | cocktail drum
+      Timpani [1] | kettledrum | kettle drum | tympani | timpany | timpano | tympany
+        Pedal timpani [3] | machine timpani
+        Baroque timpani [4] | hand-tuned timpani
+        Naker [5] | nakers
+        Naqareh [4] | naqqara | nagara | nakkare
+      Marching tenors [4] | quads | quints | multi-tenors | tenors
+      Tenor drum [5]
+      Hand drum [2]
+        Bongo [1] | bongo drum
+        Conga [1] | conga drum
+          Quinto [3]
+          Tumba [3] | tumbadora
+        Djembe [1] | jembe | djembé | jambe | djimbe
+        Tabla [2]
+        Cajón [2] | cajon | box drum | cajon drum
+          Peruvian cajón [4] | cajon peruano | peruvian cajon
+          Cajón de rumba [5] | cuban cajon | cajon de rumba
+        Darbuka [2] | doumbek | dumbek | darbouka | darabukka | tarabuka | derbake | goblet drum
+        Tombak [4] | tonbak | zarb | donbak
+        Udu [4] | udu drum | pot drum
+        Ashiko [4]
+        Bougarabou [5]
+        Mridangam [3] | mridanga | mrdangam | mirudangam
+        Pakhawaj [4] | pakhavaj
+        Dholak [3] | dholki
+        Khol [5]
+        Thavil [5] | tavil
+        Tsuzumi [4] | kotsuzumi | otsuzumi
+        Janggu [4] | janggo | changgo | changgu
+        Batá drum [4] | bata | bata drum | batá
+        Atabaque [4]
+        Kpanlogo [5] | kpanlogo drum
+        Pahu [5]
+        Ipu [5]
+        Damaru [4] | damru
+        Kebero [5] | kebaro
+        Sabar [5]
+        Water drum [5]
+      Frame drum [2] | framedrum
+        Bodhrán [1] | bodhran | bowron
+        Daf [2] | def | dap | duff
+        Bendir [3]
+        Rebana [4] | terbang
+        Doira [4] | dayereh | dayre | doyra
+        Tamborim [3]
+        Pandero [4]
+        Shaman drum [3] | shamanic drum | sami drum
+        Uchiwa daiko [5] | uchiwa-daiko | fan drum
+        Adufe [5]
+        Tof [5] | toph
+      Talking drum [2] | tama
+        Dùndún [3] | dundun
+        Gangan [4]
+        Kalangu [4]
+        Atumpan [4]
+        Lunna [5] | lunsi
+      Taiko [2] | japanese drum | taiko drum
+        Ō-daiko [2] | odaiko | o-daiko
+        Shime-daiko [3] | shime daiko | shimedaiko
+        Nagadō-daiko [3] | nagado-daiko | nagado daiko | miya-daiko
+        Okedō-daiko [4] | okedo-daiko | okedo
+        Hira-daiko [4] | hiradaiko
+        Den-den daiko [5] | den den daiko | dendendaiko
+      Friction drum [4]
+        Cuíca [2] | cuica
+        Zambomba [3]
+        Rommelpot [4]
+        Lion's roar [4] | string drum | lions roar
+        Putipù [5] | putipu | caccavella
+      Dunun [3] | doundoun | djun djun
+        Dundunba [4] | doundounba
+        Sangban [4] | sangba
+        Kenkeni [4]
+      Dhol [3] | dhol drum | punjabi dhol
+      Chenda [5]
+      Timbales [2] | timbale | pailas
+      Repinique [4] | repique | repenique
+      Tabor [4] | tabor drum
+      Huehuetl [5]
+      Ocean drum [4] | wave drum
+      Spring drum [5] | thunder drum | thunder tube
+    Cymbal [1] | cymbol | symbol | cimbal
+      Crash cymbal [1] | crash
+      Ride cymbal [1] | ride
+      Hi-hat [1] | hihat | high hat | hi hat | high-hat
+      Splash cymbal [2] | splash
+      China cymbal [3] | chinese cymbal | china
+      Sizzle cymbal [4] | sizzle
+      Crash-ride cymbal [4] | crash ride
+      Bell cymbal [4] | ice bell
+      Suspended cymbal [3]
+      Clash cymbals [2] | orchestral cymbals | hand cymbals | marching cymbals | concert cymbals
+      Stack cymbal [5] | stacker | cymbal stack
+      Swish cymbal [5] | swish
+      Finger cymbal [3] | zill | zil | sagat
+      Tingsha [5]
+      Crotales [3] | antique cymbals | crotale
+      Manjira [4] | manjeera | jhanj
+      Ching [4] | chhing
+    Gong [2]
+      Tam-tam [2] | tamtam | tam tam
+      Chau gong [3] | chao gong
+      Bossed gong [4] | nipple gong | knobbed gong | button gong
+      Wind gong [4] | feng gong
+      Chinese opera gong [4] | opera gong | peking opera gong
+      Water gong [5]
+      Kulintang [4] | kolintang
+      Kkwaenggwari [5] | kkwaenggari
+      Jing [5] | korean gong
+      Agung [5]
+      Khong wong [5] | gong wong
+    Gamelan instrument [4] | gamelan | gamelan percussion
+      Gong ageng [3] | great gong
+      Kempul [3]
+      Kenong [3]
+      Kethuk [4] | ketuk
+      Kempyang [5]
+      Bonang [3]
+        Bonang barung [4]
+        Bonang panerus [5]
+      Saron [2]
+        Saron demung [4] | demung
+        Saron barung [4]
+        Saron peking [4] | peking | saron panerus
+      Slenthem [4] | slentem
+      Gender [3] | gendèr
+        Gender barung [5]
+        Gender panerus [5]
+      Gambang [4]
+      Celempung [5] | celimpung
+      Siter [5]
+      Kendang [3] | kendhang | gendang
+      Gangsa [4]
+      Ugal [5]
+      Reyong [4] | reong
+      Trompong [5]
+      Jegogan [5]
+      Ceng-ceng [4] | ceng ceng | cengceng
+      Kemanak [5]
+    Mallet percussion [2] | keyboard percussion | mallets | tuned percussion | pitched percussion
+      Xylophone [1] | zylophone | xylaphone | xilophone | xylophon
+        Xylorimba [5]
+        Toy xylophone [4]
+      Marimba [1] | marimba
+        Bass marimba [4]
+        Five-octave marimba [4] | 5-octave marimba | 5 octave marimba
+        Marimba de chonta [5]
+      Vibraphone [1] | vibes | vibraharp | vibe | vibraphon
+      Glockenspiel [1] | glock | orchestra bells | glockenspeil
+        Keyboard glockenspiel [5] | keyed glockenspiel
+        Bell lyra [4] | lyra glockenspiel | marching glockenspiel | bell lyre
+      Tubular bells [2] | chimes | orchestral chimes | tubular chimes
+      Metallophone [4] | metalophone
+      Balafon [3] | balaphone | balafo
+      Gyil [5] | gyl
+      Amadinda [5]
+      Akadinda [5]
+      Embaire [5]
+      Timbila [5]
+      Ranat [4]
+        Ranat ek [4]
+        Ranat thum [5]
+      Lithophone [5] | stone xylophone
+      Jal tarang [5] | jaltarang | jal tarangam
+    Steelpan [2] | steel drum | steel pan | steeldrum | pan drum
+      Tenor pan [2] | lead pan | soprano pan
+      Double tenor pan [3] | double tenor
+      Double second pan [3] | double second
+      Guitar pan [4] | double guitar
+      Cello pan [4] | triple cello | four cello
+      Bass pan [3] | six bass | nine bass
+    Handpan [3] | hang | hang drum | pantam | hand pan
+    Tongue drum [3] | steel tongue drum | tank drum
+    Slit drum [3] | log drum | slit gong
+      Mokugyo [3] | wooden fish | muyu | moktak
+      Teponaztli [5] | teponaztle
+      Garamut [5]
+      Lali [5]
+      Kentongan [5] | kulkul
+    Woodblock [2] | wood block | wooden block | wood-block
+    Temple block [3]
+    Clave [2] | claves | clave sticks
+    Castanet [2] | castañuelas | castanuelas | palillos
+    Triangle [1]
+    Tambourine [1] | tamborine | timbrel | tamb | tambourin
+      Headless tambourine [3] | jingle ring
+      Pandeiro [3]
+      Riq [3] | riqq | req | rik
+      Kanjira [3] | khanjira | ganjira
+      Buben [5]
+      Pandereta [5]
+    Bell [2]
+      Handbell [2] | hand bell
+      Sleigh bell [2] | jingle bell
+      Cowbell [1] | cow bell | cencerro
+      Church bell [2]
+      Carillon [4]
+      Agogô [3] | agogo | agogo bell
+      Gankogui [5]
+      Singing bowl [2] | tibetan singing bowl | standing bell
+      Wind chime [3] | windchime
+      Bell tree [4]
+      Ghanta [5] | ghanti
+      Bonshō [5] | bonsho | temple bell
+      Ghungroo [4] | ghungru | ghunghroo | ankle bells
+      Bell plate [5] | plate bell
+    Rattle [2] | shaker
+      Maraca [1] | rumba shaker | maracca | marraca
+      Egg shaker [2] | shaker egg
+      Shekere [3] | shekeré | sekere | shakere
+      Axatse [5]
+      Cabasa [3] | afuche | afuche-cabasa
+      Caxixi [4]
+      Ganzá [4] | ganza | chocalho
+      Rainstick [2] | rain stick | palo de lluvia
+      Sistrum [4] | seistron
+      Angklung [4]
+      Chajchas [5]
+      Kayamb [5]
+      Hosho [5]
+      Gourd rattle [4]
+    Scraper [4] | scraped idiophone
+      Güiro [1] | guiro | gourd scraper
+      Güira [4] | guira
+      Washboard [2] | rubboard | frottoir | zydeco washboard
+      Reco-reco [4] | reco reco
+      Quijada [4] | jawbone
+    Lamellophone [4] | thumb piano | lamellaphone
+      Mbira [2] | sansa | mbira dzavadzimu
+      Kalimba [1]
+      Likembe [4] | likimbe
+      Marímbula [4] | marimbula | rumba box
+      Array mbira [5]
+      Sansula [5]
+      Music box [3] | musical box
+      Jew's harp [2] | jaw harp | mouth harp | jews harp | juice harp | trump | guimbarde | jaws harp | jew harp
+        Morsing [3] | morchang
+        Khomus [3] | komus | vargan
+        Kouxian [4]
+        Đàn môi [4] | dan moi
+        Kubyz [5] | kubiz
+        Angkuoch [5]
+        Doromb [5]
+    Musical saw [3] | singing saw | saw | bowed saw
+    Spoons [3]
+    Bones [4] | rhythm bones
+    Glass harmonica [4] | armonica | glass armonica | bowl organ
+    Glass harp [4] | singing glasses | musical glasses | wine glasses | verrillon
+    Waterphone [5]
+    Cristal Baschet [5] | crystal baschet
+    Nail violin [5] | nail harmonica | iron violin
+    Daxophone [5]
+    Thunder sheet [4] | thunder plate
+    Wind machine [4] | aeoliphone | eoliphone
+    Vibraslap [3] | vibra-slap
+    Flexatone [4] | flexitone
+    Slapstick [3] | whip | whipcrack | clapper
+    Ratchet [4] | cog rattle | football rattle | matraca | gragger | grogger
+    Anvil [4]
+    Mark tree [3] | bar chimes
+    Ghatam [4] | gatham
+    Boomwhacker [3] | boomwacker
+    Txalaparta [5] | chalaparta
+    Clapsticks [4] | music sticks | bilma | clap sticks
+    Kartal [4] | khartal | kartaal
+    Chimta [5]
+    Brake drum [5] | brake-drum
+  Keyboard instrument [1] | keyboard | keys
+    Piano [1] | pianoforte | paino | pianno | painoforte
+      Grand piano [1] | grand
+        Concert grand piano [2] | concert grand
+        Baby grand piano [1] | baby grand
+        Parlor grand piano [3] | parlour grand | parlor grand
+        Semi-concert grand piano [4] | semi-concert grand | semi concert grand
+        Petite grand piano [4] | petite grand
+      Upright piano [1] | upright | vertical piano
+        Spinet piano [3]
+        Console piano [3]
+        Studio piano [3] | studio upright
+        Pianino [5]
+      Digital piano [2]
+        Stage piano [3]
+        Hybrid piano [4] | hybrid digital piano
+      Electric piano [2] | e-piano
+        Rhodes piano [1] | rhodes | fender rhodes
+        Wurlitzer electric piano [2] | wurlitzer | wurli
+        Yamaha CP-70 [4] | electric grand | cp-70 | cp70
+        Pianet [4] | hohner pianet
+        RMI Electra-piano [5] | electra-piano
+      Player piano [3] | pianola | self-playing piano | reproducing piano
+      Toy piano [3]
+      Fortepiano [3] | forte-piano | early piano
+      Square piano [4] | square grand
+      Prepared piano [4]
+      Tack piano [5] | honky-tonk piano | honky tonk piano
+      Pedal piano [5] | pedalier
+      Giraffe piano [5]
+    Organ [1] | organ instrument
+      Pipe organ [1] | church organ | pipe-organ
+        Theatre organ [3] | theater organ | cinema organ | mighty wurlitzer
+        Chamber organ [4]
+        Positive organ [4] | positiv | positif
+        Portative organ [4] | portative | organetto
+        Regal [5]
+        Hydraulis [5] | water organ | hydraulic organ
+      Hammond organ [1] | hammond | hammond b-3 | b3 | b-3 | tonewheel organ
+      Electronic organ [2] | home organ | spinet organ | digital organ
+      Combo organ [3] | transistor organ
+        Farfisa [3] | farfisa organ
+        Vox Continental [3] | vox organ
+      Reed organ [2] | pump organ | parlor organ | cabinet organ | american organ
+        Harmonium [1] | indian harmonium | hand harmonium | baja | peti
+      Calliope [3] | steam organ | kalliope | steam calliope
+      Barrel organ [3] | street organ | hand organ | crank organ
+      Fairground organ [4] | band organ | carousel organ
+      Orchestrion [5]
+    Harpsichord [2] | harpsicord | harpischord | cembalo | clavecin | clavicembalo
+      Virginal [3]
+        Muselar [5] | muselaar
+      Spinet [3] | bentside spinet
+      Clavicytherium [5]
+      Lautenwerck [5] | lute-harpsichord | lute harpsichord
+      Pedal harpsichord [5]
+      Ottavino [5]
+      Double-manual harpsichord [4] | double manual harpsichord
+    Clavichord [3]
+      Clavinet [3] | hohner clavinet | clav
+      Fretted clavichord [5]
+      Pedal clavichord [5]
+    Celesta [3] | celeste | célesta
+    Electronic keyboard [1] | portable keyboard | home keyboard | arranger keyboard | casio keyboard
+    Dulcitone [5] | dulciton
+    Claviorganum [5]
+  Electronic instrument [2] | electronic | electrophone | electronic music instrument
+    Synthesizer [1] | synth | synthesiser | sinth | synthesizor
+      Analog synthesizer [2] | analog synth | analogue synth | analogue synthesizer
+      Digital synthesizer [2] | digital synth
+      Modular synthesizer [2] | modular synth | modular | eurorack
+      Software synthesizer [3] | soft synth | softsynth | vst synth
+      FM synthesizer [4] | fm synth | yamaha dx7 | dx7
+      Wavetable synthesizer [4] | wavetable synth
+      Polyphonic synthesizer [3] | poly synth | polysynth
+      Monophonic synthesizer [3] | mono synth | monosynth
+      Workstation [4] | keyboard workstation | music workstation
+      Keytar [2] | key-tar | keyboard guitar
+      Minimoog [2] | moog | moog synthesizer | mini moog
+      Buchla synthesizer [4] | buchla
+      ARP 2600 [4] | arp | arp synthesizer
+      Prophet-5 [5] | prophet 5 | sequential prophet
+      Yamaha CS-80 [5] | cs-80
+      Roland Juno [4] | juno-106 | juno 106 | juno-60
+      Roland TB-303 [4] | tb-303 | 303
+    Theremin [2] | thermin | theramin | etherphone | thereminvox | termenvox
+    Ondes Martenot [4] | ondes | ondium martenot | martenot
+    Trautonium [5] | mixtur-trautonium
+    Drum machine [2] | beat machine | rhythm machine | rhythm composer
+      Roland TR-808 [1] | 808 | tr-808 | tr808
+      Roland TR-909 [2] | 909 | tr-909
+      LinnDrum [3] | linn drum | linn lm-1 | lm-1
+      Roland CR-78 [4] | cr-78
+      Oberheim DMX [5] | dmx
+      E-mu SP-1200 [4] | sp-1200 | sp1200
+      Rhythm Ace [5] | ace tone rhythm ace
+    Sampler [2] | sampling keyboard
+      Akai MPC [1] | mpc | music production center
+      Fairlight CMI [4] | fairlight
+      E-mu Emulator [4] | emulator
+      Synclavier [4]
+      Ensoniq Mirage [5] | mirage
+    Mellotron [3]
+    Chamberlin [5]
+    Optigan [5]
+    Vocoder [3] | voice coder
+    Stylophone [3]
+    Omnichord [4] | q-chord
+    Electronic wind instrument [3] | ewi | wind controller | wind synthesizer
+    Lyricon [5]
+    MIDI controller [3] | midi keyboard | controller keyboard
+      Pad controller [4] | drum pad | sampling pad
+      MIDI guitar [4] | guitar synthesizer | guitar synth
+      Laser harp [4]
+      ROLI Seaboard [5] | seaboard
+      Continuum Fingerboard [5] | haken continuum
+    Turntable [3] | decks | dj turntable
+    DJ controller [4]
+    Groovebox [4] | groove box
+    Otamatone [4]
+    Telharmonium [5] | dynamophone
+    Rhythmicon [5]
+    Ondioline [5]
+    Clavioline [5]
+    Electronic sackbut [5]
+    Novachord [5] | hammond novachord
+    Tenori-on [5] | tenorion
+    Reactable [5]
+    Casio VL-Tone [5] | vl-tone | vl-1
+    Eigenharp [5]
+    Terpsitone [5]

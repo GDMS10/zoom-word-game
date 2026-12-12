@@ -1,0 +1,1929 @@
+Sport
+  Ball sport [1] | ball game | ball games
+    Football [1] | football code | football codes
+      Association football [1] | soccer | football | futbol | fútbol | footy | footie | socker
+        Futsal [2] | futebol de salão | futbol sala | fútbol sala
+        Beach soccer [3] | beach football | sand soccer
+        Five-a-side football [2] | five-a-side | 5-a-side | 5 a side | small-sided football
+        Indoor soccer [3] | arena soccer | indoor football
+        Street football [4] | street soccer | panna
+        Freestyle football [4] | football freestyle | freestyle soccer
+        Walking football [4] | walking soccer
+        Bubble football [4] | bubble soccer | zorb football | zorb soccer
+        Blind football [5] | blind soccer | football 5-a-side
+        Powerchair football [5] | power soccer | powerchair soccer
+        Amputee football [5] | amputee soccer
+      American football [1] | gridiron | gridiron football
+        Flag football [2] | flag
+        Touch football [3]
+        Arena football [3]
+        Six-man football [4] | 6-man football
+        Eight-man football [4] | 8-man football
+        Sprint football [5] | lightweight football
+      Canadian football [3] | cfl football
+      Rugby [1] | rugby football
+        Rugby union [1] | union | rugby fifteens | rugby xv
+          Rugby sevens [2] | sevens | rugby 7s | 7s
+          Rugby tens [4] | tens | rugby 10s
+          Beach rugby [4]
+          Tag rugby [3]
+        Rugby league [2] | league | rugby thirteens | rugby xiii
+          Rugby league nines [4] | league nines | nines
+          Touch rugby [3] | touch
+          Wheelchair rugby league [5]
+        Wheelchair rugby [3] | murderball | quad rugby
+      Australian rules football [2] | aussie rules | australian football | afl | aussie rules football
+        AFLX [5]
+        Rec footy [5] | recreational football
+      Gaelic football [2] | gaelic | gaa football | peil
+        Ladies' Gaelic football [4] | ladies gaelic football | lgfa
+      International rules football [4] | international rules | compromise rules
+      Calcio storico [5] | calcio fiorentino | calcio storico fiorentino
+      Shrovetide football [5] | mob football | royal shrovetide football
+      Eton field game [5] | field game
+      Eton wall game [5] | wall game
+      Cuju [5] | tsu chu | ts'u chu
+      Kemari [5]
+    Racket sport [2] | racquet sport | racket game | racquet game
+      Tennis [1] | lawn tennis
+        Wheelchair tennis [3]
+        Beach tennis [3]
+        Soft tennis [4] | softball tennis
+        Real tennis [4] | court tennis | royal tennis | jeu de paume
+        Touch tennis [5]
+        Mini tennis [4] | short tennis | red ball tennis
+      Padel [3] | paddle tennis | padel tennis | pádel
+      Badminton [1] | badmington
+        Para badminton [5]
+        Air badminton [5] | airbadminton
+        Ball badminton [5]
+        Battledore and shuttlecock [5] | battledore
+      Table tennis [1] | ping pong | ping-pong | pingpong | tabletennis
+        Hardbat table tennis [5] | hardbat
+        Para table tennis [5]
+      Squash [2] | squash rackets | squash racquets
+        Hardball squash [5] | hardball doubles | north american squash
+        Squash 57 [5] | squash57 | uk racketball
+      Racquetball [3] | racketball
+        Outdoor racquetball [5] | one-wall racquetball
+      Pickleball [2] | pickle ball | pickle-ball
+      Platform tennis [5] | platform paddle
+      Rackets [5] | racquets
+      Crossminton [5] | speedminton | speed badminton
+      Frontenis [5]
+      Stické [5] | sticke | stické tennis
+      Tamburello [5] | tambourine ball
+    Bat-and-ball sport [2] | bat and ball game | bat-and-ball game | bat sport
+      Cricket [1] | crikit
+        Test cricket [2] | test match | test
+        One Day International [2] | odi | one-day cricket | limited overs cricket | 50-over cricket
+        Twenty20 [2] | t20 | t20 cricket | twenty-20 | twenty 20
+        The Hundred [4] | hundred cricket | 100-ball cricket
+        T10 cricket [4] | t10 | ten10
+        First-class cricket [3] | county cricket | first class cricket
+        Indoor cricket [4]
+        Beach cricket [4]
+        Backyard cricket [3] | gully cricket | galli cricket | street cricket
+        Tape-ball cricket [4] | tape ball cricket | tapeball
+        Blind cricket [5]
+        Kwik cricket [5]
+        Double wicket [5] | double-wicket cricket
+        Cricket sixes [5] | six-a-side cricket | hong kong sixes
+        Trobriand cricket [5]
+      Baseball [1] | hardball | base ball
+        Tee-ball [3] | t-ball | tee ball | teeball
+        Wiffle ball [3] | whiffle ball | wiffleball
+        Stickball [4]
+        Vintage base ball [5] | vintage baseball
+        Baseball5 [5] | baseball 5
+        Beep baseball [5]
+        Over-the-line [5] | otl
+      Softball [2] | soft ball
+        Fastpitch softball [2] | fastpitch | fast pitch
+        Slowpitch softball [2] | slowpitch | slow pitch
+        Modified pitch softball [4] | modified fastpitch
+        16-inch softball [4] | sixteen-inch softball | mush ball | chicago softball
+      Rounders [2]
+        Gaelic rounders [5] | irish rounders
+      Kickball [2] | kick baseball | soccer baseball
+      Pesäpallo [4] | pesapallo | finnish baseball | pesis
+      Lapta [5] | russian lapta
+      Oină [5] | oina
+      Brännboll [5] | brannboll | burnball
+      Stoolball [5]
+      Danish longball [5] | longball | langbold
+      Schlagball [5]
+      Palant [5]
+      Vigoro [5]
+      Bat and trap [5] | bat-and-trap
+    Stick-and-ball sport [3] | stick and ball game | stick sport
+      Lacrosse [2] | lax
+        Field lacrosse [2] | men's lacrosse
+        Women's lacrosse [3]
+        Box lacrosse [3] | indoor lacrosse | boxla
+        Sixes lacrosse [4] | lacrosse sixes | sixes
+        Intercrosse [5] | soft stick lacrosse | soft lacrosse
+      Hurling [3] | iománaíocht | hurley
+      Camogie [4] | camógaíocht
+      Shinty [4] | camanachd
+      Shinty–hurling [5] | shinty-hurling | composite rules shinty-hurling
+    Golf [1] | golfing
+      Stroke play [2] | medal play
+      Match play [2]
+      Stableford [3] | stableford scoring
+      Four-ball [3] | fourball | best ball
+      Foursomes [4] | alternate shot
+      Scramble [3] | texas scramble
+      Skins game [4] | skins
+      Miniature golf [2] | mini golf | minigolf | crazy golf | putt-putt | putt putt | adventure golf
+      Pitch and putt [3] | pitch & putt | pitch-and-putt
+      Footgolf [4] | foot golf
+      Long drive [4] | golf long drive
+      Speed golf [5] | speedgolf
+      Cross golf [5] | crossgolf | urban golf
+      Park golf [5]
+      Snow golf [5]
+      Hickory golf [5]
+    Net sport [2] | net game | volley sport
+      Volleyball [1] | volley ball | vball
+        Indoor volleyball [2]
+        Beach volleyball [1] | beach volley | sand volleyball
+        Sitting volleyball [4] | seated volleyball
+        Snow volleyball [5]
+        Grass volleyball [4] | lawn volleyball
+        Nine-man volleyball [5] | 9-man volleyball | nine man
+        Water volleyball [4] | pool volleyball
+        Wallyball [5] | wally ball
+      Sepak takraw [3] | takraw | sepaktakraw | kick volleyball | sepak raga
+      Footvolley [4] | foot volley | futevôlei | futevolei
+      Bossaball [5] | bossa ball
+      Teqball [4] | teq ball
+      Fistball [5] | faustball
+      Roundnet [3] | spikeball | spike ball
+      Newcomb ball [5] | newcomb
+      Headis [5]
+      Jokgu [5] | jokku | korean foot volleyball
+      Throwball [5] | throw ball
+      Biribol [5]
+      Sipa [5]
+      Hooverball [5] | hoover ball
+    Basketball [1] | b-ball | bball | hoops | basket ball
+      3x3 basketball [2] | 3x3 | three-on-three | 3-on-3
+      Streetball [3] | street basketball | pickup basketball
+      Wheelchair basketball [3]
+      Mini basketball [4] | minibasket | mini-basketball
+      Slamball [5] | slam ball
+      Beach basketball [5]
+      Unicycle basketball [5]
+    Netball [2]
+      Fast5 [5] | fast5 netball | fastnet | fast net
+      Indoor netball [5] | action netball
+      Walking netball [5]
+    Handball [2] | team handball | olympic handball | european handball
+      Beach handball [3]
+      Field handball [5] | outdoor handball | großfeldhandball
+      Wheelchair handball [5]
+    Korfball [4] | korf ball
+      Beach korfball [5]
+    Wall ball sport [4] | wall ball | wallball
+      Gaelic handball [4] | irish handball
+      American handball [4] | wall handball
+        One-wall handball [4] | one wall handball
+        Four-wall handball [4] | four wall handball
+      Fives [4]
+        Eton fives [4]
+        Rugby fives [4]
+        Winchester fives [5]
+      Basque pelota [3] | pelota | pelota vasca
+        Jai alai [2] | jai-alai | jaialai | cesta punta
+        Hand pelota [3] | pelota a mano | esku pilota | pelota mano
+        Pala [4] | paleta
+        Xare [5]
+        Remonte [5]
+      Valencian pilota [5] | pilota valenciana | pilota
+        Escala i corda [5]
+        Raspall [5]
+        Galotxa [5]
+    Dodgeball [3] | dodge ball
+      Foam dodgeball [4]
+      Cloth dodgeball [5] | no-sting dodgeball
+      Rubber dodgeball [4]
+    Gaga ball [4] | gaga | ga-ga
+    Four square [4] | 4 square | foursquare
+    Tchoukball [4] | tchouk ball
+    Kin-Ball [5] | kinball | kin ball | omnikin
+    Goalball [4] | goal ball
+    Quadball [4] | quidditch | muggle quidditch
+    Pushball [5] | push ball
+    Cestoball [5] | cesto ball | cestobol
+    Chinlone [5] | caneball | cane ball
+    Footbag [4] | hacky sack | hackysack | hacky-sack
+      Footbag net [5]
+      Freestyle footbag [4] | freestyle hacky sack
+    Mesoamerican ballgame [5] | ulama | pok-ta-pok | pitz | ollamaliztli
+  Hockey [1] | hockey game
+    Field hockey [1] | grass hockey | field-hockey
+      Indoor hockey [3] | indoor field hockey
+      Hockey5s [4] | hockey 5s | five-a-side hockey
+    Ice hockey [1] | ice-hockey | nhl hockey
+      Para ice hockey [3] | sledge hockey | sled hockey
+      Pond hockey [3] | shinny | outdoor hockey
+      3-on-3 hockey [4] | 3 on 3 hockey | three-on-three hockey
+    Roller hockey [3] | rink hockey | quad hockey | hardball hockey
+    Inline hockey [3] | inline roller hockey | roller inline hockey
+    Floorball [3] | unihockey | innebandy | salibandy
+    Street hockey [3] | ball hockey | road hockey | dek hockey
+    Floor hockey [4] | gym hockey
+    Bandy [4] | russian hockey
+      Rink bandy [5] | rinkbandy
+    Broomball [4] | broom ball
+    Ringette [5]
+    Underwater hockey [4] | octopush | uwh
+    Unicycle hockey [5]
+    Spongee [5] | sponge hockey
+  Target sport [2] | precision sport | aiming sport | target sports
+    Archery [1] | bow and arrow | bowmanship | archer
+      Target archery [2] | olympic archery | outdoor target archery
+      Recurve archery [2] | recurve
+      Compound archery [2] | compound bow | compound
+      Field archery [3]
+      3D archery [3] | 3-d archery
+      Indoor archery [3]
+      Kyūdō [4] | kyudo | japanese archery
+      Mounted archery [4] | horseback archery | horse archery
+      Archery tag [4] | combat archery | archery dodgeball
+      Clout archery [5] | clout shooting | clout
+      Flight archery [5]
+      Ski archery [5]
+      Run archery [5]
+      Popinjay [5] | popinjay archery | vertical archery
+    Shooting sport [2] | shooting | sport shooting | marksmanship
+      Rifle shooting [2] | rifle
+        10m air rifle [3] | 10 metre air rifle | air rifle
+        50m rifle three positions [4] | 50 metre rifle 3 positions | 3p rifle | smallbore rifle
+        300m rifle [5] | 300 metre rifle
+        Benchrest shooting [4] | benchrest
+        Long-range shooting [3] | long range shooting | long-range rifle | f-class
+        Metallic silhouette shooting [4] | silhouette shooting | siluetas metálicas
+        Running target [5] | moving target
+        Field target [5]
+      Pistol shooting [2] | pistol | handgun shooting
+        10m air pistol [3] | 10 metre air pistol | air pistol
+        25m rapid fire pistol [4] | rapid fire pistol | 25 metre rapid fire
+        25m pistol [4] | sport pistol | 25 metre pistol
+        50m pistol [4] | free pistol | 50 metre pistol
+        Bullseye shooting [4] | bullseye | precision pistol
+      Shotgun shooting [2] | shotgun | clay pigeon shooting | clay shooting | clays
+        Trap shooting [2] | trap | olympic trap | trapshooting
+        Skeet shooting [2] | skeet
+        Double trap [4]
+        Sporting clays [3] | english sporting | sporting clay
+        Down-the-line [4] | dtl | down the line
+        Helice [5] | zz bird
+        Compak sporting [5] | compak
+      Practical shooting [3] | ipsc | uspsa | action shooting | dynamic shooting
+      Cowboy action shooting [4] | cowboy shooting | sass
+      Muzzleloading [4] | black powder shooting | muzzle loading
+      Crossbow shooting [5] | crossbow
+      Paintball [3] | paint ball
+        Speedball [4]
+        Woodsball [4] | woods ball
+        Scenario paintball [5]
+      Airsoft [3] | air soft
+    Darts [2] | dart | arrows
+      501 [2] | x01 | 501 darts | five-oh-one
+      301 [3] | three-oh-one
+      Cricket darts [3] | mickey mouse
+      Around the clock [4] | round the clock | around the world
+      Killer [4] | killer darts
+      Shanghai [5] | shanghai darts
+      Soft-tip darts [3] | electronic darts | soft tip | softtip
+      Lawn darts [4] | jarts
+      Sport blowgun [5] | blowgun | fukiya | blowgun darts
+    Bowling [1] | pin bowling | bowl
+      Ten-pin bowling [1] | tenpin | ten pin | tenpins | 10-pin bowling | ten-pin
+      Nine-pin bowling [4] | ninepins | nine pin | kegel | kegeln
+      Five-pin bowling [4] | fivepin | 5-pin bowling | five pin
+      Candlepin bowling [4] | candlepin | candlepins
+      Duckpin bowling [4] | duckpin | duckpins
+      Skittles [3] | pub skittles | skittle alley
+    Boules sport [2] | boules games | bowls games
+      Lawn bowls [2] | bowls | lawn bowling
+        Flat green bowls [3] | flat green
+        Crown green bowls [4] | crown green
+        Indoor bowls [3]
+        Short mat bowls [5] | short mat
+        Carpet bowls [5]
+      Bocce [2] | bocci | boccie | bocce ball
+        Volo [5] | bocce volo
+        Raffa [5] | bocce raffa
+      Pétanque [2] | petanque | boules | french boules | petank | pentanque
+      Boule lyonnaise [4] | lyonnaise | sport boules | jeu lyonnais
+      Jeu provençal [5] | jeu provencal | la longue
+      Boccia [4] | paralympic boccia
+      Bolas criollas [5] | bolas
+      Road bowling [5] | irish road bowling | long bullets | bullets | klootschieten | bosseln | boßeln
+    Cue sport [2] | cue game | billiard sports | cue sports
+      Pool [1] | pocket billiards | pool billiards | pocket pool
+        Eight-ball [1] | 8-ball | 8 ball | eightball | stripes and solids
+        Nine-ball [2] | 9-ball | 9 ball | nineball
+        Ten-ball [3] | 10-ball | 10 ball | tenball
+        Straight pool [3] | 14.1 | 14.1 continuous | fourteen-one | continuous pool
+        One-pocket [4] | one pocket
+        Bank pool [4] | banks
+        Seven-ball [5] | 7-ball | 7 ball
+        Rotation [4] | sixty-one | 61 | rotation pool
+        Cutthroat [4] | cut-throat | cutthroat pool
+        Blackball [3] | english pool | blackball pool | uk eight-ball
+        Chinese eight-ball [4] | heyball | chinese 8-ball | chinese pool
+        Artistic pool [5] | trick shot pool | trick shots
+      Snooker [2] | snooker pool
+        Six-red snooker [4] | 6-red | six red | 6 reds | six-reds
+        Ten-red snooker [5] | 10-red | ten red
+        Snooker plus [5]
+      Carom billiards [3] | carom | carambole | french billiards | carambola | carom billiard
+        Three-cushion billiards [3] | three-cushion | 3-cushion | three cushion
+        One-cushion [4] | one cushion | single cushion
+        Balkline [4] | balk-line | balkline billiards
+        Straight rail [4] | libre | free game
+        Artistic billiards [5] | fantasy billiards
+        Five-pin billiards [5] | 5-pin billiards | cinque birilli
+        Four-ball billiards [4] | yotsudama | sagu | korean four ball
+      English billiards [3] | billiards
+      Russian pyramid [4] | pyramid | russian billiards | piramida | pyramid billiards
+      Bumper pool [4] | bumper billiards
+      Bar billiards [5]
+      Kaisa [5] | finnish billiards
+      Bagatelle [5]
+    Croquet [3] | croquet game
+      Association croquet [4] | association rules croquet | international rules croquet
+      Golf croquet [4]
+      American six-wicket croquet [5] | six-wicket croquet | american rules croquet
+      Backyard croquet [3] | garden croquet | nine-wicket croquet | nine wicket croquet
+      Gateball [4] | gate ball
+      Roque [5]
+      Pall mall [5] | pall-mall | paille-maille
+    Carrom [3] | karrom | carom board | karam
+    Crokinole [5]
+    Shuffleboard [3] | shuffle board
+      Table shuffleboard [3] | table shuffle
+      Deck shuffleboard [4] | floor shuffleboard | court shuffleboard
+    Horseshoes [3] | horseshoe pitching | pitching horseshoes | horseshoe throwing
+    Cornhole [2] | corn hole | bean bag toss | beanbag toss | bags | baggo | sack toss
+    Quoits [4] | quoit | deck quoits
+    Axe throwing [3] | ax throwing | hatchet throwing | axe-throwing
+    Knife throwing [5]
+    Mölkky [4] | molkky | finska | finnish skittles
+    Kubb [4] | viking chess | lawn chess
+    Gorodki [5] | townlets | russian skittles
+    Ladder golf [4] | ladder ball | ladderball | ladder toss | blongo ball
+    Washer toss [5] | washers | washer pitching
+    Bunnock [5] | bones game
+    Tejo [5] | turmequé | turmeque
+    Sapo [5] | juego de la rana | rana | frog game
+    Boomerang throwing [5] | boomerang | boomeranging
+  Combat sport [1] | fighting sport | combative sport | combat sports
+    Boxing [1] | pugilism | prizefighting | fisticuffs | the sweet science | boxe
+      Amateur boxing [2] | olympic boxing
+      Professional boxing [2] | pro boxing
+      Bare-knuckle boxing [3] | bare knuckle boxing | bareknuckle | bkfc
+      White-collar boxing [4] | white collar boxing
+      Chess boxing [4] | chessboxing
+      Dambe [5] | hausa boxing
+    Kickboxing [2] | kick boxing | kick-boxing
+      Muay Thai [1] | thai boxing | muaythai | muay thai boxing
+      K-1 [3] | k1 | k-1 rules
+      Savate [4] | boxe française | boxe francaise | french boxing | french kickboxing
+      Lethwei [4] | burmese boxing | burmese bareknuckle boxing
+      Sanda [3] | sanshou | san shou | wushu sanda | chinese kickboxing
+      Dutch kickboxing [4] | dutch style kickboxing
+      American kickboxing [4] | full contact kickboxing | full-contact
+      Japanese kickboxing [4]
+      Pradal serey [5] | kun khmer | khmer boxing | cambodian kickboxing
+      Muay Lao [5] | lao boxing
+      Shoot boxing [5] | shootboxing
+    Wrestling [1] | rassling | wrastling
+      Freestyle wrestling [2] | freestyle | free-style wrestling
+      Greco-Roman wrestling [2] | greco-roman | greco roman | graeco-roman
+      Folkstyle wrestling [2] | collegiate wrestling | scholastic wrestling | folkstyle | high school wrestling
+      Sumo [2] | sumo wrestling | sumō
+      Professional wrestling [2] | pro wrestling | wwe | wrasslin
+        Lucha libre [3] | mexican wrestling | lucha
+        Puroresu [4] | japanese pro wrestling
+      Catch wrestling [4] | catch-as-catch-can | catch as catch can
+      Beach wrestling [4]
+      Mud wrestling [4]
+      Oil wrestling [4] | yağlı güreş | yagli gures | turkish oil wrestling
+      Schwingen [5] | swiss wrestling
+      Glíma [5] | glima | icelandic wrestling
+      Kushti [5] | pehlwani | pehelwani | koshti | indian wrestling
+      Bökh [5] | bokh | mongolian wrestling
+      Ssireum [5] | ssirum | korean wrestling
+      Shuai jiao [5] | shuaijiao | chinese wrestling
+      Laamb [5] | senegalese wrestling | lutte sénégalaise
+      Cumberland and Westmorland wrestling [5] | cumberland wrestling | westmorland wrestling
+      Cornish wrestling [5]
+      Gouren [5] | breton wrestling
+      Scottish backhold [5] | backhold
+      Kurash [5] | uzbek wrestling
+      Belt wrestling [5] | alysh | kuresh | koresh
+      Lucha canaria [5] | canarian wrestling
+    Mixed martial arts [1] | mma | cage fighting | ultimate fighting | ufc | mixed martial art
+      Amateur MMA [3]
+      Pankration [4]
+      Vale tudo [4] | vale-tudo
+      Shooto [5]
+      Kudo [5] | daido juku
+      Shoot wrestling [5]
+    Grappling [3] | submission grappling | submission wrestling
+      ADCC [4] | adcc submission wrestling
+      Luta livre [5] | luta livre esportiva
+    Fencing [2] | sword fencing | olympic fencing
+      Foil [2] | foil fencing | fleuret
+      Épée [2] | epee | épée fencing | epee fencing
+      Sabre [2] | saber | sabre fencing | saber fencing
+      Wheelchair fencing [4]
+      Historical European martial arts [4] | hema | historical fencing | longsword fencing
+      Mensur [5] | academic fencing | schlägermensur
+      Lightsaber dueling [5] | lightsaber combat | sport lightsaber | ludosport
+    Stick fighting [4] | stickfighting | stick-fighting
+      Canne de combat [5] | canne
+      Singlestick [5]
+      Kalinda [5] | calinda | bois
+      Donga [5] | saginay | surma stick fighting
+      Nguni stick-fighting [5] | zulu stick fighting | nguni stick fighting
+      Jogo do pau [5] | portuguese stick fighting
+      Bataireacht [5] | irish stick fighting | shillelagh fighting
+      Silambam [5]
+      Gatka [5]
+    Slap fighting [4] | power slap | slap fight | slapping
+    Armored combat [5] | buhurt | medieval combat | armoured combat
+    Jousting [5] | joust | full-contact jousting
+  Martial art [1] | martial arts | fighting style | fighting art
+    Karate [1] | karate-do | karatedo | carate
+      Shotokan [2] | shotokan karate
+      Kyokushin [2] | kyokushinkai | kyokushin karate | knockdown karate
+      Gōjū-ryū [3] | goju-ryu | goju ryu | gojuryu
+      Wadō-ryū [3] | wado-ryu | wado ryu | wadoryu
+      Shitō-ryū [3] | shito-ryu | shito ryu | shitoryu
+      Shōrin-ryū [4] | shorin-ryu | shorin ryu | shorinryu
+      Isshin-ryū [4] | isshin-ryu | isshinryu
+      Uechi-ryū [4] | uechi-ryu | uechi ryu
+      Chitō-ryū [5] | chito-ryu | chito ryu
+      Kenpo karate [3] | kenpo | kempo | american kenpo
+      Ashihara karate [5] | ashihara
+      Enshin karate [5] | enshin
+      Kata [2] | karate kata | forms
+      Kumite [2] | karate sparring | sparring
+    Judo [1] | jūdō | judō
+      Kosen judo [5] | kosen
+      Para judo [5] | blind judo
+    Jujutsu [2] | jujitsu | ju-jitsu | jiu-jitsu | jiu jitsu | ju jitsu
+      Brazilian jiu-jitsu [1] | bjj | brazilian jiu jitsu | brazilian jujitsu | brazilian jujutsu | gracie jiu-jitsu | gracie jiu jitsu
+        Gi jiu-jitsu [3] | gi | gi bjj
+        No-gi jiu-jitsu [3] | no-gi | nogi | no gi | no-gi grappling
+        Combat jiu-jitsu [4] | combat jiu jitsu
+      Japanese jujutsu [3] | traditional jujutsu | nihon jujutsu | japanese jiu-jitsu
+      Small circle jujitsu [5]
+      Danzan-ryū [5] | danzan ryu | danzan-ryu
+      Hakkō-ryū [5] | hakko ryu | hakko-ryu
+    Taekwondo [1] | tae kwon do | taekwon-do | tae-kwon-do | tkd
+      World Taekwondo [2] | wt taekwondo | olympic taekwondo | kukkiwon taekwondo | wtf taekwondo
+      ITF taekwondo [3] | itf | chang hon
+      ATA taekwondo [4] | ata | songahm taekwondo
+      Para taekwondo [5]
+      Poomsae [3] | poomse | taekwondo forms
+      Kyorugi [3] | gyeorugi | taekwondo sparring
+    Kung fu [1] | gung fu | kungfu | kung-fu | wushu | chinese martial arts
+      Wing Chun [1] | wing tsun | ving tsun | wingchun
+      Shaolin kung fu [2] | shaolin | shaolin quan
+      Tai chi [2] | tai chi chuan | taiji | taijiquan | t'ai chi
+        Chen-style tai chi [4] | chen style | chen taiji
+        Yang-style tai chi [3] | yang style
+        Wu-style tai chi [4] | wu style
+        Sun-style tai chi [5] | sun style
+        Push hands [4] | tuishou | tui shou
+      Hung Gar [3] | hung kuen | hung ga
+      Choy Li Fut [4] | choy lee fut | cai li fo
+      Baguazhang [4] | bagua | ba gua | pa kua chang
+      Xingyiquan [4] | xing yi quan | xingyi | hsing-i
+      Bajiquan [5] | baji | eight extremes fist
+      Long fist [4] | changquan | northern long fist
+      Praying mantis kung fu [4] | mantis style | tanglangquan
+      Eagle claw [4] | ying zhao quan
+      Drunken boxing [4] | zui quan | drunken fist | drunken style
+      Monkey kung fu [4] | monkey style | hou quan
+      Bak Mei [5] | pak mei | white eyebrow
+      Wushu taolu [3] | taolu | modern wushu | contemporary wushu
+    Aikido [2] | aikidō | aiki-do
+      Aikikai [4]
+      Yoshinkan aikido [4] | yoshinkan
+      Tomiki aikido [5] | shodokan aikido
+      Ki-Aikido [5] | ki aikido | shin shin toitsu aikido
+      Iwama-ryu [5] | iwama aikido | iwama style
+    Kendo [2] | kendō | japanese fencing
+    Iaido [4] | iaidō | iai | iaijutsu
+    Kenjutsu [4] | japanese swordsmanship
+    Naginata [5] | naginatajutsu | atarashii naginata
+    Jōdō [5] | jodo | jojutsu
+    Bōjutsu [5] | bojutsu | bo staff
+    Jūkendō [5] | jukendo
+    Ninjutsu [4] | ninpo | ninjitsu | bujinkan
+    Kobudō [5] | kobudo | okinawan weapons
+    Shorinji Kempo [5] | shorinji kenpo
+    Hapkido [3] | hap ki do
+    Tang Soo Do [3] | tangsoodo
+    Hwa Rang Do [5] | hwarang do
+    Taekkyon [5] | taekkyeon | taekgyeon
+    Kuk Sool Won [5] | kuk sool
+    Krav Maga [2] | krav-maga | kravmaga
+    Systema [4] | russian systema
+    Sambo [3] | sombo
+      Sport sambo [4]
+      Combat sambo [4]
+      Freestyle sambo [5]
+    Capoeira [2] | capoera | capoiera
+      Capoeira Angola [4] | angola
+      Capoeira Regional [4] | regional
+      Capoeira Contemporânea [5] | contemporanea | capoeira contemporanea
+    Pencak silat [3] | silat | silek | bersilat
+    Arnis [3] | eskrima | escrima | kali | filipino martial arts | fma
+      Modern Arnis [5]
+      Doce Pares [5]
+      Balintawak [5]
+      Pekiti-Tirsia Kali [5] | pekiti tirsia
+    Kalaripayattu [4] | kalari | kalarippayattu
+    Bokator [5] | kun lbokator | labokatao
+    Muay Boran [4] | ancient muay thai
+    Krabi-krabong [5] | krabi krabong
+    Vovinam [5] | viet vo dao | vovinam viet vo dao
+    Jeet Kune Do [3] | jkd
+    Kajukenbo [5]
+    Bartitsu [5]
+    Lua [5] | hawaiian lua
+  Athletics [1] | track and field | track & field | t&f | track
+    Sprint [1] | sprinting | dash | sprints
+      100 metres [1] | 100m | 100 m | 100 meters | 100m dash | 100-metre dash
+      200 metres [2] | 200m | 200 m | 200 meters
+      400 metres [2] | 400m | 400 m | 400 meters | quarter mile
+      60 metres [3] | 60m | 60 m | 60 meters
+      100 yards [5] | 100-yard dash | 100 yard dash
+    Middle-distance running [2] | middle distance | middle-distance
+      800 metres [1] | 800m | 800 m | 800 meters | half mile
+      1500 metres [1] | 1500m | 1500 m | 1500 meters | metric mile
+      Mile run [2] | mile | the mile | one mile
+      1000 metres [4] | 1000m | 1000 m
+    Long-distance running [2] | long distance | distance running | long-distance
+      5000 metres [1] | 5000m | 5000 m | 5000 meters
+      10,000 metres [1] | 10000m | 10,000m | 10000 m | 10000 meters | 10,000 meters
+      3000 metres [3] | 3000m | 3000 m
+      Two miles [4] | 2 mile | two-mile run | 2-mile
+      One hour run [5] | hour run
+    Hurdling [2] | hurdles | hurdle race
+      110 metres hurdles [1] | 110m hurdles | 110mh | high hurdles
+      100 metres hurdles [2] | 100m hurdles | 100mh
+      400 metres hurdles [1] | 400m hurdles | 400mh | intermediate hurdles
+      60 metres hurdles [3] | 60m hurdles
+    Steeplechase [2] | 3000 metres steeplechase | 3000m steeplechase | steeple
+    Relay race [2] | relay | relays
+      4 × 100 metres relay [1] | 4x100 | 4x100m relay | 4 by 100 | sprint relay | 4×100
+      4 × 400 metres relay [1] | 4x400 | 4x400m relay | 4 by 400 | mile relay | 4×400
+      Mixed 4 × 400 metres relay [4] | mixed 4x400 | mixed relay
+      4 × 200 metres relay [3] | 4x200 | 4x200m relay
+      4 × 800 metres relay [3] | 4x800 | 4x800m relay
+      Distance medley relay [3] | dmr
+      Sprint medley relay [4] | smr
+      Shuttle hurdle relay [4] | shuttle hurdles
+      Ekiden [4] | road relay
+    Jumping [2] | jumps | jumping events
+      Long jump [1] | broad jump | long-jump
+      High jump [1] | high-jump
+      Triple jump [2] | hop, step and jump | hop skip and jump | triple-jump
+      Pole vault [1] | pole vaulting | pole-vault
+      Standing long jump [4] | standing broad jump
+      Standing high jump [5]
+    Throwing [2] | throws | throwing events
+      Shot put [1] | shotput | shot-put | putting the shot | shot
+      Discus throw [1] | discus | discus throwing
+      Javelin throw [1] | javelin | javelin throwing
+      Hammer throw [2] | hammer | hammer throwing
+      Weight throw [3] | 35-pound weight | 35 lb weight
+      Club throw [5] | para club throw
+      Turbo javelin [5] | turbojav
+    Combined events [2] | multi-events | multievents | combined event | multi-event
+      Decathlon [1]
+      Heptathlon [1]
+      Pentathlon [3] | indoor pentathlon | athletics pentathlon
+      Octathlon [4]
+      Throws pentathlon [5] | weight pentathlon
+      Icosathlon [5] | double decathlon
+    Racewalking [3] | race walking | race-walking | speed walking
+      20 km race walk [3] | 20km walk | 20 kilometres race walk
+      35 km race walk [4] | 35km walk
+      50 km race walk [4] | 50km walk
+      Marathon race walk relay [5] | race walk relay | marathon walk relay
+    Road running [2] | road race | road races
+      Marathon [1] | 26.2 | marathon race | maratón
+      Half marathon [1] | half-marathon | 13.1 | half
+      5K run [2] | 5k | 5 km | 5k race | parkrun
+      10K run [2] | 10k | 10 km | 10k race
+      Ultramarathon [2] | ultra | ultra marathon | ultra-marathon | ultrarunning | ultra running
+        50K ultramarathon [3] | 50k | 50 km ultra
+        100-mile race [3] | 100 miler | 100 mile | hundred miler
+        Backyard ultra [4] | last one standing
+        24-hour run [4] | 24 hour race | 24-hour race | 24h run
+        Multiday race [5] | multi-day ultra
+      Stair climbing [5] | tower running | stair race | towerrunning | stair running
+      Beer mile [5]
+    Cross country running [2] | cross-country | cross country | xc | harriers
+    Trail running [2] | trail run | trail racing
+      Fell running [4] | hill running
+      Mountain running [4] | uphill running
+      Skyrunning [4] | sky running | skyrace
+      Vertical kilometre [5] | vk | vertical km | vertical kilometer
+    Wheelchair racing [3] | wheelchair athletics | wheelchair race
+  Water sport [1] | aquatic sport | aquatics | watersport | water sports
+    Swimming [1] | swim | competitive swimming
+      Freestyle swimming [1] | freestyle | front crawl | crawl | front-crawl
+      Backstroke [1] | back stroke | back crawl
+      Breaststroke [1] | breast stroke | breast-stroke
+      Butterfly stroke [1] | butterfly | fly
+      Individual medley [2] | im | medley
+      Swimming relay [2] | relay | medley relay | freestyle relay
+      Open water swimming [2] | open water | open-water swimming
+        Marathon swimming [3] | 10k swim | 10 km marathon swim
+        Channel swimming [3] | english channel swim | channel swim
+        Ice swimming [4] | winter swimming | cold water swimming
+      Sidestroke [4] | side stroke
+      Dog paddle [3] | doggy paddle | doggie paddle
+      Para swimming [4] | paralympic swimming | adaptive swimming
+    Diving [1] | competitive diving
+      Springboard diving [1] | springboard | 3m springboard | 1m springboard
+      Platform diving [1] | platform | 10m platform | high board | tower diving
+      Synchronized diving [2] | synchronised diving | synchro diving
+      High diving [3] | high dive
+      Cliff diving [2] | cliff jumping
+      Death diving [5] | dødsing | dodsing
+      Manu jumping [5] | manu | bomb diving
+    Artistic swimming [2] | synchronized swimming | synchronised swimming | synchro swimming | water ballet
+    Water polo [2] | waterpolo | water-polo
+      Inner tube water polo [5] | innertube water polo | iwp
+      Flippa ball [5] | flippaball
+    Underwater sport [3] | underwater sports
+      Freediving [2] | free diving | apnea | breath-hold diving | skin diving
+        Constant weight [3] | cwt | constant weight apnea
+        Constant weight without fins [4] | cnf | no fins
+        Free immersion [4] | fim
+        Static apnea [3] | sta | static
+        Dynamic apnea [3] | dyn | dynamic
+        Variable weight [5] | vwt
+        No-limits apnea [4] | no limits | no-limit freediving | nlt
+      Underwater rugby [4] | uwr
+      Finswimming [4] | fin swimming | monofin swimming
+      Spearfishing [3] | spear fishing
+      Underwater orienteering [5]
+      Underwater wrestling [5] | underwater aquathlon
+      Underwater target shooting [5] | underwater shooting
+      Sport diving [4] | competitive scuba
+    Surfing [1] | surf | surfboarding | wave riding
+      Shortboarding [2] | shortboard | shortboard surfing
+      Longboarding [2] | longboard surfing | longboard | malibu
+      Big wave surfing [2] | big-wave surfing | tow-in surfing | big wave
+      Bodyboarding [2] | boogie boarding | boogie board | body boarding | bodyboard
+        Drop-knee [5] | dropknee | drop knee
+      Bodysurfing [3] | body surfing
+      Stand-up paddleboarding [2] | sup | stand up paddle | paddleboarding | paddle boarding
+        SUP racing [3] | stand up paddle racing
+        SUP surfing [3] | stand up paddle surfing
+        Downwinding [5] | downwind sup | downwinder
+      Skimboarding [3] | skim boarding | skimming
+      Foil surfing [4] | hydrofoil surfing | foilboarding | foil
+      River surfing [4] | standing wave surfing
+      Wave pool surfing [4] | pool surfing
+      Tandem surfing [5]
+      Mat surfing [5] | surf mat | matting
+      Adaptive surfing [5] | para surfing
+      Paipo [5] | paipo boarding
+    Sailing [2] | yachting | yacht racing | boating
+      Dinghy sailing [2] | dinghy racing | dinghy
+        Optimist [3] | oppie | opti
+        Laser [2] | ilca | laser dinghy
+        49er [3] | 49erfx | 49er fx
+        470 [3] | 470 dinghy
+        420 [4] | 420 dinghy | club 420
+        Finn [4] | finn dinghy
+        Sunfish [4]
+        Topper [5]
+        Flying Dutchman [5]
+      Keelboat racing [3] | keelboat | keelboat sailing
+        Star [4] | star class
+        Dragon [5] | dragon class
+        Etchells [5]
+        Soling [5]
+        J/70 [5] | j70
+      Multihull sailing [3] | catamaran sailing | catamaran racing | multihull | trimaran
+        Nacra 17 [4] | nacra
+        Hobie Cat [3] | hobie | hobie 16
+        Tornado [5]
+        SailGP [3] | f50
+      Offshore sailing [3] | ocean racing | offshore racing | blue water sailing
+        Round-the-world race [4] | ocean race | volvo ocean race | the ocean race
+        Single-handed sailing [4] | solo sailing | singlehanded
+      Match racing [3] | match race | america's cup racing
+      Fleet racing [3] | fleet race
+      Team racing [4]
+      Windsurfing [2] | sailboarding | boardsailing | wind surfing | sailboard
+        iQFoil [4] | foil windsurfing
+        Slalom windsurfing [4] | slalom
+        Wave sailing [4] | wave windsurfing
+        Freestyle windsurfing [4] | freestyle
+        Formula windsurfing [5] | formula
+      Kitesurfing [2] | kiteboarding | kite surfing | kite boarding | kitesurf
+        Formula Kite [4] | kitefoil | kite foiling | foil kiting
+        Big air kiting [4] | big air
+        Freestyle kiteboarding [4] | freestyle kite
+        Wave kiting [4] | strapless kiting
+      Wing foiling [4] | wingfoiling | wing surfing | winging | wing foil
+      Land sailing [4] | land yachting | sand yachting | blokarting
+      Iceboating [4] | ice yachting | ice sailing
+      Speed sailing [5]
+      Model yacht racing [5] | radio sailing | rc sailing
+    Rowing [2] | crew | row
+      Sculling [2] | scull
+        Single sculls [2] | single scull | 1x | single
+        Double sculls [3] | double scull | 2x | double
+        Quadruple sculls [3] | quad sculls | quad | 4x
+        Lightweight double sculls [4] | lightweight double
+        Octuple sculls [5] | octuple | 8x
+      Sweep rowing [2] | sweep | sweep-oar rowing
+        Eight [2] | eights | coxed eight | 8+
+        Coxless pair [3] | pair | 2- | straight pair
+        Coxless four [3] | four | 4- | straight four
+        Coxed four [4] | 4+ | coxed 4
+        Coxed pair [5] | 2+
+      Coastal rowing [4] | offshore rowing | coastal
+        Beach sprint [5] | beach sprints | coastal beach sprint
+      Indoor rowing [3] | ergometer rowing | erg | rowing machine | erging | ergo
+      Head race [4] | head of the river | heads | head racing
+      Bumps race [5] | bumping race | bumps
+      Ocean rowing [4] | transatlantic rowing
+      Gig racing [5] | pilot gig | cornish pilot gig
+      Surf boat rowing [5] | surfboat | surf boat
+      Para-rowing [5] | adaptive rowing | pararowing
+    Paddle sport [2] | paddling | paddlesport | canoeing | kayaking
+      Canoe sprint [2] | flatwater racing | canoe racing | sprint canoe | kayak sprint | flatwater
+        K-1 [3] | k1 | kayak single
+        K-2 [3] | k2 | kayak double
+        K-4 [4] | k4 | kayak four
+        C-1 [3] | c1 | canoe single
+        C-2 [4] | c2 | canoe double
+      Canoe slalom [2] | whitewater slalom | slalom canoeing | kayak slalom
+        Kayak cross [4] | extreme slalom | extreme canoe slalom
+      Wildwater canoeing [4] | wildwater racing | downriver racing | white water racing
+      Canoe marathon [4] | marathon canoeing | marathon kayaking
+      Canoe polo [3] | kayak polo | canoepolo
+      Freestyle kayaking [4] | playboating | rodeo kayaking | whitewater freestyle
+      Whitewater kayaking [2] | white water kayaking | river running
+        Creeking [4] | creek boating
+        Squirt boating [5] | squirt boat
+      Sea kayaking [3] | ocean kayaking
+      Surfski [4] | surf ski | ocean ski
+      Waveski [5] | wave ski
+      Dragon boat racing [2] | dragon boating | dragon boat | dragonboat
+      Outrigger canoeing [3] | outrigger | va'a | waka ama | outrigger canoe racing
+      Rafting [2] | white water rafting | whitewater rafting | river rafting
+      Packrafting [5] | pack rafting
+      Paracanoe [5] | para canoe | paracanoeing
+      Canoe sailing [5] | sailing canoe
+    Towed water sport [3] | tow sport | towed sport
+      Water skiing [2] | waterskiing | water-skiing | water ski
+        Slalom waterskiing [3] | slalom
+        Trick skiing [4] | tricks
+        Water ski jumping [4] | jump
+        Barefoot skiing [4] | barefoot water skiing | barefooting
+        Show skiing [5] | show ski
+        Water ski racing [5] | ski racing
+      Wakeboarding [2] | wake boarding | wakeboard
+        Cable wakeboarding [3] | cable wake | cable park
+        Boat wakeboarding [3]
+      Wakesurfing [3] | wake surfing | wakesurf
+      Wakeskating [4] | wake skating
+      Kneeboarding [4] | kneeboard
+      Tubing [3] | water tubing | towed tubing
+      Parasailing [3] | parascending | parakiting
+    Lifesaving sport [4] | surf lifesaving | surf life saving | life saving | lifeguard competition
+      Beach flags [4] | flags
+      Board race [5] | board paddle
+      Surf ironman [5] | iron man | ironman (surf lifesaving)
+      Line throw [5]
+      Manikin carry [5] | mannequin carry
+      Obstacle swim [5]
+    Angling [3] | sport fishing | sportfishing | fishing | recreational fishing
+      Fly fishing [2] | fly-fishing | fly angling
+      Coarse fishing [3] | coarse angling
+      Sea fishing [3] | sea angling | saltwater fishing
+        Big-game fishing [3] | game fishing | big game fishing | offshore fishing
+        Surfcasting [4] | surf fishing | surf casting
+      Bass fishing [2] | bass angling | tournament bass fishing
+      Ice fishing [2]
+      Carp fishing [3] | carping
+      Match fishing [4] | match angling | competitive angling
+      Kayak fishing [4] | kayak angling
+      Casting sport [4] | casting | tournament casting
+      Bowfishing [4] | bow fishing
+      Noodling [4] | hand fishing | hand-fishing
+  Winter sport [1] | snow sport | snow sports | winter sports | ice sport
+    Skiing [1] | ski | snow skiing
+      Alpine skiing [1] | downhill skiing | alpine | ski racing
+        Downhill [1] | downhill racing | dh
+        Slalom [1] | sl | special slalom
+        Giant slalom [1] | gs | giant
+        Super-G [2] | super giant slalom | super g | superg
+        Alpine combined [3] | combined | super combined | super-combined
+        Parallel slalom [3] | parallel | city event
+        Para alpine skiing [4] | sit-ski | sitski | adaptive skiing | mono-ski
+      Cross-country skiing [1] | nordic skiing | xc skiing | cross country skiing | langlauf
+        Classic technique [2] | classic | classical | diagonal stride | classic skiing
+        Skate skiing [2] | skating technique | skate | freestyle technique
+        Cross-country sprint [3] | sprint | xc sprint
+        Team sprint [4]
+        Skiathlon [3] | double pursuit
+        Mass start [3] | mass-start
+        Pursuit [4] | handicap start
+        Relay [3] | cross-country relay
+        Ski marathon [4] | loppet | worldloppet
+        Rollerskiing [4] | roller skiing | roller-skiing
+      Ski jumping [2] | ski-jumping | ski jump
+        Normal hill [3] | normal hill individual | k90
+        Large hill [3] | large hill individual | k120
+        Ski flying [3] | flying hill | ski-flying
+        Team ski jumping [4] | team event | team large hill
+      Nordic combined [3] | nordic combination
+        Gundersen method [5] | gundersen | gundersen individual
+        Team Nordic combined [5]
+      Freestyle skiing [2] | freestyle | freeskiing | free skiing
+        Moguls [1] | mogul skiing | bumps | mogul
+        Dual moguls [3] | dual mogul
+        Aerials [2] | aerial skiing | freestyle aerials | aerial
+        Ski cross [2] | skicross | ski-cross | skier cross | ski x
+        Slopestyle [2] | ski slopestyle | freeski slopestyle
+        Halfpipe [2] | ski halfpipe | half-pipe | half pipe | superpipe
+        Big air [3] | ski big air | big-air
+        Ski ballet [5] | acro skiing | acroski | ski acro
+      Freeride skiing [3] | freeride | big mountain skiing | extreme skiing | off-piste
+      Backcountry skiing [3] | ski touring | randonnée | randonee | alpine touring | backcountry
+      Heli-skiing [4] | heliskiing | heli skiing
+      Ski mountaineering [3] | skimo | ski mo | rando racing | randonnée racing | ski-mountaineering
+        Skimo sprint [4] | sprint
+        Vertical race [4] | vertical
+        Individual race [4] | individual skimo
+        Skimo mixed relay [5] | mixed relay
+      Biathlon [2] | biathalon | ski shooting
+        Biathlon sprint [3] | sprint
+        Individual biathlon [3] | individual
+        Pursuit biathlon [3] | pursuit
+        Mass start biathlon [3] | mass start
+        Biathlon relay [3] | relay
+        Mixed relay biathlon [4] | mixed relay | single mixed relay
+        Summer biathlon [5] | running biathlon
+      Telemark skiing [4] | telemark | tele | free heel skiing
+      Speed skiing [4] | kilometre lancé | kilometer lance | flying kilometre
+      Skijoring [4] | ski joring | ski-joring | skikjøring
+      Grass skiing [5] | grass ski
+      Snowblading [5] | skiboarding | snowblades | skiblading
+      Monoskiing [5] | monoski | mono-skiing
+      Dry slope skiing [5] | dry slope | artificial slope skiing
+    Snowboarding [1] | snowboard | boarding | shredding
+      Snowboard halfpipe [2] | halfpipe | half-pipe | half pipe | superpipe
+      Snowboard slopestyle [2] | slopestyle
+      Snowboard big air [2] | big air | big-air
+      Snowboard cross [2] | boardercross | boarder cross | border cross | sbx | snowboardcross
+      Parallel giant slalom [3] | pgs | parallel slalom | alpine snowboarding
+      Freeride snowboarding [3] | freeride | backcountry snowboarding
+      Splitboarding [4] | splitboard
+      Jibbing [4] | jib | rail riding
+      Carving [4] | eurocarving | euro carving
+      Banked slalom [4] | banked
+      Para-snowboarding [5] | para snowboard | adaptive snowboarding
+    Ice skating [1] | skating | ice-skating
+      Figure skating [1] | figure-skating | figure skate
+        Singles skating [2] | singles | men's singles | ladies' singles | women's singles
+        Pair skating [2] | pairs | pairs skating | pair
+        Ice dance [2] | ice dancing | dance
+        Synchronized skating [3] | synchro | synchronised skating | precision skating
+        Team event [4] | figure skating team event
+        Fours skating [5] | fours
+        Compulsory figures [5] | school figures | figures
+      Speed skating [2] | speedskating | speed skate
+        Long track speed skating [2] | long track | long-track | olympic oval
+          500 m [3] | 500m | 500 meters
+          1000 m [3] | 1000m | 1000 meters
+          1500 m [3] | 1500m | 1500 meters
+          5000 m [4] | 5000m | 5k
+          10,000 m [4] | 10000m | 10,000m | 10k
+          Mass start [3] | mass-start
+          Team pursuit [3]
+        Short track speed skating [2] | short track | short-track | short track skating
+          Short track relay [3] | relay | 5000 m relay | 3000 m relay
+          Mixed team relay [4] | mixed relay
+        Marathon speed skating [4] | marathon skating | natural ice marathon | elfstedentocht | eleven cities tour
+      Ice cross downhill [4] | crashed ice | red bull crashed ice | ice cross | downhill skating
+      Tour skating [5] | nordic skating | wild ice skating | long distance skating
+      Barrel jumping [5] | ice barrel jumping
+    Sledding [2] | sledging | sliding sport | sliding | tobogganing
+      Bobsleigh [1] | bobsled | bobsledding | bob | bob-sleigh
+        Two-man bobsleigh [2] | two-man | 2-man bob | two-man bob
+        Four-man bobsleigh [2] | four-man | 4-man bob | four-man bob
+        Two-woman bobsleigh [3] | two-woman | 2-woman bob
+        Monobob [3] | mono bob | mono-bob | women's monobob
+        Para bobsleigh [5]
+      Luge [1] | luging | lugeing
+        Singles luge [2] | singles
+        Doubles luge [2] | doubles | double luge
+        Team relay luge [4] | team relay
+        Natural track luge [4] | natural luge | naturbahn
+        Street luge [3] | street-luge
+      Skeleton [2] | skeleton sled | skeleton racing | skeleton bob
+      Toboggan racing [3] | toboggan
+        Cresta Run [4] | cresta | cresta tobogganing
+      Snow tubing [3] | tubing | snow tube
+      Ski-bob [4] | skibob | snowbike | snow bike | skibobbing
+      Horn sledding [5] | hornschlitten | horn sledge
+      Kicksledding [5] | kicksled | kick sled | spark
+      Airboarding [5] | airboard | snow airboard
+    Curling [2] | curl | the roaring game
+      Mixed doubles curling [3] | mixed doubles | doubles curling
+      Mixed curling [4] | mixed
+      Wheelchair curling [4]
+      Stick curling [5] | delivery stick curling
+      Floor curling [5] | indoor curling
+    Ice stock sport [5] | eisstockschießen | eisstock | bavarian curling | ice stock | stock sport
+    Sled dog racing [3] | mushing | dog sledding | dog sled racing | dogsled racing | sleddog racing
+      Sprint mushing [4] | sprint sled dog racing
+      Mid-distance mushing [5] | mid-distance
+      Long-distance mushing [3] | distance mushing | iditarod
+      Pulka [5] | pulka racing | nordic style
+    Snowkiting [4] | snow kiting | snowkite | kite skiing
+    Snowshoeing [3] | snowshoe running | snowshoe racing | snow shoe
+    Yukigassen [5] | snowball fighting | competitive snowball fighting | snowball fight
+  Cycling [1] | bike racing | bicycle racing | biking | cycle sport | bicycling | cycle racing
+    Road cycling [1] | road bike racing | road racing | road
+      Road race [2] | mass-start road race
+      Individual time trial [2] | time trial | itt | tt | race against the clock
+      Team time trial [3] | ttt
+      Stage race [2] | grand tour | multi-stage race | tour
+      Criterium [3] | crit
+      One-day classic [3] | classic | monument | spring classic
+      Hill climb [4] | hillclimb | hill-climb
+      Gran fondo [3] | granfondo | sportive | cyclosportive
+      Kermesse [5] | kermis
+      Randonneuring [4] | audax | brevet | randonnée cycling
+      Ultra-distance cycling [4] | ultracycling | ultra cycling | ultra-endurance cycling
+    Track cycling [2] | track racing | velodrome racing | velodrome | track
+      Sprint [2] | individual sprint | match sprint
+      Keirin [2]
+      Team sprint [3] | olympic sprint
+      Individual pursuit [3] | pursuit
+      Team pursuit [2]
+      Omnium [3]
+      Madison [3]
+      Points race [3]
+      Scratch race [3] | scratch
+      Elimination race [3] | elimination | devil take the hindmost | miss-and-out
+      Kilo [3] | 1 km time trial | kilometre time trial | kilo time trial | 1km tt
+      500 m time trial [4] | 500m time trial
+      Tempo race [4] | tempo
+      Hour record [4] | the hour | hour
+      Six-day racing [4] | six day | six days | six-day race
+      Motor-paced racing [5] | stayer race | stayers | motor pacing | derny
+    Mountain biking [1] | mtb | mountain bike | mountain bike racing | mountainbiking
+      Cross-country [2] | xc | xco | cross-country olympic | cross country mtb
+        XC marathon [3] | xcm | marathon mtb | mtb marathon
+        Short track [3] | xcc | cross-country short track
+        Cross-country eliminator [4] | xce | eliminator
+      Downhill [1] | dh | downhill mtb | downhill mountain biking
+      Enduro [2] | enduro mtb
+      Four-cross [4] | 4x | 4-cross | four cross
+      Dual slalom [4] | dual
+      Dirt jumping [3] | dj | dirt jump | dirtjumping
+      Slopestyle [3] | mtb slopestyle
+      Freeride [3] | freeride mtb | big mountain freeride
+      Trail riding [3] | trail | trail biking
+      Fat biking [4] | fat bike | fatbiking | fat tire biking
+      E-MTB [4] | e-mountain biking | electric mountain bike | emtb
+      Pump track racing [4] | pump track | pumptrack
+    BMX [1] | bicycle motocross | b.m.x.
+      BMX racing [2] | bmx race | bmx supercross
+      BMX freestyle [2] | freestyle bmx
+        Park [2] | bmx park
+        Street [2] | bmx street | street bmx
+        Vert [3] | bmx vert | vert ramp
+        Flatland [3] | bmx flatland | flatland bmx
+        Dirt [3] | bmx dirt | trails
+    Cyclo-cross [2] | cyclocross | cx | cyclo cross | 'cross
+    Gravel cycling [2] | gravel | gravel racing | gravel riding | gravel biking
+    Cycle trials [3] | trials | bike trials | mtb trials | trialsin
+    Artistic cycling [4] | kunstradfahren
+    Cycle ball [5] | radball | cycle-ball | bike soccer
+    Cycle polo [4] | bike polo | bicycle polo
+      Hardcourt bike polo [4] | hardcourt
+      Grass bike polo [5] | grass polo
+    Para-cycling [4] | paracycling | adaptive cycling
+      Handcycling [4] | handcycle | hand cycling
+      Tandem cycling [4] | tandem
+      Tricycle racing [5] | trike
+    Unicycling [4] | unicycle | uni | monocycle
+      Mountain unicycling [5] | muni | mountain uni
+      Freestyle unicycling [5]
+      Trials unicycling [5]
+    Cycle speedway [5]
+    Human-powered vehicle racing [5] | hpv racing | recumbent racing
+    Alleycat racing [5] | alleycat | alley cat | messenger race
+  Motorsport [1] | motor sport | motorsports | racing | motor racing
+    Auto racing [1] | car racing | automobile racing | motorcar racing
+      Formula racing [1] | open-wheel racing | open wheel | open-wheel | single-seater racing | formula
+        Formula One [1] | f1 | formula 1 | formula1 | grand prix racing | f-1
+        Formula 2 [3] | f2 | formula two | gp2
+        Formula 3 [3] | f3 | formula three
+        IndyCar [1] | indy car | indycar series | indy | champ car | cart
+        Formula E [2] | fe | formula-e | electric formula
+        Formula 4 [4] | f4 | formula four
+        Formula Ford [4] | ff
+        Super Formula [4] | formula nippon
+        Indy NXT [5] | indy lights
+        F1 Academy [5]
+        Formula Student [4] | formula sae | fsae
+        Formula Vee [5] | formula v
+      Stock car racing [1] | stock cars | stockcar | nascar racing
+        NASCAR Cup Series [1] | nascar | nascar cup | cup series | sprint cup | winston cup
+        NASCAR Xfinity Series [3] | xfinity | busch series | nationwide series
+        NASCAR Truck Series [3] | truck series | craftsman truck series | camping world truck series
+        ARCA [4] | arca menards
+        Late model racing [4] | late model | late models | super late model
+        Modified racing [4] | modifieds | modified | whelen modified
+        Short track racing [3] | short track | bullring
+        Figure 8 racing [4] | figure-eight racing | figure eight | figure 8
+        Banger racing [4] | bangers | banger
+      Dirt track racing [2] | dirt track | dirt oval | dirt racing
+        Sprint car racing [3] | sprint cars | sprint car | world of outlaws
+        Midget car racing [4] | midgets | midget racing
+        Dirt late model [4] | dirt late models
+        Dirt modified [4] | dirt modifieds | big block modified
+      Touring car racing [2] | touring cars | tin-top racing | tin top | saloon car racing | sedan racing
+        BTCC [3] | british touring car championship | british touring car
+        DTM [3] | deutsche tourenwagen masters
+        Supercars [3] | v8 supercars | australian supercars | supercars championship
+        TCR [4] | tcr touring car
+        WTCR [4] | wtcc | world touring car
+        Stock Car Pro Series [5] | stock car brasil
+        Turismo Carretera [5] | tc
+      Sports car racing [2] | sportscar racing | sports cars
+        Endurance racing [2] | endurance | wec | le mans racing
+          Le Mans Hypercar [3] | hypercar | lmh | lmdh
+          LMP2 [4] | le mans prototype 2
+          24-hour racing [3] | 24 hours | 24 hour race | 24h
+        GT racing [2] | grand touring racing | gt
+          GT3 [3] | gt3 racing
+          GT4 [4]
+          Super GT [4] | jgtc
+          GT Le Mans [5] | gte | gtlm
+        Prototype racing [3] | sports prototype | prototypes | dpi | lmp
+        Trans-Am [4] | trans am | trans-am series
+        Can-Am [5] | can am | canadian-american challenge cup
+      One-make racing [3] | spec racing | one make series | single-make series | cup racing
+        Porsche Carrera Cup [4] | carrera cup | porsche supercup | supercup
+        Ferrari Challenge [5]
+        Spec Miata [4] | mx-5 cup | mazda mx-5 cup
+      Historic racing [4] | vintage racing | historic motorsport | classic car racing
+      Rallying [1] | rally | rally racing | rallye | rally driving
+        World Rally Championship [2] | wrc | world rally
+        Stage rally [2] | special stage rally | stage rallying | forest rally
+        Rallycross [2] | rx | world rallycross | wrx | global rallycross
+        Rally raid [3] | cross-country rally | desert rally | dakar | dakar rally
+        Tarmac rally [4] | asphalt rally | targa rally | targa
+        Historic rally [4] | classic rally | historic rallying
+        Regularity rally [5] | time-speed-distance | tsd rally | regularity
+        Road rally [5] | road rallying | treasure hunt rally
+      Off-road racing [2] | off-road | offroad racing | off road racing
+        Desert racing [3] | baja | baja racing | baja 1000 | trophy truck racing
+        Short course off-road racing [4] | short course | stadium trucks
+        Rock crawling [4] | rock crawl
+        Ultra4 [5] | king of the hammers | ultra 4 | koh
+        Mud bogging [4] | mud racing | mudding | mud bog
+        UTV racing [4] | sxs racing | side by side racing | utv
+        Formula Offroad [5] | torfæra | torfaera
+        Autograss [5] | auto grass
+        Extreme E [5] | xtreme e | extreme-e
+      Drag racing [1] | drag race | drags | dragster racing | quarter mile
+        Top Fuel [2] | top fuel dragster | top fuel dragsters
+        Funny Car [2] | funny cars
+        Pro Stock [3] | pro-stock
+        Pro Modified [4] | pro mod | promod | pro-mod
+        Bracket racing [3] | bracket | et racing
+        No-prep racing [4] | no prep | no-prep | no prep racing
+        Sand drags [5] | sand drag racing
+      Karting [1] | kart racing | go-kart racing | go-karting | go karting | go kart | go-kart | gokarts
+        Rental karting [2] | indoor karting | arrive and drive | rental karts
+        Sprint karting [3] | sprint kart
+        Shifter kart [3] | shifter karting | gearbox kart | kz | kz2 | shifter
+        Superkart [4] | superkarts | superkarting | super kart
+        Endurance karting [4] | endurance kart | enduro karting
+        Dirt karting [4] | dirt kart | dirt kart racing | outlaw kart
+        Rotax Max [4] | rotax | rotax max challenge
+        Electric karting [5] | e-karting | electric kart
+      Drifting [2] | drift | drift racing | formula drift | formula d | d1 grand prix
+      Autocross [3] | solo | autoslalom | auto cross | slalom
+      Gymkhana [4] | car gymkhana
+      Hillclimbing [3] | hill climb | hillclimb | hill climbing | mountain climb
+      Time attack [4] | track attack | super lap
+      Demolition derby [3] | demo derby | crash derby | destruction derby | smash-up derby
+      Monster truck [3] | monster trucks | monster jam | monster truck freestyle
+      Ice racing [4] | ice car racing | trophée andros | andros trophy
+      Land speed racing [4] | land speed record | salt flat racing | bonneville | speed trials
+    Motorcycle racing [1] | motorcycling | motorbike racing | moto racing | motorcycle sport
+      MotoGP [1] | grand prix motorcycle racing | moto gp | motorcycle grand prix | 500cc
+        Moto2 [3] | moto 2
+        Moto3 [3] | moto 3 | 125cc
+        MotoE [4] | moto e
+      Superbike racing [2] | superbike | superbikes | wsbk | worldsbk | world superbike | bsb
+        Supersport [3] | world supersport | wssp | 600cc supersport
+        Superstock [4] | superstock 1000 | stk
+      Motocross [1] | mx | moto-x | moto x | motorcross
+        Supercross [1] | sx | stadium motocross | ama supercross
+        Arenacross [3] | arena cross
+        Freestyle motocross [2] | fmx | freestyle mx
+        Sidecarcross [4] | sidecar motocross | sidecar cross
+      Supermoto [3] | supermotard | super motard | super moto
+      Enduro [2] | enduro racing | enduro motorcycle
+        Hard enduro [3] | extreme enduro
+        Endurocross [4] | ex
+        Hare scrambles [4] | hare scramble | harescramble
+        Grand National Cross Country [4] | gncc
+        International Six Days Enduro [5] | isde | isdt | six days
+      Motorcycle trials [3] | observed trials | trials | trial | moto trials | trials riding
+        Indoor trials [5] | x-trial | xtrial
+        Classic trials [5] | pre-65 | twinshock trials
+      Speedway [2] | motorcycle speedway | speedway racing | speedway grand prix
+        Ice speedway [4] | ice speedway racing
+        Long track [4] | longtrack | long track racing
+        Grasstrack [4] | grass track | grass-track racing
+        Sidecar speedway [5]
+      Flat track racing [3] | flat track | american flat track | aft
+      Motorcycle road racing [3] | road racing | pure road racing | street circuit racing
+        Isle of Man TT [2] | tt | tourist trophy | iom tt | the tt
+        North West 200 [4] | nw200 | north west
+        Ulster Grand Prix [4] | ulster gp | dundrod
+        Southern 100 [5]
+      Motorcycle endurance racing [4] | ewc | endurance world championship | bol d'or | suzuka 8 hours
+      Sidecar racing [4] | sidecar road racing | sidecar | sidecars | outfit racing
+      Motorcycle drag racing [4] | bike drag racing | pro stock motorcycle | top fuel motorcycle
+      Motorcycle hillclimbing [4] | moto hillclimb | motorcycle hill climb
+      Stunt riding [3] | stunting | motorcycle stunt riding | stunt bike | freestyle streetbike
+      Pit bike racing [4] | pit bike | pitbike
+      Minimoto [5] | pocket bike racing | pocket bikes | pocketbike
+    ATV racing [3] | quad racing | atv motocross | quadcross
+    Powerboat racing [2] | powerboating | power boat racing | speedboat racing | motorboat racing | boat racing
+      F1 Powerboat [3] | f1h2o | formula 1 powerboat | formula one powerboat
+      Hydroplane racing [3] | hydroplane | unlimited hydroplane | hydros
+      Offshore powerboat racing [3] | offshore racing | class 1 | offshore powerboats
+      Drag boat racing [4] | drag boats | top fuel hydro
+      Jet ski racing [3] | jetski racing | personal watercraft racing | pwc racing | aquabike | jet ski
+        Jet ski freestyle [4] | freestyle jet ski | pwc freestyle
+      Jet sprint [4] | jet boat sprinting | jetsprint | sprint boat racing | jet boat racing
+      E1 Series [5] | e1 | electric powerboat racing
+    Snowmobile racing [4] | snowmobile | sled racing
+      Snocross [4] | sno-cross | snowcross
+      Cross-country snowmobile racing [5] | xc snowmobile
+      Snowmobile hillclimb [5] | snowmobile hill climb
+      Watercross [5] | snowmobile skipping | water skipping
+      Oval sprint racing [5] | snowmobile oval racing
+    Air racing [4] | air race | red bull air race | pylon racing | reno air races
+      Formula One air racing [5] | formula 1 air racing | formula one class
+      Unlimited air racing [5] | unlimited class
+    Truck racing [4] | big rig racing | semi truck racing | etrc | european truck racing
+    Tractor pulling [4] | truck pulling | tractor pull | pulling | sled pull
+    Lawn mower racing [5] | lawnmower racing | mower racing
+    Hovercraft racing [5] | hover racing
+  Equestrianism [2] | equestrian | equestrian sport | horse riding | horseback riding | riding | horse sport | equine sport
+    Dressage [1] | dressage riding | horse ballet | haute école | classical dressage
+      Grand Prix dressage [3] | grand prix | gp dressage | grand prix special
+      Freestyle dressage [3] | kur | musical freestyle | dressage to music
+      Para-dressage [4] | para dressage | paradressage
+      Western dressage [4]
+      Working equitation [4]
+    Show jumping [1] | jumping | stadium jumping | showjumping | horse jumping | open jumping
+      Grand Prix show jumping [3] | grand prix | jumping grand prix
+      Puissance [4] | wall jumping | puissance wall
+      Jumping derby [4] | derby | hickstead derby
+      Show hunter [3] | hunter | hunters | hunter class
+      Equitation [3] | hunt seat equitation | hunter seat equitation
+      Six bar [5] | six-bar | six bars
+    Eventing [2] | horse trials | three-day eventing | combined training | 3de
+      Cross-country riding [2] | cross-country | cross country | xc
+      One-day event [3] | ode | one day event
+      Three-day event [3] | 3-day event | long format
+      Hunter trials [4] | hunter trial
+      Arena eventing [5]
+    Endurance riding [3] | endurance | endurance ride
+      Competitive trail riding [4] | ctr | trail riding competition
+      Ride and tie [5] | ride & tie | ride-and-tie
+    Horse racing [1] | racing | the races | the turf | turf | horse race | racehorse racing
+      Flat racing [1] | flat | thoroughbred racing | flat race
+      Steeplechase [2] | chase | steeplechasing | national hunt | jump racing | jumps racing
+      Hurdle racing [3] | hurdles | hurdle race
+      Harness racing [2] | standardbred racing | sulky racing | trot racing
+        Trotting [3] | trot | trotters | trotting race
+        Pacing [3] | pacers | pace race
+        Monté [5] | trot monté | ridden trotting | trotting under saddle
+      Point-to-point [3] | point to point | pointing | point-to-pointing
+      Quarter Horse racing [3] | quarter horse | quarter-horse racing
+      Arabian horse racing [4] | arabian racing | purebred arabian racing
+      Bumper [5] | national hunt flat race | nh flat | bumpers
+      Pony racing [4] | pony races
+      Palio [4] | palio di siena
+      Mule racing [5] | mule races
+    Rodeo [2] | rodeoing | rodeo sport
+      Bull riding [1] | bullriding | bull-riding | pbr
+      Saddle bronc riding [2] | saddle bronc | bronc riding | bronco riding | bronc
+      Bareback riding [2] | bareback bronc | bareback | bareback bronc riding
+      Barrel racing [1] | barrels | barrel race | cloverleaf
+      Tie-down roping [2] | calf roping | tie down | calf-roping | tie down roping
+      Team roping [2] | heading and heeling | team rope
+      Steer wrestling [2] | bulldogging | bull dogging | steer-wrestling
+      Breakaway roping [3] | breakaway | breakaway calf roping
+      Goat tying [4] | goat-tying | goat tie
+      Pole bending [4] | poles | pole race
+      Steer roping [4] | steer tripping | single steer roping | tripping
+      Chuckwagon racing [4] | chuckwagons | chuck wagon racing | wagon racing | chucks
+      Mutton busting [4] | mutton bustin' | mutton bustin | sheep riding
+      Freestyle bullfighting [4] | rodeo bullfighting | bullfighter
+      Ranch rodeo [4]
+      Wild horse race [5] | wild horse racing
+      Charreada [4] | charrería | charreria | charro | mexican rodeo
+      Campdrafting [5] | campdraft
+    Western riding [3] | western | western horsemanship | western style | cowboy riding
+      Reining [2] | reiner | reining horse | nrha
+      Cutting [2] | cutting horse | ncha
+      Working cow horse [4] | reined cow horse | cow horse | nrcha
+      Western pleasure [3] | pleasure class
+      Trail class [4] | trail | western trail
+      Team penning [3] | penning
+      Ranch sorting [4] | sorting | team sorting
+      Ranch riding [5] | ranch pleasure
+    Polo [2] | horse polo
+      Arena polo [3] | indoor polo
+      Snow polo [4] | polo on snow
+      Beach polo [4]
+      Elephant polo [5]
+    Polocrosse [4] | polo-crosse
+    Horseball [4] | horse-ball | horse ball
+    Pato [5] | pato argentino | juego del pato
+    Buzkashi [4] | kokpar | kökpar | kok-boru | kokboru | ulak tartysh | goat pulling
+    Tent pegging [4] | tent-pegging | tentpegging | neza bazi
+    Equestrian vaulting [4] | vaulting | horse vaulting | voltige
+    Combined driving [4] | carriage driving | driving | horse driving trials | driving trials
+      Four-in-hand driving [5] | four-in-hand | 4-in-hand
+      Pleasure driving [5]
+    Gymkhana [4] | o-mok-see | omoksee | gymkhana games
+    Mounted games [4] | prince philip cup | pony club mounted games
+    Fox hunting [4] | foxhunting | drag hunting | hunting
+    Hunter pace [5] | hunter pace event | hunter paces
+    TREC [5] | techniques de randonnée équestre de compétition
+    Saddle seat [4] | saddleseat | saddle seat equitation
+    Side-saddle [4] | sidesaddle | side saddle riding
+  Gymnastics [1] | gym | gymnastic | gymnastic sport
+    Artistic gymnastics [1] | artistic | olympic gymnastics | apparatus gymnastics
+      Floor exercise [1] | floor | floor routine | fx
+      Vault [1] | vaulting | horse vault | vault table | vt
+      Pommel horse [2] | pommels | side horse | pommel | ph
+      Still rings [2] | rings | roman rings | sr
+      Parallel bars [2] | p-bars | p bars | pbars | pb
+      Horizontal bar [2] | high bar | hb | horizontal
+      Uneven bars [1] | uneven parallel bars | asymmetric bars | asymmetrical bars | bars | ub
+      Balance beam [1] | beam | bb | the beam
+      All-around [2] | all around | individual all-around | aa
+    Rhythmic gymnastics [2] | rhythmic | rg | rhythmic sportive gymnastics
+      Hoop [2] | rhythmic hoop
+      Ball [2] | rhythmic ball
+      Clubs [3] | rhythmic clubs
+      Ribbon [1] | rhythmic ribbon
+      Rope [4] | rhythmic rope
+      Group exercise [3] | group | group rhythmic | rhythmic group | ensemble
+    Trampolining [2] | trampoline | trampoline gymnastics | tramp
+      Individual trampoline [3] | individual
+      Synchronised trampoline [4] | synchronized trampoline | synchro trampoline | synchro
+      Double mini-trampoline [4] | double mini | dmt | double mini trampoline
+      Tumbling [3] | power tumbling | rod floor | power track
+    Acrobatic gymnastics [3] | acro | acrobatics | sports acrobatics | sport acrobatics
+      Women's pair [4] | women's pairs
+      Men's pair [4] | men's pairs
+      Mixed pair [4] | mixed pairs
+      Women's group [4] | women's trio | trio
+      Men's group [5] | men's four
+    Aerobic gymnastics [4] | sport aerobics | aerobic | competitive aerobics
+      Aerobic dance [5] | aerodance
+      Aerobic step [5] | aerostep | step aerobics
+    TeamGym [4] | team gym
+    Parkour [2] | freerunning | free running | pk | l'art du déplacement | traceur
+      Parkour speed run [4] | speed run | speed
+      Freestyle parkour [4] | freestyle
+    Mallakhamb [5] | mallakhamba | malkhamb | mallakhambh
+      Pole mallakhamb [5] | pole
+      Rope mallakhamb [5] | rope
+      Hanging mallakhamb [5] | hanging
+    Gymnastics for All [4] | general gymnastics | group gymnastics | gymnaestrada
+    Wheel gymnastics [5] | rhönrad | rhoenrad | gymwheel | german wheel
+    Aerial arts [5] | aerial silks | silks | aerial hoop | lyra | trapeze | aerial tissu
+  Strength sport [2] | strength sports | lifting | weight sport
+    Weightlifting [1] | olympic weightlifting | olympic lifting | oly lifting | weight lifting | o-lifting
+      Snatch [2] | the snatch
+      Clean and jerk [2] | clean & jerk | c&j | clean-and-jerk
+      Clean and press [5] | olympic press | press
+    Powerlifting [1] | power lifting | powerlift | power-lifting
+      Squat [2] | back squat | squats
+      Bench press [1] | bench | benchpress | bench-press
+      Deadlift [1] | dead lift | deadlifts
+      Raw powerlifting [3] | raw | classic powerlifting | unequipped
+      Equipped powerlifting [4] | equipped | geared | single-ply | multi-ply
+      Para powerlifting [4] | paralympic powerlifting
+      Push-pull [5] | push pull | bench and deadlift
+    Strongman [2] | strong man | strongman competition | world's strongest man | strength athletics
+      Atlas stones [2] | atlas stone | stones | stone load
+      Log press [2] | log lift | log
+      Farmer's walk [2] | farmers walk | farmer's carry | farmers carry | farmer carry
+      Yoke carry [3] | yoke | super yoke | yoke walk
+      Tire flip [2] | tyre flip | tire flipping | tyre flipping
+      Truck pull [2] | vehicle pull | plane pull | bus pull
+      Keg toss [4] | keg throw | keg over bar
+      Axle press [4] | axle | apollon axle
+      Car deadlift [4] | car lift
+      Circus dumbbell [4] | circus db | dumbbell press
+      Frame carry [4] | frame
+      Conan's wheel [5] | conan wheel
+      Hercules hold [5] | pillars of hercules
+      Husafell stone [5] | husafell | husafell carry
+      Fingal's fingers [5] | fingal fingers | fingals fingers
+      Dinnie stones [5] | dinnie lift
+    Bodybuilding [2] | body building | physique
+      Open bodybuilding [3] | open | men's open | men's open bodybuilding
+      Classic Physique [3] | classic bodybuilding
+      Men's Physique [3] | physique | mens physique
+      Bikini [3] | bikini fitness | bikini competition
+      Figure [4] | figure competition
+      Women's Physique [4] | womens physique
+      Wellness [5] | wellness division
+      Natural bodybuilding [4] | natty | drug-free bodybuilding | natural
+    Arm wrestling [2] | armwrestling | arm-wrestling | armsport | arm sport
+      Wrist wrestling [5] | wristwrestling
+    Finger pulling [5] | fingerhakeln | finger wrestling | finger pull
+    Tug of war [2] | tug-of-war | tug o' war | tug o war | rope pulling
+      Outdoor tug of war [4] | outdoor
+      Indoor tug of war [4] | indoor
+    Highland games [3] | highland heavy athletics | scottish heavy events | heavy events | scottish games
+      Caber toss [1] | tossing the caber | caber tossing | caber | the caber | caber throw
+      Stone put [2] | putting the stone | braemar stone | open stone | stone throw
+      Scottish hammer throw [2] | scottish hammer | hammer throw | hammer
+      Weight over bar [3] | weight for height | wob | weight over the bar
+      Weight for distance [3] | wfd | weight throw
+      Sheaf toss [3] | sheaf tossing | sheaf throw | sheaf
+      Maide leisg [5] | maide-leisg | lazy stick
+    Kettlebell sport [4] | girevoy sport | girevoy | kettlebell lifting | giri
+      Long cycle [4] | kettlebell long cycle | lc
+      Kettlebell biathlon [5] | biathlon | jerk and snatch
+      Kettlebell juggling [5]
+    Functional fitness [2] | fitness racing | functional fitness competition
+      CrossFit [1] | cross fit | crossfit games
+      HYROX [2]
+      DEKA [5] | deka fit | deka strong
+    Calisthenics [3] | street workout | callisthenics | bodyweight
+      Freestyle calisthenics [4] | street workout freestyle | freestyle street workout
+      Streetlifting [4] | weighted calisthenics | street lifting
+    Stone lifting [4] | lifting stones | stone-lifting | aflraunasteinar
+    Basque rural sports [5] | herri kirolak | basque traditional sports
+      Aizkolaritza [5] | basque wood chopping | aizkolari
+      Harri-jasotzea [5] | basque stone lifting | harri jasotzea
+      Sokatira [5] | basque tug of war | soka-tira
+      Txingas [5] | txinga eramatea | basque farmer's walk
+    Lumberjack sports [4] | timbersports | timber sports | woodchopping | wood chopping | lumberjack | axemen
+      Standing block chop [4] | standing chop | standing block
+      Underhand chop [4] | underhand | underhand block chop
+      Springboard chop [4] | springboard | springboard chopping
+      Single buck [4] | single buck saw | crosscut saw | single-buck
+      Double buck [5] | two-man crosscut
+      Stock saw [4] | chainsaw | chainsaw cutting
+      Hot saw [4] | hotsaw | modified chainsaw
+      Log rolling [4] | birling | log birling | logrolling | log-rolling
+      Pole climbing [4] | speed climb | pole climb | tree climbing
+      Boom running [5] | boom run | log boom run
+  Climbing [2] | climbing sport | climb
+    Bouldering [1] | boulder
+      Highball bouldering [4] | highball | highballing
+      Competition bouldering [3] | boulder competition
+    Lead climbing [2] | lead | leading
+      Sport climbing [2] | sport | bolted climbing
+      Traditional climbing [2] | trad | trad climbing | traditional
+      Multi-pitch climbing [3] | multipitch | multi pitch
+      Big wall climbing [3] | big wall
+      Aid climbing [4] | aid | artificial climbing
+    Speed climbing [2] | speed | speed wall
+    Top rope climbing [2] | top-roping | top rope | toproping | top-rope
+    Free solo climbing [2] | free soloing | free solo | soloing | free-solo
+      Deep-water soloing [3] | dws | psicobloc | deep water solo | deep water soloing
+    Ice climbing [2] | ice-climbing | icefall climbing
+      Mixed climbing [3] | mixed
+      Dry tooling [4] | drytooling | dry-tooling
+    Mountaineering [1] | alpinism | mountain climbing | climbing mountains
+      Alpine climbing [3] | alpine style
+      High-altitude mountaineering [3] | high altitude | himalayan climbing | eight-thousanders | 8000ers
+      Via ferrata [3] | klettersteig | vie ferrate
+      Scrambling [3] | scramble | hill scrambling
+    Buildering [4] | urban climbing | structuring
+    Tree climbing [4] | competitive tree climbing | recreational tree climbing
+    Rope climbing [4] | rope climb | rope-climbing
+  Adventure sport [3] | extreme sport | action sport | outdoor sport | extreme sports
+    Canyoning [3] | canyoneering | kloofing | gorge walking
+    Caving [3] | spelunking | potholing | speleology
+    Coasteering [4]
+    Slacklining [3] | slackline
+      Highlining [4] | highline
+      Tricklining [4] | trickline
+      Waterlining [5] | waterline
+    Zorbing [3] | sphereing | globe-riding | orbing | zorb | zorb ball | hamster ball
+    Bungee jumping [3] | bungy jumping | bungee | bungy
+  Air sport [3] | air sports | aerial sport | aviation sport | aerosport
+    Skydiving [1] | parachuting | sky diving | sky-diving | freefall | parachute jumping
+      Formation skydiving [3] | relative work | rw | fs | belly flying | 4-way | 8-way
+      Freeflying [3] | freefly | free flying | head down | sit flying
+      Wingsuit flying [2] | wingsuiting | wingsuit | birdman | wing suit
+      Canopy piloting [4] | swooping | swoop
+      Accuracy landing [4] | accuracy | parachute accuracy | classic accuracy
+      Canopy formation [4] | crw | canopy relative work
+      Freestyle skydiving [4] | artistic skydiving | freestyle
+      Skysurfing [4] | sky surfing | skyboarding
+      Speed skydiving [4] | speed
+      Indoor skydiving [2] | bodyflight | wind tunnel | ifly | tunnel flying | vertical wind tunnel
+      Tandem skydiving [2] | tandem jump | tandem | tandem skydive
+    BASE jumping [2] | base | base jump | b.a.s.e.
+      Wingsuit BASE [4] | wingsuit proximity flying | proximity flying | proxy flying
+    Paragliding [2] | paraglider | para gliding
+      Cross-country paragliding [4] | xc paragliding | xc flying
+      Acro paragliding [4] | acro | aerobatic paragliding | acro flying
+      Speed flying [4] | speed riding | speedflying | speedriding
+      Hike and fly [5] | hike-and-fly | x-alps | red bull x-alps
+      Paramotoring [3] | powered paragliding | paramotor | ppg
+    Hang gliding [2] | hang glider | hang-gliding | hanggliding
+    Gliding [3] | soaring | glider | sailplane flying
+      Cross-country soaring [4] | xc soaring | sailplane racing | glider racing
+      Glider aerobatics [4] | aerobatic gliding
+      Grand Prix gliding [5] | sgp | sailplane grand prix
+    Aerobatics [3] | aerobatic flying | stunt flying | aerobatic | competition aerobatics
+    Hot air ballooning [3] | ballooning | balloon racing | hot-air ballooning | balloon
+      Hot air balloon racing [4] | balloon competition
+      Gas ballooning [5] | gas balloon racing | gordon bennett cup | gordon bennett
+    Microlight flying [4] | microlighting | microlight | ultralight flying | ultralight | flexwing
+    Drone racing [3] | fpv racing | fpv drone racing | drone race | quadcopter racing | fpv
+      Drone soccer [5] | drone football
+    Model aircraft [4] | aeromodelling | aeromodeling | model aviation | rc flying | model airplane | radio control flying
+      Control line [5] | control-line | u-control
+      Free flight [5] | free-flight
+      RC aerobatics [4] | radio control aerobatics | f3a | pattern flying
+      RC helicopter [5] | f3c | rc heli
+      Slope soaring [5]
+      Model rocketry [4] | rocketry | model rockets | spacemodelling
+    Kite flying [3] | kiting | sport kite | kite
+      Kite fighting [4] | patang | gudiparan bazi | manja | kite running
+      Sport kite flying [4] | stunt kites | sport kites | stunt kite
+      Kite buggying [5] | kite buggy | parakarting
+  Animal sport [3] | animal racing | animal sports
+    Dog sport [2] | canine sport | dog sports | k9 sport
+      Agility [1] | dog agility | agility trials
+      Flyball [2] | fly ball | fly-ball
+      Greyhound racing [2] | dog racing | greyhounds | the dogs | dog track
+      Disc dog [3] | frisbee dog | dog frisbee | canine disc
+      Dock diving [3] | dock jumping | dock dogs | dog dock jumping
+      Obedience trial [3] | obedience | competitive obedience | dog obedience
+      Rally obedience [4] | rally-o | rally o | rally
+      Canicross [3] | cani-cross | dog running
+      Bikejoring [4] | bikejor | bike-joring
+      Dog scootering [5] | scootering | scooter dog
+      Herding trials [3] | sheepdog trials | sheepdog trial | herding | stockdog trials
+      Lure coursing [4] | coursing | lure-coursing
+      Hare coursing [5] | live coursing
+      Schutzhund [4] | igp | ipo | vpg | protection sports
+      French ring [5] | ring sport | ring français
+      Mondioring [5] | mondio ring
+      Treibball [5] | urban herding
+      Weight pulling [4] | dog weight pull | weight pull
+      Musical canine freestyle [4] | dog dancing | heelwork to music | canine freestyle | htm
+      Conformation show [3] | dog show | conformation | breed show | best in show
+      Nosework [4] | scent work | nose work | scentwork
+      Barn hunt [5] | rat hunt
+      Earthdog trials [5] | earthdog | go to ground
+      Field trials [4] | field trial | gundog trials | retriever trials | hunt test
+      Tracking [4] | dog tracking | tracking trials
+      Hoopers [5] | hoopers agility
+    Camel racing [3] | camel race | camel races
+    Pigeon racing [3] | pigeon flying | racing pigeons | pigeon race
+    Falconry [3] | hawking
+    Buffalo racing [5] | kambala | kambla | buffalo race
+    Jallikattu [5] | eru thazhuvuthal | sallikkattu | manju virattu
+    Bullfighting [4] | corrida | corrida de toros | tauromachy | tauromaquia | bull fighting
+    Ostrich racing [5] | ostrich race
+    Pig racing [5] | pig race | pig races
+    Snail racing [5] | snail race
+    Frog jumping [5] | frog jumping contest | jumping frog
+  Multisport [2] | multi-sport | multisport race | multi-sport race | multi sport
+    Triathlon [1] | tri | triathalon | triathlon race
+      Sprint triathlon [2] | sprint distance | sprint tri
+      Olympic triathlon [2] | olympic distance | standard distance | olympic tri
+      Half Ironman [2] | 70.3 | ironman 70.3 | half-ironman | middle distance triathlon | half iron
+      Ironman [1] | ironman triathlon | full ironman | iron distance | 140.6 | full distance | long distance triathlon
+      Super sprint triathlon [4] | super sprint | super-sprint
+      Mixed relay triathlon [4] | mixed relay | triathlon mixed relay | team relay
+      Off-road triathlon [3] | xterra | cross triathlon | off road triathlon | cross tri
+      Ultra-triathlon [4] | ultraman | double ironman | ultra triathlon | deca ironman
+      Winter triathlon [4] | winter tri
+      Paratriathlon [4] | para triathlon | para-triathlon
+      Super League Triathlon [5] | slt
+    Duathlon [2] | run-bike-run | duathalon
+      Powerman duathlon [5] | powerman | long distance duathlon
+      Cross duathlon [5] | off-road duathlon
+    Aquathlon [3] | aquathon | swim-run-swim
+    Swimrun [3] | swim run | swim-run | ötillö | otillo
+    Aquabike [4] | swim-bike | aquabike race
+    Modern pentathlon [2] | modern pent | pentathlon moderne
+      Laser run [3] | laser-run | pentathlon laser run
+      Pentathlon obstacle [4] | obstacle discipline | uipm obstacle
+    Biathle [5] | run-swim-run
+    Triathle [5]
+    Quadrathlon [4] | quad
+    Tetrathlon [5] | pony club tetrathlon
+    Adventure racing [3] | expedition racing | adventure race | eco-challenge | ar
+  Orienteering [3] | o-sport | orienteerring
+    Foot orienteering [2] | forest orienteering | foot-o | foot o
+      Sprint orienteering [3] | sprint | urban orienteering | sprint-o | park-o
+      Middle distance orienteering [4] | middle distance | middle
+      Long distance orienteering [4] | long distance | long | classic distance
+      Orienteering relay [4] | relay
+      Night orienteering [4] | night-o | night o
+      Score orienteering [4] | score event | score-o | score o
+    Ski orienteering [3] | ski-o | ski o | skio
+    Mountain bike orienteering [3] | mtbo | mtb-o | bike orienteering
+    Trail orienteering [4] | trail-o | trailo | precision orienteering
+    Rogaining [4] | rogaine
+    Canoe orienteering [5] | canoe-o
+    Radio orienteering [5] | ardf | amateur radio direction finding | foxoring | radio direction finding
+  Flying disc [3] | disc sport | flying disc sport | frisbee sport
+    Ultimate [1] | ultimate frisbee | frisbee | ultimate disc
+      Beach ultimate [3] | beach frisbee
+      Indoor ultimate [4] | indoor frisbee
+      Goaltimate [5]
+    Disc golf [1] | frisbee golf | frolf | folf | disk golf | frisbee-golf
+    Guts [4] | guts frisbee
+    Freestyle disc [4] | freestyle frisbee | disc freestyle | frisbee freestyle
+    Double disc court [5] | ddc | double disc
+    Discathon [5]
+    Maximum time aloft [5] | mta
+    Kan jam [3] | kanjam | kan-jam
+    Polish horseshoes [4] | beersbee | frisbee beer | beer frisbee
+    Dodgebee [5]
+  Dance sport [3] | dancesport | competitive dance | competitive dancing | dance competition
+    Ballroom dance [1] | ballroom | ballroom dancing | standard | international standard
+      Waltz [1] | slow waltz | english waltz
+      Tango [1] | ballroom tango | international tango
+      Viennese waltz [2] | viennese | vienna waltz
+      Foxtrot [2] | slow foxtrot | fox trot | fox-trot
+      Quickstep [2] | quick step | quick-step
+    Latin dance [1] | latin | international latin | latin american
+      Cha-cha-cha [1] | cha cha | cha-cha | chachacha | cha cha cha
+      Samba [1]
+      Rumba [2] | rhumba | ballroom rumba
+      Paso doble [2] | pasodoble | paso
+      Jive [2]
+    Breaking [2] | breakdancing | breakdance | b-boying | b-girling | bboying | break dancing | break-dancing
+    American Smooth [4] | smooth
+    American Rhythm [4] | rhythm
+    Hip-hop dance [3] | hip hop | hip-hop | street dance | hip hop dance
+    Salsa [3] | salsa dancing | salsa competition
+    Lindy hop [4] | lindy | lindyhop
+    West Coast Swing [4] | wcs
+    Acrobatic rock 'n' roll [4] | rock and roll dance | acrobatic rock and roll | rock'n'roll | rock n roll dance
+    Boogie-woogie [5] | boogie woogie dance
+    Irish dance [3] | irish dancing | irish step dance | step dancing | feis
+    Highland dance [4] | highland dancing | scottish highland dance | highland fling
+    Formation dance [4] | formation | formation dancing
+    Pole sport [4] | pole fitness | competitive pole | pole dancing | pole sports
+    Wheelchair dance sport [5] | wheelchair dancing | para dance sport | wheelchair dance
+    Clogging [5] | clog dancing | buck dancing
+  Cheerleading [3] | cheer | competitive cheer | cheerleaders | cheer leading | cheerleader
+    All-star cheerleading [3] | all-star cheer | allstar | all star cheer | club cheer
+    Scholastic cheerleading [3] | school cheer | high school cheer | college cheer | sideline cheer
+    STUNT [4] | stunt cheer | competitive stunt
+    Performance cheer [4] | cheer dance | pom | poms | pom dance | dance team
+    Acrobatics and tumbling [4] | acro and tumbling | acrobatics & tumbling | ncata
+    Adaptive cheer [5] | para cheer | adaptive cheerleading
+  Board sport [3] | boardsport | board sports | boarding
+    Skateboarding [1] | skateboard | sk8 | skate boarding | skating
+      Street skateboarding [1] | street | street skating | street skate
+      Park skateboarding [2] | park | bowl | bowl skating | pool skating | transition
+      Vert skateboarding [2] | vert | vert skating | halfpipe skating | vert ramp
+      Freestyle skateboarding [4] | freestyle | flatground freestyle
+      Downhill skateboarding [3] | downhill | speedboarding | gravity skating
+      Slalom skateboarding [4] | slalom | skate slalom
+      Longboarding [2] | longboard | long boarding | cruising
+        Longboard dancing [4] | board dancing | longboard dance
+        Freeride longboarding [4] | freeride | sliding
+      Electric skateboarding [4] | e-skate | eskate | electric board | e-board
+    Mountainboarding [3] | mountain boarding | dirtboarding | all terrain boarding | atb
+    Sandboarding [3] | sand boarding | sand surfing | sandsurfing | dune boarding
+    Freebording [5] | freebord | freeboarding
+    Kite landboarding [5] | landboarding | kite mountainboarding | landkiting
+  Roller sport [3] | roller sports | rollersport | roller skating
+    Inline skating [2] | rollerblading | inline | in-line skating | blading | roller blading | rollerblade
+      Aggressive inline skating [3] | aggressive skating | aggressive inline | aggressive | street inline
+      Inline speed skating [3] | inline racing | roller speed skating | inline speed
+      Freestyle slalom skating [4] | freestyle slalom | slalom | cone skating
+      Inline downhill [5] | downhill inline
+      Inline alpine [5] | inline alpine skating | inline alpine slalom
+      Skate cross [5] | skatecross | inline skate cross | skate-cross
+      Urban skating [4] | freeskate | urban skate
+    Quad skating [2] | quad skates | quads | quad roller skating | roller skates
+      Artistic roller skating [3] | artistic skating | figure roller skating | roller figure skating
+      Roller derby [2] | derby | roller-derby | rollerderby | flat track derby | banked track derby
+      Roller disco [4] | roller dance | roller dancing | rink skating
+      Jam skating [4] | jamskating
+      Rhythm skating [5] | rhythm skate
+    Scootering [3] | scooter riding | freestyle scootering | stunt scooter | pro scootering | scooter | trick scooter
+      Park scootering [4] | park | scooter park
+      Street scootering [4] | street | street scooter
+  Gravity racing [4] | gravity sport | gravity sports | gravity racer
+    Soapbox racing [1] | soap box derby | soapbox derby | soap box racing | soapbox | billy cart racing | billycart | trolley racing | cartie
+    Drift trike [3] | drift triking | drift trikes | drift tricycle
+    Gravity bike racing [4] | gravity bike
+    Buttboarding [4] | butt boarding | buttboard
+  Obstacle course racing [3] | ocr | obstacle racing | obstacle race | obstacle course
+    Spartan Race [2] | spartan | spartan sprint | spartan beast | spartan super
+    Tough Mudder [2] | mudder
+      World's Toughest Mudder [5] | wtm | worlds toughest mudder
+    Ninja warrior [2] | ninja | american ninja warrior | ninja obstacle | ninja course | sasuke
+    Mud run [3] | mud race | mudrun | mud racing
+    Warrior Dash [4]
+    Savage Race [5] | savage
+    Rugged Maniac [5]
+  Tag sport [4] | tag game | chase sport | tag games
+    Kabaddi [2] | kabadi | kabbadi | kabbaddi | hu-tu-tu | chedugudu
+      Standard style kabaddi [3] | standard kabaddi | international kabaddi | pro kabaddi | pkl | mat kabaddi
+      Circle style kabaddi [3] | punjabi kabaddi | circle kabaddi | gol kabaddi
+      Beach kabaddi [4]
+      Amar kabaddi [5] | amar
+      Sanjeevani kabaddi [5] | sanjeevani | surjeevani
+      Gaminee kabaddi [5] | gaminee
+    Kho kho [3] | kho-kho | khokho
+    World Chase Tag [3] | chase tag | wct | competitive tag
+    Atya patya [5] | atya-patya | atyapatya
+    Langdi [5] | hopping tag
+    Laser tag [3] | lasertag | laser quest | quasar
+    Capture the flag [3] | ctf | capture-the-flag
+    British bulldog [4] | bulldog | british bulldogs | bullrush
+    Red rover [4]
+  Jump rope [3] | rope skipping | skipping | skipping rope | jump roping | jumping rope
+    Single rope speed [4] | speed jump | speed rope
+    Single rope freestyle [4] | freestyle jump rope | rope freestyle
+    Double Dutch [2] | double-dutch | double dutch jump rope
+    Wheel jumping [5] | wheel | chinese wheel
+    Long rope [5] | long-rope
+  Baton twirling [5] | twirling | baton | majorette | majorettes
+  Mind sport [3] | mind sports | mind game | brain sport | thinking sport
+    Chess [1] | ajedrez | schach | chess game
+      Classical chess [2] | classical | standard chess | slow chess | long chess
+      Rapid chess [2] | rapid | quick chess | rapidplay | rapid play
+      Blitz chess [1] | blitz | speed chess | lightning chess | five minute chess | 5-minute chess
+      Bullet chess [2] | bullet | one minute chess | 1-minute chess | hyperbullet
+      Armageddon chess [4] | armageddon
+      Chess960 [3] | fischer random | fischerandom | chess 960 | fischer random chess | freestyle chess
+      Correspondence chess [3] | correspondence | postal chess | iccf | email chess
+      Bughouse [3] | bughouse chess | tandem chess | siamese chess | swap chess
+      Crazyhouse [4] | crazyhouse chess | crazy house
+      Blindfold chess [4] | blindfold | blind chess | sans voir
+      Simultaneous exhibition [4] | simul | simultaneous chess
+      Hand and brain [4] | hand-and-brain | hand and brain chess
+      Three-check chess [5] | three-check | 3-check | 3 check
+      King of the hill [5] | koth | king of the hill chess
+      Atomic chess [5] | atomic
+      Antichess [5] | losing chess | suicide chess | giveaway chess | giveaway | anti-chess
+      Four-player chess [5] | 4 player chess | four player chess | 4-player chess
+      Kriegspiel [5] | kriegspiel chess
+      Duck chess [5]
+      Chess problem solving [5] | chess problems | problem solving | chess composition
+    Go [1] | weiqi | wei qi | baduk | igo | weichi | the game of go
+      Pair go [5]
+      Rengo [5] | team go
+      9x9 go [5] | 9x9 | small board go
+    Xiangqi [2] | chinese chess | elephant chess | xiang qi | cờ tướng | co tuong
+    Shogi [2] | japanese chess | shōgi
+      Minishogi [5] | mini shogi | 5x5 shogi
+    Janggi [4] | korean chess | jang-gi | changgi
+    Makruk [4] | thai chess
+    Draughts [2] | checkers | dames
+      English draughts [2] | checkers | american checkers | straight checkers | english checkers
+      International draughts [2] | 10x10 draughts | polish draughts | dames | 100-square draughts
+      Russian draughts [3] | shashki | russian checkers
+      Brazilian draughts [4] | brazilian checkers
+      Turkish draughts [4] | dama | turkish checkers
+      Italian draughts [4] | dama italiana | italian checkers
+      Pool checkers [4] | spanish pool checkers | american pool checkers
+      Frisian draughts [5] | frisian
+      Canadian checkers [5] | canadian draughts | 12x12 draughts
+    Bridge [2] | contract bridge | bridge game
+      Duplicate bridge [2] | duplicate | tournament bridge
+      Rubber bridge [3] | rubber | party bridge
+      Chicago bridge [4] | chicago | four-deal bridge
+      Minibridge [5] | mini bridge
+    Poker [2] | tournament poker | competitive poker
+      Texas hold 'em [1] | texas holdem | hold'em | holdem | hold em | texas hold em | no limit hold'em | nlhe
+      Omaha [2] | omaha hold'em | pot-limit omaha | plo | omaha poker
+      Seven-card stud [3] | 7-card stud | seven card stud | stud
+      Five-card draw [3] | 5-card draw | five card draw | draw poker
+      Razz [4]
+      H.O.R.S.E. [4] | horse | horse poker | mixed games
+      Short deck [4] | six-plus hold'em | 6+ hold'em | short deck hold'em
+      Deuce-to-seven lowball [5] | 2-7 lowball | deuce to seven | 2-7 triple draw | kansas city lowball | lowball
+      Open-face Chinese poker [5] | ofc | open face chinese
+    Backgammon [3] | tavla | tavli | nardy | narde
+    Scrabble [3] | competitive scrabble | tournament scrabble
+      Duplicate Scrabble [5] | duplicate
+    Mahjong [3] | mah-jong | mahjongg | mah jongg | majiang
+      Riichi mahjong [3] | japanese mahjong | riichi
+      Mahjong Competition Rules [5] | mcr | chinese official mahjong | guobiao
+      Hong Kong mahjong [4] | cantonese mahjong | hk mahjong
+      American mahjong [4] | american mah jongg | nmjl
+      Sichuan mahjong [5] | sichuan | bloody battle | xuezhan
+    Othello [3] | reversi
+    Gomoku [4] | five in a row | gobang | renju | omok
+    Oware [4] | awari | mancala | ayo | warri | wari
+    Dominoes [4] | domino | dominos | competitive dominoes
+    Cribbage [4] | crib
+    Stratego [5]
+    Speedcubing [3] | speed cubing | speedsolving | cubing | rubik's cube | rubiks cube | competitive cubing | wca
+      3x3x3 [1] | 3x3 | three by three | 3x3 cube
+      2x2x2 [3] | 2x2 | pocket cube
+      4x4x4 [3] | 4x4 | rubik's revenge
+      5x5x5 [4] | 5x5 | professor's cube
+      6x6x6 [4] | 6x6
+      7x7x7 [4] | 7x7
+      3x3x3 blindfolded [3] | 3bld | blindfolded | blind solving | bld
+      3x3x3 one-handed [3] | oh | one-handed | one handed
+      Fewest moves [4] | fmc | fewest moves challenge
+      Megaminx [4] | mega minx
+      Pyraminx [3] | pyramid cube | pyra
+      Skewb [4]
+      Square-1 [4] | sq1 | square one | square 1
+      Rubik's Clock [4] | clock | rubiks clock
+      Multi-blind [5] | mbld | multiple blindfolded | multi-bld
+    Memory sport [4] | competitive memory | memory championships | memory athletics
+      Speed cards [4] | card memorization
+      Spoken numbers [5]
+      Names and faces [5] | names & faces
+      Binary digits [5] | binary
+      Historic dates [5] | dates
+      Abstract images [5] | images
+      Random words [5] | words
+    Mental calculation [4] | mental arithmetic | mental math | anzan | flash anzan | human calculator
+    Quizzing [3] | quiz | trivia | competitive quizzing
+      Quiz bowl [3] | quizbowl | academic bowl | scholar's bowl | knowledge bowl
+      Pub quiz [2] | trivia night | bar trivia | quiz night
+    Crossword solving [4] | crossword tournament | competitive crosswords | crosswords
+    Sudoku [4] | competitive sudoku | sudoku championship | number place
+    Trading card game [4] | tcg | competitive card games
+      Magic: The Gathering [2] | mtg | magic | magic the gathering
+      Pokémon TCG [2] | pokemon tcg | pokemon cards | pokemon trading card game
+      Yu-Gi-Oh! [3] | yugioh | yu-gi-oh | yu gi oh
+  Esports [3] | e-sports | electronic sports | competitive gaming | e sports | esport | pro gaming | gaming
+    Multiplayer online battle arena [2] | moba | moba game
+      League of Legends [1] | lol | league
+      Dota 2 [1] | dota | dota2 | defense of the ancients
+      Mobile Legends [3] | mlbb | mobile legends bang bang
+      Honor of Kings [4] | hok | wangzhe rongyao
+      Arena of Valor [4] | aov
+      Smite [4] | smite 2
+      Pokémon Unite [4] | pokemon unite
+      Wild Rift [4] | league of legends wild rift | lol wild rift
+      Heroes of the Storm [5] | hots
+    First-person shooter [1] | fps | shooter | first person shooter
+      Counter-Strike [1] | cs | cs2 | cs:go | csgo | counter strike | counterstrike | counter-strike 2
+      Valorant [1] | valo
+      Call of Duty [2] | cod | call of duty league | cdl
+      Overwatch [2] | ow | overwatch 2 | ow2
+      Rainbow Six Siege [2] | r6 | rainbow six | r6 siege | siege | r6s
+      Halo [3] | halo infinite | hcs
+      Quake [4] | quake champions | quake live
+      Team Fortress 2 [5] | tf2 | team fortress
+    Battle royale [2] | br | battle royale game
+      Fortnite [1] | fortnight | fortnite battle royale
+      PUBG [2] | playerunknown's battlegrounds | pubg mobile | battlegrounds
+      Apex Legends [2] | apex
+      Call of Duty: Warzone [3] | warzone | cod warzone
+      Free Fire [3] | garena free fire | freefire
+    Fighting game [2] | fighting games | fgc | fighter
+      Street Fighter [1] | sf | sf6 | street fighter 6 | street fighter v | sfv
+      Super Smash Bros. [1] | smash | smash bros | smash ultimate | melee | ssbu | ssbm | super smash brothers
+      Tekken [2] | tekken 8 | tekken 7
+      Mortal Kombat [2] | mk | mortal combat | mk11 | mortal kombat 1
+      Guilty Gear [3] | guilty gear strive | ggst
+      Dragon Ball FighterZ [4] | dbfz | dragonball fighterz
+      Marvel vs. Capcom [4] | mvc | marvel vs capcom | umvc3
+      The King of Fighters [4] | kof | king of fighters
+      Soulcalibur [4] | soul calibur
+      Virtua Fighter [5] | vf | virtua fighter 5
+    Real-time strategy [2] | rts | strategy game
+      StarCraft II [1] | sc2 | starcraft | starcraft 2
+      StarCraft: Brood War [3] | brood war | bw | starcraft 1
+      Age of Empires II [2] | aoe2 | age of empires | aoe | age of empires 2
+      Warcraft III [3] | wc3 | warcraft 3
+    Sports video game [2] | sports game | sports sim
+      EA Sports FC [1] | fifa | ea fc | fc 25 | fifa video game
+      NBA 2K [2] | 2k | nba2k | nba 2k league
+      Madden NFL [2] | madden
+      eFootball [3] | pes | pro evolution soccer | winning eleven
+      Rocket League [1] | rl | rocketleague
+      MLB The Show [4] | the show
+    Sim racing [2] | simracing | sim-racing | racing sim | virtual racing
+      iRacing [2]
+      Gran Turismo [2] | gt7 | gran turismo 7 | gt sport
+      Assetto Corsa [3] | acc | assetto corsa competizione
+      F1 Esports [3] | f1 game | f1 esports series
+      rFactor 2 [4] | rfactor | rf2
+      Forza Motorsport [3] | forza
+      Le Mans Ultimate [5] | lmu
+    Racing video game [3] | racing game | arcade racing
+      Mario Kart [2] | mario kart 8 | mk8 | mariokart | mario kart 8 deluxe
+      Trackmania [3] | tm2020 | trackmania nations
+    Digital card game [3] | collectible card game | ccg | digital ccg
+      Hearthstone [1] | hs | heartstone
+      Magic: The Gathering Arena [3] | mtg arena | mtga | magic arena
+      Legends of Runeterra [4] | lor | runeterra
+      Marvel Snap [4] | snap
+      Gwent [5]
+      Shadowverse [5]
+    Auto battler [4] | autobattler | auto-battler | auto chess
+      Teamfight Tactics [2] | tft
+      Hearthstone Battlegrounds [3] | battlegrounds | hsbg
+      Dota Underlords [5] | underlords
+    Puzzle video game [4] | puzzle game
+      Tetris [1] | classic tetris | competitive tetris | ctwc | nes tetris | tetris 99
+      Puyo Puyo [3] | puyo | puyo puyo tetris
+      Dr. Mario [5] | dr mario
+    Rhythm game [4] | rhythm games | music game
+      osu! [2] | osu | osu!mania
+      Dance Dance Revolution [2] | ddr
+      Beat Saber [2] | beatsaber
+      Guitar Hero [3] | gh
+      Pump It Up [4] | piu
+      Taiko no Tatsujin [4] | taiko | taiko drum master
+    Speedrunning [3] | speedrun | speed running | speed-running | gdq | games done quick
+      Any% [3] | any percent
+      100% [3] | 100 percent | hundo | 100% run
+      Glitchless [4] | no major glitches | nmg
+      Tool-assisted speedrun [4] | tas | tool assisted
+  Novelty sport [4] | unusual sport | quirky sport | weird sport | silly sport | odd sport | oddball sport
+    Wife carrying [2] | wife-carrying | eukonkanto | wife carry
+    Cheese rolling [2] | cheese-rolling | cooper's hill cheese rolling | cheese chasing
+    Bog snorkelling [3] | bog snorkeling | bog-snorkelling | bog snorkel
+    Extreme ironing [3] | xtreme ironing
+    Shin-kicking [3] | shin kicking | shinkicking | purring
+    Toe wrestling [3] | toe-wrestling
+    Thumb wrestling [3] | thumb war | thumb-wrestling
+    Rock paper scissors [3] | rock-paper-scissors | rps | roshambo | ro-sham-bo | paper scissors stone | janken
+    Competitive eating [2] | eating contest | speed eating | hot dog eating | eating competition
+    Sack racing [2] | sack race | potato sack race | sack hop
+    Egg-and-spoon race [2] | egg and spoon race | egg & spoon | egg-and-spoon | egg and spoon
+    Three-legged race [2] | three legged race | 3-legged race
+    Wheelbarrow race [3] | wheelbarrow racing
+    Bed racing [4] | bed race | bed push
+    Pancake race [4] | pancake racing | pancake day race
+    Bathtub racing [4] | bathtub race | tub racing | bathtub regatta
+    Outhouse racing [5] | outhouse race | outhouse races
+    Coal carrying [5] | coal race | coal carrying championship
+    Haggis hurling [4] | haggis throwing | haggis toss
+    Welly wanging [4] | wellie wanging | welly throwing | wellie throwing | boot throwing | gumboot throwing
+    Mobile phone throwing [5] | phone throwing | cell phone throwing
+    Black pudding throwing [5] | pudding throwing
+    Pumpkin chucking [4] | punkin chunkin | punkin chunkin' | pumpkin chunking | pumpkin throwing
+    Stone skipping [3] | stone skimming | rock skipping | skipping stones | skimming stones | ducks and drakes
+    Pooh sticks [3] | poohsticks | pooh-sticks
+    Conkers [3] | conker | conker fighting | world conker championships
+    Worm charming [4] | worm grunting | worm fiddling | worm-charming
+    Ferret legging [5] | ferret-legging
+    Gravy wrestling [5]
+    Hobby horsing [3] | hobbyhorsing | hobby horse | keppihevonen | hobby horse riding
+    Air guitar [4] | air guitar championship | air guitaring
+    Pillow fighting [4] | pillow fight | pillow fight championship
+    Sport stacking [3] | cup stacking | speed stacking | stacking
+    Kendama [4] | kendama competition
+    Juggling [4] | sport juggling | competitive juggling | numbers juggling
+      Joggling [5] | jogging while juggling
+      Combat juggling [5] | gladiators juggling
+    Flugtag [4] | red bull flugtag | birdman rally | birdman
+    Paper airplane throwing [5] | paper plane | paper airplane | paper aircraft
+    Sheep shearing [4] | competitive shearing | shearing | golden shears
+    Ploughing match [5] | ploughing | plowing match | plowing

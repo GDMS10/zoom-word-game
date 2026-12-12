@@ -1,0 +1,306 @@
+<title>Zoom</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+/*BASE_CSS*/
+/* Zoom: the chain is drawn as nested frames, each step one frame deeper. */
+.lens { display: flex; flex-direction: column; }
+.step { position: relative; border: 2px solid var(--line); border-radius: 16px; padding: 12px 14px; margin-top: -2px; background: var(--panel); display: flex; flex-direction: column; gap: 4px; }
+.step.root { background: transparent; }
+.step .lvl { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+.step .name { font-family: var(--display); font-weight: 800; font-size: 22px; line-height: 1.15; overflow-wrap: anywhere; }
+.step .meta { font-size: 13px; color: var(--muted); display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.step .pts { font-family: var(--mono); font-weight: 700; font-variant-numeric: tabular-nums; }
+.step .skip { font-size: 12px; color: var(--muted); font-family: var(--mono); }
+.step.new { animation: zin .45s ease-out; }
+@keyframes zin { from { transform: scale(1.04); opacity: .2; } to { transform: scale(1); opacity: 1; } }
+.next { border: 2px dashed var(--accent); border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 12px; }
+.next .known { font-size: 13px; color: var(--muted); font-family: var(--mono); }
+.example { font-family: var(--display); font-weight: 700; font-size: 18px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.example .arrow { color: var(--muted); font-weight: 500; }
+.result-big { font-family: var(--display); font-weight: 800; font-size: 56px; line-height: 1; font-variant-numeric: tabular-nums; }
+.chip small { font-family: var(--mono); font-weight: 500; font-size: 11px; color: var(--muted); margin-left: 6px; }
+.missed { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 15px; }
+.missed b { color: var(--r5); }
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div class="logo">Zoom</div>
+    <div class="hud">
+      <span>Banked <b id="hBank">0</b></span>
+      <span id="hRunWrap" hidden>This run <b id="hRun">0</b></span>
+      <span id="hTimeWrap" hidden>Time <b id="hTime">90</b>s</span>
+    </div>
+  </header>
+
+  <section id="start" class="wrap" style="gap:20px">
+    <h1>Start broad. Name a narrower kind each step. Bank before the clock runs out.</h1>
+    <div class="panel">
+      <div class="example"><span>Food</span><span class="arrow">›</span><span>Fruit</span><span class="arrow">›</span><span>Citrus</span><span class="arrow">›</span><span style="color:var(--r5)">Buddha's hand</span></div>
+      <p>Each step, name something that is a kind of the last thing you named. Answers are matched against thousands of known answers, including other names and spellings, and it autocorrects typos to the closest real answer. You can skip levels: "Buddha's hand" straight from Food counts.</p>
+      <p>Each step scores its rarity × how deep it sits. After each step you see what other players named at the same level. You have 90 seconds. Bank to keep your points; if the clock hits zero first, the run is lost. Reach something with nothing narrower below it and you get a 50-point bonus.</p>
+    </div>
+    <div class="notice" id="status"><span class="spin"></span> Loading answer lists…</div>
+    <div class="panel">
+      <span class="eyebrow">Pick a starting category</span>
+      <div class="chips" id="roots"></div>
+    </div>
+  </section>
+
+  <section id="play" class="wrap" hidden style="gap:16px">
+    <div class="timer" id="timer"><i id="timerFill"></i></div>
+    <div class="lens" id="lens"></div>
+    <div class="next">
+      <label for="answer"><b>Name a kind of <span id="parentName"></span></b></label>
+      <span class="known" id="known"></span>
+      <input type="text" id="answer" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Something narrower">
+      <div class="row">
+        <button class="btn" id="zoomBtn" disabled>Zoom in</button>
+        <button class="btn ghost" id="bankBtn" disabled>Bank 0</button>
+      </div>
+      <p class="feedback" id="feedback" role="status"></p>
+    </div>
+    <div class="panel" id="crowdPanel" hidden>
+      <span class="eyebrow" id="crowdTitle"></span>
+      <div class="crowd" id="crowd"></div>
+      <p class="note" id="crowdNote"></p>
+    </div>
+  </section>
+
+  <section id="done" class="wrap" hidden style="gap:16px">
+    <span class="eyebrow" id="doneEyebrow"></span>
+    <div class="result-big" id="doneScore"></div>
+    <p id="doneLine"></p>
+    <div class="lens" id="doneLens"></div>
+    <div class="panel" id="missedPanel" hidden>
+      <span class="eyebrow" id="missedTitle"></span>
+      <div class="missed" id="missed"></div>
+    </div>
+    <div class="panel">
+      <span class="eyebrow">Zoom again</span>
+      <div class="chips" id="roots2"></div>
+    </div>
+  </section>
+</div>
+
+<script>
+/*ENGINE*/
+
+const RUN_SECONDS = 90;
+const LEAF_BONUS = 50;
+const CROWD_MIN = 10;
+const EST_POINTS = { 1: 10, 2: 30, 3: 55, 4: 80, 5: 100 };
+const RARITY = { 1: "Very common", 2: "Common", 3: "Uncommon", 4: "Rare", 5: "Very rare" };
+const $ = id => document.getElementById(id);
+
+let ROOTS = [];
+const trees = {};
+let S = null;
+let bankedTotal = 0;
+
+// ---- shared crowd (db capability; the game works without it) ----
+const cap = name => (typeof window.claude?.use === "function" ? window.claude.use(name).catch(() => null) : Promise.resolve(null));
+let dbP = null, uidP = null;
+const getDb = () => (dbP ??= cap("db"));
+const getUid = () => (uidP ??= cap("user").then(async u => {
+  try { const id = u && await u.id(); return id ? String(id).replace(/[^A-Za-z0-9_\-.~:@+]/g, "_") : null; } catch { return null; }
+}));
+async function recordCrowd(parentKey, childKey, label) {
+  const [db, uid] = await Promise.all([getDb(), getUid()]);
+  if (!db || !uid) return null;
+  try {
+    await db.collection("zoom").doc(`${uid}__${parentKey}`.slice(0, 190)).set({ p: parentKey, c: childKey, label, u: uid, t: Date.now() });
+    const snap = await db.collection("zoom").where("p", "==", parentKey).limit(1000).get();
+    return { rows: snap.docs.map(d => d.data()), me: uid };
+  } catch { return null; }
+}
+async function logMissing(parentName, text) {
+  const [db, uid] = await Promise.all([getDb(), getUid()]);
+  if (!db || !uid) return;
+  const id = `${uid}__${Match.norm(parentName)}__${Match.norm(text)}`.replace(/ /g, "-").slice(0, 190);
+  db.collection("missing").doc(id).set({ root: S.tree.root, parent: parentName, text, u: uid, t: Date.now() }).catch(() => {});
+}
+
+// ---- data ----
+async function loadTree(r) {
+  if (!trees[r.file]) trees[r.file] = fetch(r.file).then(x => x.json()).then(Match.build);
+  return trees[r.file];
+}
+function wireChips(el) {
+  el.innerHTML = ROOTS.map((r, i) => `<button type="button" class="chip" data-i="${i}">${esc(r.name)}<small>${r.count.toLocaleString()}</small></button>`).join("");
+  el.querySelectorAll(".chip").forEach(b => b.onclick = async () => {
+    b.disabled = true;
+    try { startRun(await loadTree(ROOTS[+b.dataset.i])); }
+    catch { $("status").textContent = "That answer list didn't load. Reload the page and try again."; b.disabled = false; }
+  });
+}
+
+// ---- run ----
+function startRun(tree) {
+  S = { tree, parent: 0, chain: [], runPts: 0, left: RUN_SECONDS * 1000, last: performance.now(), over: false, busy: false, timer: null };
+  $("start").hidden = true; $("done").hidden = true; $("play").hidden = false;
+  $("hRunWrap").hidden = false; $("hTimeWrap").hidden = false;
+  $("crowdPanel").hidden = true;
+  setFeedback("", "");
+  renderLens(false); renderNext();
+  S.timer = setInterval(tick, 100); tick();
+  $("answer").value = ""; $("answer").focus();
+}
+function tick() {
+  const now = performance.now();
+  if (!S.over && !S.busy) S.left -= now - S.last;
+  S.last = now;
+  const left = Math.max(0, S.left);
+  $("timerFill").style.transform = `scaleX(${left / (RUN_SECONDS * 1000)})`;
+  $("timer").classList.toggle("low", left < 15000);
+  $("hTime").textContent = Math.ceil(left / 1000);
+  if (left <= 0 && !S.over) endRun("timeout");
+}
+const node = i => S.tree.nodes[i];
+function setFeedback(cls, html) { $("feedback").className = "feedback " + cls; $("feedback").innerHTML = html; }
+
+function renderNext() {
+  const p = node(S.parent);
+  $("parentName").textContent = p.name;
+  const known = Match.knownUnder(S.tree, S.parent);
+  $("known").textContent = `${known.toLocaleString()} known kind${known === 1 ? "" : "s"} of ${p.name}`;
+  $("hRun").textContent = S.runPts;
+  $("bankBtn").textContent = `Bank ${S.runPts}`;
+  $("bankBtn").disabled = S.runPts === 0 || S.busy;
+  $("zoomBtn").disabled = !$("answer").value.trim() || S.busy;
+}
+
+function crowdText(st) {
+  if (st.players == null) return "";
+  if (st.players <= 1) return "You're the first player at this level";
+  if (st.players === 2) return st.matched ? "The only other player here said this too" : "The only other player here said something else";
+  return st.matched === 0 ? `None of the other ${st.players - 1} players said this` : `${st.matched} of the other ${st.players - 1} players said this`;
+}
+function stepHTML(st, i, isNew, tree) {
+  const pad = Math.min(i, 6) * 10;
+  if (st.root) return `<div class="step root" style="margin-inline:${pad}px"><div class="lvl"><span class="name">${esc(st.label)}</span><span class="eyebrow">Start</span></div></div>`;
+  return `<div class="step${isNew ? " new" : ""}" style="margin-inline:${pad}px">
+    <div class="lvl"><span class="name">${esc(st.label)}</span><span class="pts">+${st.stepPts}</span></div>
+    ${st.skipped.length ? `<div class="skip">via ${st.skipped.map(esc).join(" › ")}${st.ext ? " · from Wikidata" : ""}</div>` : st.ext ? `<div class="skip">from Wikidata</div>` : ""}
+    <div class="meta"><span class="pill c${st.c}">${RARITY[st.c]}</span>${crowdText(st) ? `<span>${crowdText(st)}</span>` : ""}
+      <span class="mono">${st.pts} rarity × depth ${st.depth}${st.basis === "list" ? ` · rarity from the answer list until ${CROWD_MIN} players` : ""}</span></div>
+    ${st.leaf ? `<div class="meta" style="color:var(--r5)"><b>Nothing narrower: +${LEAF_BONUS} bonus</b></div>` : ""}
+  </div>`;
+}
+function lensHTML(isNewLast) {
+  const all = [{ root: true, label: S.tree.root }, ...S.chain];
+  return all.map((st, i) => stepHTML(st, i, isNewLast && i === all.length - 1)).join("");
+}
+function renderLens(isNewLast) { $("lens").innerHTML = lensHTML(isNewLast); }
+
+function renderCrowd(st) {
+  if (!st.rows || !st.rows.length) { $("crowdPanel").hidden = true; return; }
+  const groups = new Map();
+  for (const r of st.rows) { const g = groups.get(r.c) || { label: r.label, n: 0 }; g.n++; groups.set(r.c, g); }
+  const list = [...groups.entries()].sort((a, b) => b[1].n - a[1].n);
+  const total = st.rows.length, max = list[0][1].n;
+  const shown = list.slice(0, 6);
+  if (!shown.some(([c]) => c === st.key)) { const mine = list.find(([c]) => c === st.key); if (mine) shown.push(mine); }
+  $("crowdTitle").textContent = `What players named as a kind of ${st.parentName}`;
+  $("crowd").innerHTML = shown.map(([c, g]) =>
+    `<div class="bar${c === st.key ? " me" : ""}"><span class="n">${esc(g.label)}</span><span class="track"><span class="fill" style="width:${Math.max(3, g.n / max * 100)}%"></span></span><span class="c">${Math.round(g.n / total * 100)}%</span></div>`).join("");
+  $("crowdNote").textContent = `${total} player${total === 1 ? " has" : "s have"} zoomed into ${st.parentName}, you included.`;
+  $("crowdPanel").hidden = false;
+}
+
+async function submit() {
+  const text = $("answer").value.trim();
+  if (!text || S.over || S.busy) return;
+  const t = S.tree, parent = node(S.parent);
+  S.busy = true; renderNext();
+  const r = await Match.lookup(t, S.parent, text);
+  S.busy = false; S.last = performance.now(); renderNext();
+  if (S.over) return;
+
+  if (r.kind === "unknown") {
+    setFeedback("no", `“${esc(text)}” isn't in the answer list yet. It's been logged so the list can grow.`);
+    logMissing(parent.name, text);
+    $("answer").select(); return;
+  }
+  if (r.kind === "same") { setFeedback("no", `That's ${esc(parent.name)} itself. Name a narrower kind.`); $("answer").select(); return; }
+  if (r.kind === "elsewhere") {
+    const n = r.node;
+    const msg = Match.isUnder(t, S.parent, n.i)
+      ? `${esc(n.name)} is broader than ${esc(parent.name)}. Go narrower.`
+      : `${esc(n.name)} is a kind of ${esc(node(n.parent).name)}, not ${esc(parent.name)}.`;
+    setFeedback("no", msg); $("answer").select(); return;
+  }
+  const n = r.node;
+  if (S.chain.some(s => s.i === n.i)) { setFeedback("no", "That's already in your chain."); $("answer").select(); return; }
+
+  S.busy = true; renderNext();
+  setFeedback("", `<span class="spin"></span> Counting the crowd…`);
+  const parentKey = Match.nodeKey(t, S.parent), key = Match.nodeKey(t, n.i);
+  const crowd = await recordCrowd(parentKey, key, n.name);
+  if (S.over) return;
+  const players = crowd ? crowd.rows.length : null;
+  const matched = crowd ? crowd.rows.filter(x => x.c === key && x.u !== crowd.me).length : 0;
+  const useCrowd = players != null && players >= CROWD_MIN;
+  const pts = useCrowd ? Math.max(5, Math.round(100 * (1 - matched / players))) : EST_POINTS[n.c] ?? 50;
+  const skipped = [];
+  for (let p = n.parent; p !== S.parent && p >= 0; p = node(p).parent) skipped.unshift(node(p).name);
+  const leaf = n.kids.length === 0;
+  const st = { i: n.i, ext: !!n.ext, label: n.name, key, parentName: parent.name, c: n.c, depth: n.depth, players, matched, pts, basis: useCrowd ? "crowd" : "list", skipped, leaf, rows: crowd?.rows };
+  st.stepPts = pts * n.depth + (leaf ? LEAF_BONUS : 0);
+  S.chain.push(st); S.runPts += st.stepPts; S.parent = n.i;
+  S.busy = false; S.last = performance.now();
+  setFeedback("ok", r.typo ? `Autocorrected to \u201c${esc(n.name)}\u201d.` : `${esc(n.name)} counts.`);
+  $("answer").value = "";
+  renderLens(true); renderCrowd(st); renderNext();
+  if (leaf) { endRun("leaf"); return; }
+  $("answer").focus();
+}
+
+function endRun(why) {
+  if (S.over) return;
+  S.over = true; clearInterval(S.timer);
+  const kept = why === "timeout" ? 0 : S.runPts;
+  bankedTotal += kept;
+  $("hBank").textContent = bankedTotal;
+  $("hRunWrap").hidden = true; $("hTimeWrap").hidden = true;
+  $("play").hidden = true; $("done").hidden = false;
+  $("doneEyebrow").textContent = why === "timeout" ? "Time ran out before you banked" : why === "leaf" ? "Hit the bottom, banked automatically" : "Banked";
+  $("doneScore").textContent = why === "timeout" ? `0 of ${S.runPts}` : `+${kept}`;
+  const last = S.chain[S.chain.length - 1];
+  const rarest = S.chain.slice().sort((a, b) => b.pts - a.pts)[0];
+  $("doneLine").textContent = S.chain.length
+    ? `${S.chain.length} step${S.chain.length === 1 ? "" : "s"}, down to ${last.label}. Rarest step: ${rarest.label}. Total banked: ${bankedTotal}.`
+    : `No steps this run. Total banked: ${bankedTotal}.`;
+  $("doneLens").innerHTML = lensHTML(false);
+  // show rare answers the player could have given at their last open level
+  const at = why === "leaf" && S.chain.length > 1 ? S.chain[S.chain.length - 2].i : why === "leaf" ? 0 : S.parent;
+  const used = new Set(S.chain.map(s => s.i));
+  const opts = node(at).kids.map(node).filter(k => !used.has(k.i) && !k.ext).sort((a, b) => b.c - a.c || b.desc - a.desc).slice(0, 8);
+  $("missedPanel").hidden = !opts.length;
+  $("missedTitle").textContent = `Rare kinds of ${node(at).name} you could have named`;
+  $("missed").innerHTML = opts.map(k => `<span>${k.c >= 4 ? `<b>${esc(k.name)}</b>` : esc(k.name)}</span>`).join("");
+  wireChips($("roots2"));
+}
+
+$("answer").addEventListener("input", () => renderNext());
+$("answer").addEventListener("keydown", e => { if (e.key === "Enter") submit(); });
+$("zoomBtn").onclick = submit;
+$("bankBtn").onclick = () => endRun("bank");
+
+async function boot() {
+  try {
+    ROOTS = await fetch("data/roots.json").then(r => r.json());
+  } catch {
+    $("status").textContent = "The answer lists didn't load. Reload the page to try again.";
+    return;
+  }
+  const total = ROOTS.reduce((s, r) => s + r.count, 0);
+  wireChips($("roots"));
+  const [db, uid] = await Promise.all([getDb(), getUid()]);
+  $("status").textContent = db && uid
+    ? `${total.toLocaleString()} answers loaded. Rarity counts every player who has played this page.`
+    : `${total.toLocaleString()} answers loaded. The shared player counts aren't available in this view, so rarity comes from the answer list.`;
+}
+boot();
+</script>

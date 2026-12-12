@@ -1,0 +1,1854 @@
+Vehicle
+  Car [1] | automobile | auto | motorcar | motor car | cars
+    Sedan [1] | saloon | saloon car | four-door | sedan car
+      Toyota Camry [1] | camry
+      Honda Accord [1] | accord
+      BMW 3 Series [2] | 3 series | bmw 3-series | 330i
+      Mercedes-Benz C-Class [3] | c-class | mercedes c class
+      Chevrolet Impala [2] | impala | chevy impala
+      Ford Crown Victoria [3] | crown vic | crown victoria
+      Nissan Altima [2] | altima
+      Hyundai Sonata [3] | sonata
+      Audi A4 [3] | a4
+      Ford Taurus [3] | taurus
+      Chevrolet Malibu [3] | malibu | chevy malibu
+    Compact car [3] | compact
+      Honda Civic [1] | civic
+      Toyota Corolla [1] | corolla
+      Mazda3 [3] | mazda 3
+      Volkswagen Jetta [3] | jetta | vw jetta
+      Ford Focus [2] | focus
+      Hyundai Elantra [3] | elantra
+    Hatchback [2] | hatch | hatchback car
+      Volkswagen Golf [2] | vw golf | golf | vw rabbit
+      Honda Fit [3] | honda jazz | fit
+      Ford Fiesta [2] | fiesta
+      Renault Clio [3] | clio
+      Toyota Yaris [3] | yaris
+      Mini Cooper [2] | mini hatch | new mini
+      Hot hatch [3] | hot hatchback
+        Volkswagen Golf GTI [2] | golf gti | gti | vw gti
+        Peugeot 205 GTI [4] | 205 gti
+        Honda Civic Type R [3] | type r | civic type r
+        Ford Focus RS [3] | focus rs
+    Coupe [2] | coupé | two-door
+      Honda Prelude [4] | prelude
+      Toyota GR86 [3] | gt86 | toyota 86 | scion fr-s | gr86
+      Audi TT [3] | tt
+      Volkswagen Scirocco [4] | scirocco
+    Convertible [2] | cabriolet | cabrio | drop-top | droptop | ragtop | soft-top | drophead
+    Roadster [3] | spider | barchetta
+      Mazda MX-5 [2] | miata | mx5 | mx-5 miata | mazda miata
+      BMW Z4 [3] | z4
+      Porsche Boxster [3] | boxster
+      Shelby Cobra [2] | ac cobra | cobra
+      Lotus Seven [4] | caterham seven | caterham 7 | lotus 7
+      MG MGB [4] | mgb
+      Triumph TR6 [4] | tr6
+    Station wagon [2] | estate | estate car | wagon | stationwagon
+      Volvo 240 [4] | volvo brick | volvo 240 wagon
+      Woodie [4] | woody | woody wagon | woodie wagon
+      Audi RS6 Avant [4] | rs6
+      Subaru Outback [3] | outback
+      Ford Country Squire [4] | country squire
+    Shooting brake [5]
+    Fastback [4]
+    Targa top [5] | targa
+    SUV [1] | sport utility vehicle | 4x4 | four-by-four | jeep | suv car
+      Crossover [2] | cuv | crossover suv
+        Toyota RAV4 [1] | rav4 | rav 4
+        Honda CR-V [2] | crv | cr-v
+        Mazda CX-5 [3] | cx-5 | cx5
+        Nissan Rogue [3] | rogue
+      Jeep Wrangler [1] | wrangler
+      Jeep Cherokee [2] | cherokee | jeep xj
+      Jeep Grand Cherokee [2] | grand cherokee
+      Ford Explorer [2] | explorer
+      Ford Bronco [2] | bronco
+      Ford Expedition [3] | expedition
+      Chevrolet Tahoe [2] | tahoe | chevy tahoe
+      Chevrolet Suburban [2] | suburban | chevy suburban
+      Chevrolet Blazer [3] | blazer | k5 blazer
+      Cadillac Escalade [2] | escalade
+      Range Rover [2] | range rover sport
+      Land Rover Defender [2] | defender | land rover
+      Toyota Land Cruiser [2] | land cruiser | landcruiser
+      Toyota 4Runner [3] | 4runner | four runner
+      Toyota FJ Cruiser [3] | fj cruiser | fj
+      Mercedes-Benz G-Class [2] | g-wagon | g-wagen | g wagon | g-class | gelandewagen | geländewagen
+      Hummer H1 [2] | hummer | h1
+      Hummer H2 [3]
+      Lamborghini Urus [3] | urus
+      Porsche Cayenne [3] | cayenne
+      Lada Niva [4] | niva
+      Suzuki Jimny [3] | jimny
+      Mitsubishi Pajero [3] | montero | shogun | pajero
+      Nissan Patrol [3] | patrol
+      International Scout [4] | scout
+    Minivan [2] | mpv | people carrier | people mover | mini van
+      Honda Odyssey [2] | odyssey
+      Toyota Sienna [2] | sienna
+      Chrysler Pacifica [3] | pacifica
+      Dodge Grand Caravan [2] | dodge caravan
+      Renault Espace [4] | espace
+      Kia Carnival [3] | kia sedona | carnival
+    Sports car [1] | sportscar | sport car
+      Porsche 911 [1] | 911 | nine-eleven | porsche nine eleven
+      Chevrolet Corvette [1] | corvette | vette | chevy corvette
+      Nissan GT-R [2] | gtr | gt-r | r35 | godzilla
+      Nissan Skyline GT-R [2] | skyline | skyline gtr | r34 | r34 gtr
+      Toyota Supra [2] | supra | mk4 supra
+      Mazda RX-7 [3] | rx7 | rx-7
+      Lotus Elise [3] | elise
+      Jaguar E-Type [3] | e-type | etype | xke | jaguar xke
+      Audi R8 [2] | r8
+      Honda NSX [3] | acura nsx | nsx
+      Datsun 240Z [3] | 240z | fairlady z | nissan fairlady
+      Ford GT [3] | ford gt supercar
+      Mercedes-Benz 300 SL [4] | gullwing | 300sl | mercedes gullwing
+      Toyota 2000GT [4] | 2000gt
+      Toyota AE86 [3] | ae86 | hachi-roku | sprinter trueno | corolla levin
+      Alpine A110 [4] | a110
+    Supercar [2] | exotic car | exotic
+      Lamborghini Countach [2] | countach
+      Lamborghini Miura [3] | miura
+      Lamborghini Diablo [3] | diablo
+      Lamborghini Murciélago [3] | murcielago
+      Lamborghini Aventador [2] | aventador
+      Lamborghini Huracán [2] | huracan
+      Ferrari F40 [2] | f40
+      Ferrari Testarossa [2] | testarossa
+      Ferrari Enzo [2] | enzo | enzo ferrari
+      Ferrari 250 GTO [3] | 250 gto
+      Ferrari 458 Italia [3] | 458 | ferrari 458
+      McLaren 720S [3] | 720s
+    Hypercar [3] | hyper car | megacar
+      Bugatti Veyron [1] | veyron
+      Bugatti Chiron [2] | chiron
+      McLaren F1 [2] | mclaren f1 road car
+      McLaren P1 [2] | p1
+      Porsche 918 Spyder [3] | 918 | porsche 918
+      LaFerrari [2] | la ferrari
+      Koenigsegg Agera [3] | agera
+      Koenigsegg Jesko [3] | jesko
+      Pagani Zonda [3] | zonda
+      Pagani Huayra [3] | huayra
+      Rimac Nevera [4] | nevera
+      SSC Tuatara [4] | tuatara
+      Hennessey Venom GT [4] | venom gt
+      Aston Martin Valkyrie [3] | valkyrie
+      Mercedes-AMG One [4] | amg one | project one
+    Muscle car [2] | musclecar | pony car
+      Ford Mustang [1] | mustang | stang
+      Shelby GT500 [3] | gt500 | shelby mustang
+      Chevrolet Camaro [1] | camaro | chevy camaro
+      Dodge Charger [1] | charger
+      Dodge Challenger [2] | challenger
+      Pontiac GTO [3] | gto | goat
+      Plymouth Barracuda [3] | cuda | barracuda | hemi cuda
+      Pontiac Firebird [3] | firebird | trans am | pontiac trans am
+      Plymouth Road Runner [3] | road runner | roadrunner
+      Plymouth Superbird [4] | superbird
+      Chevrolet Chevelle [3] | chevelle | chevelle ss
+      Chevrolet Nova [3] | nova | chevy nova
+      Oldsmobile 442 [4] | 4-4-2 | olds 442
+      Buick GNX [4] | gnx | grand national
+    Sports sedan [3] | sport saloon | super saloon
+      BMW M3 [2] | m3
+      BMW M5 [2] | m5
+      Cadillac CTS-V [4] | cts-v
+      Mitsubishi Lancer Evolution [2] | evo | lancer evo | lancer evolution
+      Subaru Impreza WRX STI [2] | wrx | sti | wrx sti | impreza
+    Grand tourer [3] | gt car | gran turismo | grand touring car
+      Aston Martin DB5 [2] | db5 | james bond car
+      Bentley Continental GT [3] | continental gt
+      Maserati GranTurismo [4] | granturismo
+    Luxury car [2] | luxury sedan
+      Rolls-Royce Phantom [2] | rolls royce phantom
+      Rolls-Royce Silver Ghost [3] | silver ghost
+      Rolls-Royce Silver Shadow [4] | silver shadow
+      Mercedes-Benz S-Class [2] | s-class | s class
+      Mercedes-Maybach [3] | maybach
+      BMW 7 Series [3] | 7 series
+      Lexus LS [3] | ls400 | lexus ls400
+      Lincoln Town Car [3] | town car
+      Bentley Mulsanne [4] | mulsanne
+    Limousine [2] | limo
+      Stretch limousine [2] | stretch limo | stretch
+      Presidential state car [4] | the beast | cadillac one
+    Microcar [3] | bubble car | micro car
+      BMW Isetta [3] | isetta
+      Messerschmitt KR200 [4] | messerschmitt | kr200
+      Peel P50 [3] | p50
+      Peel Trident [4] | trident
+      Smart Fortwo [2] | smart car | smart | smart for two
+      Reliant Robin [3] | robin
+      Bond Bug [5]
+      Citroën Ami [4] | citroen ami
+      Renault Twizy [4] | twizy
+    City car [3] | supermini | subcompact
+      Fiat Panda [3] | panda
+      Chevrolet Spark [3] | spark
+      Tata Nano [3] | nano
+    Kei car [3] | keicar | k-car | kei jidosha
+      Honda N-Box [4] | n-box | nbox
+      Suzuki Alto [4] | alto
+      Daihatsu Copen [4] | copen
+      Honda Beat [4]
+      Suzuki Cappuccino [4] | cappuccino
+      Autozam AZ-1 [5] | az-1
+    Electric car [1] | ev | electric vehicle | bev | battery electric vehicle | e-car
+      Tesla Model S [1] | model s
+      Tesla Model 3 [1] | model 3
+      Tesla Model X [2] | model x
+      Tesla Model Y [1] | model y
+      Tesla Roadster [3] | original roadster
+      Nissan Leaf [2] | leaf
+      Chevrolet Bolt [3] | bolt | chevy bolt
+      GM EV1 [4] | ev1
+      Lucid Air [3] | lucid
+      Rivian R1S [3] | r1s
+      Porsche Taycan [3] | taycan
+      Ford Mustang Mach-E [3] | mach-e | mach e
+      BMW i3 [3] | i3
+      Hyundai Ioniq 5 [3] | ioniq 5 | ioniq
+      Kia EV6 [3] | ev6
+      Polestar 2 [4] | polestar
+      BYD Seal [4] | seal
+      Renault Zoe [4] | zoe
+    Hybrid car [2] | hybrid | hev | hybrid electric vehicle
+      Toyota Prius [1] | prius
+      Honda Insight [3]
+      Chevrolet Volt [3] | volt
+      Plug-in hybrid [3] | phev | plug in hybrid
+    Hydrogen car [4] | fuel cell car | fcev | fuel cell vehicle | hydrogen vehicle
+      Toyota Mirai [3] | mirai
+      Hyundai Nexo [4] | nexo
+      Honda Clarity [4] | clarity
+    Solar car [4] | solar powered car
+    Self-driving car [3] | autonomous car | driverless car | robotaxi | autonomous vehicle | robo-taxi
+      Waymo [2] | waymo one
+      Zoox [4] | zoox robotaxi
+    Race car [1] | racing car | racecar | racer car
+      Formula One car [1] | f1 car | formula 1 car | f1 | formula one
+        McLaren MP4/4 [4] | mp4/4
+        Williams FW14B [5] | fw14b
+        Ferrari F2004 [4] | f2004
+        Lotus 79 [5]
+        Tyrrell P34 [4] | p34 | six-wheeler | six wheeled f1 car
+        Red Bull RB19 [4] | rb19
+      IndyCar [2] | indy car | champ car | indycar racer
+      Stock car [2] | nascar | nascar car | cup car | stockcar
+      Dragster [2] | drag racer | drag car | rail
+        Top Fuel dragster [3] | top fuel | top fueler
+        Funny car [3] | funnycar
+      Rally car [2] | wrc car | rally racer
+        Lancia Stratos [3] | stratos
+        Audi Quattro [3] | quattro | sport quattro
+        Lancia Delta Integrale [3] | integrale | delta integrale
+        Peugeot 205 T16 [4] | 205 t16
+        Lancia 037 [4] | 037
+        Ford RS200 [4] | rs200
+      Sports prototype [3] | le mans prototype | lmp | le mans car
+        Porsche 917 [3] | 917
+        Ford GT40 [2] | gt40
+        Porsche 956 [4] | 956
+        Porsche 962 [4] | 962
+        Mazda 787B [4] | 787b
+        Audi R18 [4] | r18
+        Toyota TS050 [4] | ts050
+      Touring car [3] | tin top | dtm car | btcc car
+      Sprint car [3] | sprintcar | winged sprint car
+      Midget car [4] | midget racer | speedcar
+      Formula E car [3] | formula e
+      Land speed record car [3] | land speed car | lsr car
+        ThrustSSC [3] | thrust ssc
+        Thrust2 [4] | thrust 2
+        Bluebird-Proteus CN7 [4] | bluebird | bluebird cn7
+        Spirit of America [4]
+        Blue Flame [4] | the blue flame
+        Bloodhound LSR [4] | bloodhound | bloodhound ssc
+      Soapbox car [3] | soap box car | soapbox | gravity racer | soapbox derby car
+    Classic car [2] | vintage car | antique car | oldtimer | old timer | veteran car
+      Ford Model T [1] | model t | tin lizzie | flivver
+      Ford Model A [3] | model a
+      Volkswagen Beetle [1] | beetle | vw beetle | vw bug | bug | kafer | käfer | type 1
+      Citroën 2CV [3] | 2cv | deux chevaux | citroen 2cv | tin snail
+      Citroën DS [4] | citroen ds | déesse | deesse
+      Mini [2] | classic mini | austin mini | morris mini | mini minor
+      Fiat 500 [2] | cinquecento | fiat cinquecento
+      DeLorean DMC-12 [2] | delorean | dmc-12 | dmc 12 | de lorean
+      Trabant [3] | trabi | trabant 601
+      Chevrolet Bel Air [2] | bel air | 57 chevy | 1957 chevy
+      Cadillac Eldorado [3] | eldorado
+      Ford Thunderbird [2] | thunderbird | t-bird | tbird
+      Tucker 48 [4] | tucker | tucker torpedo
+      Benz Patent-Motorwagen [3] | motorwagen | benz motorwagen | patent motorwagen
+      Cugnot fardier [5] | fardier a vapeur | cugnot steam wagon
+      Duesenberg Model J [4] | duesenberg | duesy | duesie
+      Bugatti Royale [4] | royale | bugatti type 41
+      Ford Edsel [3] | edsel
+      AMC Pacer [4] | pacer
+      AMC Gremlin [4] | gremlin
+      Ford Pinto [3] | pinto
+      Chevrolet Corvair [4] | corvair
+      Lada Riva [4] | lada 2101 | zhiguli | vaz-2101 | lada
+      Morris Minor [4] | moggy | moggie
+    Custom car [3] | custom | kustom
+      Hot rod [2] | hotrod | hot-rod
+        Deuce coupe [3] | 32 ford | 1932 ford | deuce
+        T-bucket [4] | t bucket
+        Rat rod [3] | ratrod
+      Lowrider [2] | low rider | lowrider car
+      Donk [4]
+      Art car [5]
+    Kit car [4] | replica car
+    Taxi [1] | cab | taxicab | yellow cab | taxi cab
+      London taxi [2] | black cab | london black cab | hackney | tx4 | fx4
+      Checker Marathon [3] | checker cab | checker
+      Hindustan Ambassador [4] | ambassador | amby
+    Police car [1] | cop car | squad car | patrol car | police cruiser | cop cruiser
+      Ford Crown Victoria Police Interceptor [3] | cvpi | p71 | crown vic police interceptor
+      Dodge Charger Pursuit [3] | charger pursuit | police charger
+      Ford Police Interceptor Utility [3] | piu | police explorer
+      Unmarked police car [3] | unmarked car | ghost car | unmarked
+    Hearse [2] | funeral coach | funeral car
+    Low-speed vehicle [5] | lsv | neighborhood electric vehicle | nev
+    Popemobile [3] | pope mobile | pope-mobile
+    Oscar Mayer Wienermobile [4] | wienermobile | hot dog car
+  Truck [1] | lorry | trucks | truk
+    Pickup truck [1] | pickup | pick-up | pick-up truck | pick up truck
+      Ford F-150 [1] | f150 | f-150 | f-series | ford f150
+      Ford Super Duty [3] | f-250 | f-350 | f250 | f350
+      Chevrolet Silverado [1] | silverado | chevy silverado
+      Ram 1500 [2] | dodge ram | ram | ram truck
+      GMC Sierra [2] | sierra
+      Toyota Hilux [2] | hilux
+      Toyota Tacoma [2] | tacoma
+      Toyota Tundra [2] | tundra
+      Ford Ranger [2] | ranger
+      Ford Maverick [3] | maverick
+      Nissan Frontier [3] | navara | nissan navara | frontier
+      Chevrolet Colorado [3] | colorado
+      Honda Ridgeline [3] | ridgeline
+      Tesla Cybertruck [2] | cybertruck
+      Rivian R1T [3] | r1t
+    Coupe utility [4] | ute | car-based pickup
+      Chevrolet El Camino [2] | el camino
+      Ford Ranchero [3] | ranchero
+      Holden Ute [4] | holden commodore ute
+      Subaru BRAT [4] | brat
+    Kei truck [4] | mini truck | japanese mini truck
+      Suzuki Carry [4] | carry
+      Honda Acty [5] | acty
+    Semi-truck [1] | semi | 18-wheeler | eighteen wheeler | big rig | tractor-trailer | tractor trailer | articulated lorry | artic | tractor unit | semi truck
+      Peterbilt 379 [3] | pete 379 | peterbilt
+      Kenworth W900 [3] | w900 | kenworth
+      Freightliner Cascadia [3] | cascadia | freightliner
+      Volvo VNL [4] | vnl
+      Volvo FH [4] | fh16
+      Scania R-series [4] | scania r | scania
+      Tesla Semi [3]
+    Road train [3] | roadtrain | land train
+    Cab over [4] | cabover | coe | cab-over | flat-nose truck | cab forward
+    Dump truck [1] | tipper | tipper truck | dumper truck | dumptruck | tip truck | dump lorry
+      Haul truck [3] | mining truck | off-highway truck | mining dump truck
+        Caterpillar 797 [3] | cat 797 | 797
+        BelAZ 75710 [3] | belaz
+        Komatsu 930E [4] | 930e
+        Liebherr T 282 [4] | t282 | t 282b
+        Terex 33-19 Titan [5] | terex titan
+      Articulated dump truck [3] | adt | articulated hauler
+      Side dump truck [4] | side tipper
+    Tow truck [1] | wrecker | breakdown truck | recovery vehicle | tow-truck | towtruck
+      Flatbed tow truck [3] | rollback | rollback wrecker
+      Wheel-lift tow truck [4] | wheel lift wrecker
+      Rotator [4] | rotator wrecker | heavy wrecker
+    Fire truck [1] | fire engine | fire appliance | firetruck | fire lorry | firetender
+      Ladder truck [2] | aerial ladder truck | aerial | truck company
+        Tiller truck [3] | tractor-drawn aerial | tda | hook and ladder | tiller
+      Aerial platform truck [4] | tower ladder | snorkel truck | platform truck
+      Pumper [2] | pumper truck | fire pumper | engine company
+      Water tender [3] | fire tanker | tanker truck fire
+      Brush truck [3] | wildland fire engine | brush engine | brush rig
+      Airport crash tender [3] | arff vehicle | crash tender | aircraft rescue firefighting vehicle
+        Oshkosh Striker [4] | striker
+        Rosenbauer Panther [4] | panther crash tender
+      Heavy rescue truck [3] | rescue truck | rescue squad
+      Quint [5] | quint fire apparatus
+      Steam fire engine [5] | steam pumper
+    Garbage truck [1] | rubbish truck | bin lorry | refuse truck | dustcart | trash truck | dustbin lorry | refuse collection vehicle | bin truck
+      Front-loader garbage truck [3] | front loader garbage truck
+      Rear-loader garbage truck [3] | rear loader
+      Side-loader garbage truck [3] | side loader | automated side loader
+      Roll-off truck [4] | roll-off | rolloff truck
+      Skip lorry [4] | skip loader | skip truck
+    Box truck [2] | straight truck | cube truck | cube van | box van | luton van | luton
+      Moving truck [2] | moving van | removal van | removals lorry | u-haul
+    Flatbed truck [2] | flatbed | flat bed truck | platform lorry
+    Tanker truck [2] | tanker | tank truck | fuel truck | gas truck | petrol tanker | oil truck
+    Refrigerated truck [3] | reefer truck | fridge truck | refrigerator truck
+    Car carrier [2] | car transporter | auto transporter | car hauler | auto carrier
+    Ice cream truck [2] | ice cream van | mister softee | ice-cream van
+    Food truck [2] | taco truck | street food truck | burger van
+    Monster truck [1] | monstertruck
+      Bigfoot [2] | big foot
+      Grave Digger [2] | gravedigger
+      El Toro Loco [3]
+      Max-D [3] | maximum destruction | max d
+      Monster Mutt [3]
+    Logging truck [3] | log truck | timber lorry | timber truck
+    Livestock truck [3] | cattle truck | cattle hauler | stock truck
+    Street sweeper [2] | road sweeper | street cleaner | sweeper truck | streetsweeper
+    Snowplow [2] | snowplough | snow plow | plow truck | snow plough
+    Gritter [4] | salt truck | winter service vehicle | gritting lorry | salt spreader
+    Bucket truck [3] | boom truck | line truck | utility truck
+    Armored truck [3] | armoured van | cash-in-transit van | security van | brinks truck | armored car truck
+    Vacuum truck [4] | septic truck | honey wagon | sucker truck | vac truck
+    Water truck [3] | water bowser | water tanker
+  Van [1] | vans
+    Panel van [2] | cargo van | delivery van | blind van
+    Passenger van [3] | 15-passenger van | 12-passenger van
+    Conversion van [4] | custom van
+    Step van [3] | walk-in van | bread truck | multi-stop truck | ups truck
+    Mail truck [2] | postal truck | mail van | post van
+      Grumman LLV [3] | llv | long life vehicle
+      USPS Next Generation Delivery Vehicle [4] | ngdv | new mail truck
+    Ambulance [1] | amberlance | ambulence | emergency ambulance
+    Milk float [3] | milk truck | milk cart
+    Prison van [3] | paddy wagon | police van | black maria | patrol wagon | meat wagon
+    Bookmobile [4] | mobile library | library bus
+    News van [4] | satellite truck | live truck | eng van
+    Ford Transit [1] | transit | transit van
+    Mercedes-Benz Sprinter [1] | sprinter | sprinter van
+    Ram ProMaster [3] | promaster
+    Ford E-Series [3] | econoline | ford econoline | e-series
+    Chevrolet Express [3] | chevy express | express van
+    Chevrolet Astro [3] | astro van | astro
+    Volkswagen Type 2 [1] | vw bus | vw van | kombi | microbus | splittie | bulli | hippie van | vw camper | type 2
+    Volkswagen Transporter [3] | vw transporter | t4 | t5 | t6
+    Volkswagen ID. Buzz [3] | id buzz | id. buzz
+    Fiat Ducato [3] | ducato
+    Toyota HiAce [3] | hiace | hi-ace
+    Rivian EDV [4] | amazon van | amazon delivery van
+    Citroën H Van [4] | type h | citroen h van | hy van
+  Bus [1] | omnibus | autobus | coach bus | buses
+    School bus [1] | yellow bus | schoolbus
+      Short bus [3] | short school bus
+      Blue Bird Vision [4] | blue bird
+    Transit bus [2] | city bus | public bus | local bus
+    Double-decker bus [1] | double decker | double-decker | doubledecker
+      Routemaster [2] | aec routemaster | london bus | red bus
+      New Routemaster [4] | borismaster | new bus for london
+      Alexander Dennis Enviro400 [5] | enviro400
+      Bristol Lodekka [5] | lodekka
+    Articulated bus [2] | bendy bus | accordion bus | articulated coach | bendybus
+      Bi-articulated bus [4] | double articulated bus
+    Coach [2] | motorcoach | charter bus | intercity bus | long-distance bus
+      Greyhound Scenicruiser [4] | scenicruiser | greyhound bus
+      Neoplan Skyliner [5] | skyliner
+    Sleeper bus [4] | sleeper coach
+    Tour bus [2] | sightseeing bus | touring coach
+    Open-top bus [3] | open top bus | hop-on hop-off bus | open-topper
+    Party bus [3] | partybus
+    Shuttle bus [2] | courtesy bus | airport shuttle
+    Airport bus [4] | apron bus | airside bus
+      Cobus 3000 [5] | cobus
+    Trolleybus [3] | trolley bus | trackless trolley | trolley coach
+    Electric bus [3] | e-bus | battery bus
+    Minibus [2] | minicoach | mini bus
+      Matatu [4]
+      Marshrutka [4]
+      Dolmuş [4] | dolmus
+      Dala dala [5] | daladala
+      Public light bus [5] | plb | hong kong minibus
+    Jeepney [3] | jeepny | jeepnie
+    Songthaew [4] | baht bus | songtaew | sawngthaew
+    Chicken bus [4] | camioneta
+  Motorcycle [1] | motorbike | moto | motorcyle | motercycle | motor bike | motor cycle
+    Sport bike [1] | sportbike | crotch rocket | sports bike | superbike
+      Yamaha YZF-R1 [2] | r1 | yamaha r1
+      Yamaha YZF-R6 [3] | r6 | yamaha r6
+      Kawasaki Ninja [1] | ninja | ninja zx-6r | zx-10r
+      Kawasaki Ninja H2 [3] | h2 | h2r | ninja h2
+      Honda CBR1000RR Fireblade [2] | fireblade | cbr1000rr | cbr | honda cbr
+      Ducati Panigale [2] | panigale | panigale v4
+      Ducati 916 [4] | 916
+      Suzuki Hayabusa [2] | hayabusa | busa | gsx1300r
+      Suzuki GSX-R [2] | gixxer | gsxr | gsx-r750 | gsx-r1000
+      BMW S1000RR [3] | s1000rr
+      Aprilia RSV4 [4] | rsv4
+      MV Agusta F4 [4] | f4
+    Cruiser [2] | cruiser motorcycle
+      Harley-Davidson Fat Boy [2] | fat boy | fatboy
+      Harley-Davidson Sportster [2] | sportster
+      Indian Chief [3] | indian chief motorcycle
+      Indian Scout [3]
+      Honda Shadow [3] | shadow
+      Honda Rebel [3] | rebel
+      Triumph Rocket 3 [4] | rocket iii | rocket 3
+    Chopper [2] | chopper motorcycle
+    Bobber [3]
+    Café racer [3] | cafe racer
+    Scrambler [3]
+      Ducati Scrambler [4]
+    Touring motorcycle [2] | tourer | touring bike | sport tourer
+      Honda Gold Wing [2] | goldwing | gold wing
+      Harley-Davidson Electra Glide [3] | electra glide
+      Bagger [3] | bagger bike
+    Standard motorcycle [3] | standard | naked bike | naked | streetfighter
+      Honda CB750 [3] | cb750 | cb750 four
+      Triumph Bonneville [3] | bonneville | bonnie
+      Royal Enfield Bullet [3] | enfield bullet | bullet
+      Kawasaki Z1 [4] | z1 | z1 900
+      Ducati Monster [3] | monster
+      Yamaha MT-09 [3] | mt-09 | mt09
+      Triumph Speed Triple [4] | speed triple
+    Adventure motorcycle [3] | adventure bike | adv | adv bike
+      BMW R 1250 GS [2] | bmw gs | gs | r1200gs | r1250gs
+      Honda Africa Twin [3] | africa twin
+      Yamaha Ténéré 700 [4] | tenere | t7
+    Dual-sport motorcycle [3] | dual sport | dual-sport | enduro street
+      Kawasaki KLR650 [3] | klr | klr650
+      Honda XR650L [4] | xr650l
+      Suzuki DR650 [4] | dr650
+    Dirt bike [1] | trail bike | off-road motorcycle | dirtbike
+      Motocross bike [2] | mx bike | motocrosser
+        Honda CR250R [3] | cr250
+        Honda CRF450R [3] | crf450 | crf
+        Yamaha YZ250 [3] | yz250
+      Enduro bike [3] | enduro
+      Trials bike [3] | trials motorcycle | observed trials bike
+      Pit bike [3] | pitbike
+    Supermoto [3] | supermotard
+    Speedway bike [4] | speedway motorcycle
+    Flat tracker [4] | flat track bike | tracker
+    MotoGP bike [3] | gp bike | motogp prototype
+    Board track racer [5] | boardtracker | board tracker
+    Scooter [1] | motor scooter | motorscooter
+      Vespa [1]
+      Lambretta [3]
+      Honda Ruckus [3] | ruckus | zoomer
+      Piaggio MP3 [4] | mp3 scooter
+      Maxi-scooter [4] | maxiscooter
+        Yamaha TMAX [4] | tmax
+        Suzuki Burgman [4] | burgman
+    Moped [2] | mobylette | mo-ped
+      Puch Maxi [4] | puch
+      VéloSoleX [4] | solex | velosolex
+      Motobécane Mobylette [4] | motobecane
+    Underbone [4] | step-through | cub | moped underbone
+      Honda Super Cub [2] | super cub | honda cub | c90 | c50
+    Minibike [3] | mini bike | monkey bike
+      Honda Z50 [4] | honda monkey | z50 | monkey
+      Honda Grom [3] | grom
+    Pocket bike [3] | pocketbike | mini moto | minimoto
+    Electric motorcycle [3] | e-motorcycle | electric motorbike
+      LiveWire [4] | harley livewire | harley-davidson livewire
+      Zero SR/F [5] | zero motorcycle
+    Sidecar [3] | sidecar outfit | sidecar motorcycle | combination
+      Ural [3] | ural sidecar
+      BMW R75 [5] | r75
+    Trike [3] | motor tricycle | three-wheeled motorcycle | motortrike
+      Can-Am Spyder [3] | spyder | can am spyder
+      Harley-Davidson Tri Glide [4] | tri glide
+      Polaris Slingshot [3] | slingshot
+    Motorcycle taxi [4] | boda boda | okada | moto-taxi | mototaxi | habal-habal
+    Harley-Davidson WLA [5] | liberator | wla
+    Brough Superior SS100 [4] | brough superior
+    Vincent Black Shadow [4] | vincent
+    Norton Commando [4] | norton
+    BSA Gold Star [4] | goldie | bsa
+  Bicycle [1] | bike | push bike | pushbike | cycle | pedal bike | bycicle | bicicle | bicyle
+    Road bike [1] | racing bicycle | racer | racing bike | road bicycle
+      Time trial bike [3] | tt bike | triathlon bike | tri bike
+    Mountain bike [1] | mtb | mountainbike | mtn bike
+      Hardtail [3] | hardtail mountain bike
+      Full suspension bike [3] | full-sus | full suspension | dual suspension | fully
+      Downhill bike [3] | dh bike
+      Cross-country bike [3] | xc bike
+      Fat bike [3] | fatbike | fat tire bike | fat tyre bike
+      Dirt jump bike [4] | dj bike
+      Specialized Stumpjumper [4] | stumpjumper
+    BMX [1] | bmx bike | bicycle motocross
+      Freestyle BMX [3]
+      Race BMX [4] | racing bmx
+    Hybrid bike [2] | hybrid bicycle | commuter bike
+    Gravel bike [3] | gravel bicycle | adventure road bike
+    Cyclocross bike [4] | cx bike | cross bike
+    Touring bicycle [3] | randonneur
+    Cruiser bicycle [2] | beach cruiser | cruiser bike
+    Fixed-gear bicycle [2] | fixie | fixed gear | fixed-wheel bicycle
+    Single-speed bicycle [3] | singlespeed | single speed
+    Track bicycle [3] | track bike | velodrome bike
+    Dutch bicycle [3] | omafiets | opafiets | city bike | utility bicycle | roadster bicycle | dutch bike
+    Penny-farthing [2] | penny farthing | high wheeler | ordinary | high wheel | high-wheel bicycle
+    Boneshaker [4] | velocipede | michaux velocipede
+    Dandy horse [4] | hobby horse | draisienne | laufmaschine | running machine | draisine bicycle
+    Safety bicycle [4] | rover safety bicycle
+    Balance bike [2] | run bike | strider bike | kick bike
+    Tandem [1] | tandem bicycle | bicycle built for two | tandem bike
+    Recumbent bicycle [3] | recumbent | bent | recumbent bike
+      Velomobile [4] | velo | bicycle car
+      Recumbent trike [4] | tadpole trike | delta trike
+    Tricycle [1] | three-wheeled bicycle | tricycle bike
+    Unicycle [2] | one-wheeler
+      Giraffe unicycle [5] | tall unicycle
+      Mountain unicycle [5] | muni
+    Folding bicycle [2] | folding bike | folder | foldable bike
+      Brompton [3]
+    Electric bicycle [1] | e-bike | ebike | pedelec | electric bike | e bike
+      Electric mountain bike [3] | emtb | e-mtb
+    Cargo bike [3] | bakfiets | box bike | longtail | cargo bicycle | freight bicycle
+    Cycle rickshaw [2] | pedicab | trishaw | becak | cyclo | bike taxi | velotaxi
+    Lowrider bicycle [3] | lowrider bike
+    Chopper bicycle [3] | chopper bike
+      Raleigh Chopper [3]
+    Wheelie bike [4] | muscle bike | high-riser | banana seat bike
+      Schwinn Sting-Ray [3] | sting-ray | stingray
+    Tall bike [4]
+    Handcycle [5] | hand bike | handbike
+  Aircraft [2] | flying machine | aircrafts
+    Airplane [1] | aeroplane | plane | fixed-wing aircraft | airplain | aeroplane fixed wing
+      Airliner [1] | passenger jet | jetliner | commercial jet | passenger plane | jumbo
+        Boeing 747 [1] | jumbo jet | 747 | queen of the skies
+        Boeing 737 [1] | 737 | 737 max
+        Boeing 777 [2] | 777 | triple seven
+        Boeing 787 Dreamliner [2] | 787 | dreamliner
+        Boeing 707 [3] | 707
+        Boeing 727 [3] | 727
+        Boeing 757 [3] | 757
+        Boeing 767 [3] | 767
+        Airbus A380 [1] | a380 | superjumbo
+        Airbus A320 [2] | a320 | a320neo | a321
+        Airbus A330 [3] | a330
+        Airbus A340 [3] | a340
+        Airbus A350 [3] | a350 | a350 xwb
+        Airbus A300 [4] | a300
+        Airbus A220 [4] | a220 | cseries
+        Concorde [1] | concord
+        Tupolev Tu-144 [4] | tu-144 | concordski
+        Douglas DC-3 [3] | dc-3 | dc3
+        McDonnell Douglas DC-10 [3] | dc-10 | dc10
+        McDonnell Douglas MD-80 [4] | md-80 | mad dog
+        Lockheed L-1011 TriStar [4] | tristar | l-1011
+        Lockheed Constellation [4] | connie | super constellation
+        De Havilland Comet [4] | comet
+        Ford Trimotor [4] | tin goose
+        Embraer E-Jet [4] | e-jet | e175 | e190 | embraer
+        Bombardier CRJ [4] | crj | canadair regional jet
+        Comac C919 [4] | c919
+        Tupolev Tu-154 [5] | tu-154
+        Sukhoi Superjet 100 [5] | superjet
+      Fighter [1] | fighter jet | fighter aircraft | fighter plane | jet fighter
+        F-16 Fighting Falcon [1] | f-16 | f16 | fighting falcon | viper
+        F-22 Raptor [1] | f-22 | f22 | raptor
+        F-35 Lightning II [1] | f-35 | f35 | jsf | lightning ii
+        F-15 Eagle [2] | f-15 | f15 | strike eagle
+        F-14 Tomcat [2] | f-14 | f14 | tomcat
+        F/A-18 Hornet [2] | f-18 | f18 | hornet | super hornet | fa-18
+        F-4 Phantom II [2] | f-4 | f4 phantom | phantom ii
+        F-86 Sabre [3] | f-86 | sabre
+        P-51 Mustang [2] | p-51 | p51
+        P-38 Lightning [3] | p-38 | p38
+        F4U Corsair [3] | corsair
+        F6F Hellcat [3] | hellcat
+        Supermarine Spitfire [1] | spitfire
+        Hawker Hurricane [3] | hurricane
+        Mitsubishi A6M Zero [2] | zero | a6m | zeke | japanese zero
+        Messerschmitt Bf 109 [2] | bf 109 | me 109 | bf109 | me109
+        Focke-Wulf Fw 190 [3] | fw 190 | fw190
+        Messerschmitt Me 262 [3] | me 262 | me262
+        Sopwith Camel [2] | camel
+        Fokker Dr.I [3] | red baron triplane | fokker triplane | dr1
+        MiG-15 [3] | mig15
+        MiG-21 [2] | mig21 | fishbed
+        MiG-25 [3] | mig25 | foxbat
+        MiG-29 [2] | mig29 | fulcrum
+        Sukhoi Su-27 [3] | su-27 | flanker
+        Sukhoi Su-57 [3] | su-57 | felon
+        Eurofighter Typhoon [2] | typhoon | eurofighter
+        Dassault Rafale [3] | rafale
+        Dassault Mirage 2000 [3] | mirage 2000 | mirage
+        Saab Gripen [3] | gripen | jas 39
+        Chengdu J-20 [3] | j-20 | j20 | mighty dragon
+        Harrier jump jet [2] | harrier | av-8b | sea harrier
+      Bomber [1] | bomber plane | heavy bomber
+        B-52 Stratofortress [1] | b-52 | b52 | buff | stratofortress
+        B-2 Spirit [1] | stealth bomber | b-2 | b2
+        B-1 Lancer [2] | b-1 | b-1b | bone
+        B-21 Raider [3] | b-21 | raider
+        B-17 Flying Fortress [2] | b-17 | b17 | flying fortress
+        B-29 Superfortress [2] | b-29 | b29 | superfortress | enola gay
+        B-24 Liberator [3] | b-24 | b24
+        B-25 Mitchell [3] | b-25 | b25
+        Avro Lancaster [2] | lancaster
+        Avro Vulcan [3] | vulcan
+        De Havilland Mosquito [3] | mosquito
+        Heinkel He 111 [4] | he 111
+        Junkers Ju 87 Stuka [2] | stuka | ju 87 | dive bomber
+        Tupolev Tu-160 [3] | tu-160 | blackjack | white swan
+        Tupolev Tu-95 [3] | tu-95 | bear
+      Attack aircraft [3] | ground-attack aircraft | attack plane
+        A-10 Thunderbolt II [1] | a-10 | a10 | warthog
+        AC-130 gunship [2] | ac-130 | spectre | ghostrider | gunship
+        F-117 Nighthawk [2] | f-117 | stealth fighter | nighthawk
+        Sukhoi Su-25 [3] | su-25 | frogfoot
+        Ilyushin Il-2 Sturmovik [4] | il-2 | sturmovik
+        A-4 Skyhawk [3] | a-4 | skyhawk
+        A-1 Skyraider [4] | skyraider
+      Reconnaissance aircraft [3] | spy plane | recon plane | surveillance aircraft
+        SR-71 Blackbird [1] | sr-71 | sr71 | blackbird
+        Lockheed U-2 [2] | u-2 | u2 | dragon lady
+      Airborne early warning aircraft [4] | awacs | aew&c | radar plane
+        E-3 Sentry [3] | e-3 | sentry
+        E-2 Hawkeye [3] | e-2 | hawkeye
+        E-7 Wedgetail [4] | wedgetail
+      Maritime patrol aircraft [4] | patrol plane | sub hunter
+        P-8 Poseidon [3] | p-8 | poseidon
+        P-3 Orion [3] | p-3
+      Cargo aircraft [2] | cargo plane | airlifter | transport plane | military transport
+        C-130 Hercules [1] | c-130 | c130 | hercules | herc
+        C-5 Galaxy [2] | c-5 | c5 | galaxy
+        C-17 Globemaster III [2] | c-17 | c17 | globemaster
+        C-47 Skytrain [3] | c-47 | dakota | gooney bird | skytrain
+        Antonov An-225 Mriya [1] | an-225 | mriya | an225
+        Antonov An-124 Ruslan [3] | an-124 | ruslan
+        Boeing Dreamlifter [3] | dreamlifter | lcf
+        Airbus Beluga [2] | beluga | a300-600st | belugaxl
+        Super Guppy [3] | guppy | aero spacelines super guppy
+        Airbus A400M Atlas [4] | a400m
+        Ilyushin Il-76 [4] | il-76 | candid
+        Junkers Ju 52 [4] | ju 52 | tante ju
+      Tanker aircraft [3] | aerial refueling tanker | refueling plane | air refueler
+        KC-135 Stratotanker [3] | kc-135 | stratotanker
+        KC-46 Pegasus [4] | kc-46
+        KC-10 Extender [4] | kc-10 | extender
+      Business jet [2] | private jet | bizjet | executive jet | corporate jet
+        Learjet [2] | lear jet | lear
+        Gulfstream G650 [2] | g650 | gulfstream
+        Cessna Citation [3] | citation
+        Bombardier Global 7500 [4] | global 7500
+        Dassault Falcon [4] | falcon jet
+        HondaJet [3] | honda jet
+        Embraer Phenom 300 [4] | phenom
+        Cirrus Vision Jet [4] | vision jet | sf50
+      Light aircraft [2] | small plane | prop plane | light plane | general aviation aircraft | single-engine plane
+        Cessna 172 Skyhawk [1] | cessna 172 | c172 | cessna
+        Cessna 152 [3] | c152
+        Cessna 182 Skylane [3] | c182 | skylane
+        Piper J-3 Cub [2] | piper cub | j-3 cub | cub plane
+        Piper PA-28 Cherokee [3] | pa-28 | piper cherokee
+        Beechcraft Bonanza [3] | bonanza | v-tail bonanza
+        Cirrus SR22 [3] | sr22
+        Mooney M20 [4] | mooney
+        Diamond DA40 [4] | da40
+      Turboprop [3] | turboprop plane | propjet
+        ATR 72 [3] | atr
+        De Havilland Canada Dash 8 [3] | dash 8 | q400
+        Beechcraft King Air [3] | king air
+        Pilatus PC-12 [4] | pc-12
+        Cessna Caravan [3] | caravan plane | cessna 208
+      Biplane [2] | bi-plane | double-decker plane
+        Wright Flyer [1] | wright brothers plane | kitty hawk flyer | flyer
+        De Havilland Tiger Moth [3] | tiger moth
+        Boeing Stearman [3] | stearman | pt-17 | kaydet
+        Antonov An-2 [4] | an-2 | annushka | colt
+        Curtiss JN-4 Jenny [4] | jenny | jn-4
+        Pitts Special [3] | pitts
+      Aerobatic aircraft [4] | stunt plane | aerobatic plane
+        Extra 300 [4] | extra
+        Zivko Edge 540 [4] | edge 540
+      Seaplane [2] | sea plane | water plane
+        Floatplane [3] | float plane | pontoon plane
+          De Havilland Canada DHC-2 Beaver [3] | beaver | dhc-2
+        Flying boat [3] | flyingboat
+          Spruce Goose [2] | hughes h-4 hercules | h-4 hercules
+          PBY Catalina [3] | catalina | pby
+          Short Sunderland [4] | sunderland
+          Boeing 314 Clipper [4] | pan am clipper | boeing clipper
+          Martin JRM Mars [4] | martin mars | mars flying boat
+          Dornier Do X [5] | do x
+        Amphibious aircraft [4] | amphibian plane
+          ICON A5 [4]
+          Grumman Goose [4] | goose
+      Water bomber [3] | air tanker | firefighting aircraft | scooper plane
+        Canadair CL-415 [3] | super scooper | cl-415 | canadair
+      Agricultural aircraft [3] | crop duster | ag plane | cropduster | cropdusting plane
+        Air Tractor [4] | air tractor at-802
+      Bush plane [4] | bushplane
+      Ultralight [3] | microlight | ultralight aircraft | ultra-light
+      Trainer aircraft [4] | trainer jet | training aircraft
+        T-38 Talon [3] | t-38 | talon
+        T-6 Texan [3] | at-6 | harvard | texan
+        BAE Hawk [4] | hawk trainer
+      Experimental aircraft [3] | x-plane | research aircraft
+        Bell X-1 [2] | x-1 | glamorous glennis
+        North American X-15 [2] | x-15 | x15
+        X-43 [4] | hyper-x | x-43a
+        X-59 QueSST [4] | x-59
+      Spirit of St. Louis [3] | ryan nyp | lindbergh plane
+    Rotorcraft [3] | rotary-wing aircraft | rotary wing
+      Helicopter [1] | chopper | heli | copter | whirlybird | helichopper | helocopter | helo
+        Chinook [3] | ch-47 | ch47 | ch-47 chinook
+        Black Hawk [2] | uh-60 | blackhawk | uh-60 black hawk
+        Apache [2] | ah-64 | ah-64 apache | apache helicopter
+        Huey [2] | uh-1 | uh-1 iroquois | iroquois
+        Bell AH-1 Cobra [3] | ah-1 | huey cobra | supercobra
+        Sikorsky CH-53 [3] | ch-53 | sea stallion | super stallion | king stallion
+        Sea King [3] | sh-3 | sh-3 sea king
+        MH-6 Little Bird [3] | little bird | ah-6
+        OH-58 Kiowa [4] | kiowa
+        Mil Mi-24 [3] | hind | mi-24
+        Mil Mi-26 [4] | halo | mi-26
+        Mil Mi-8 [4] | hip | mi-8 | mi-17
+        Kamov Ka-50 [4] | black shark | ka-50
+        Bell 206 JetRanger [3] | jetranger | bell 206
+        Bell 47 [3] | mash helicopter | bell 47g
+        Robinson R22 [3] | r22
+        Robinson R44 [3] | r44
+        Airbus H125 [4] | as350 | ecureuil | squirrel | astar
+        Sikorsky S-64 Skycrane [3] | skycrane | erickson air-crane | s-64
+        Sikorsky VS-300 [5] | vs-300
+      Autogyro [3] | gyrocopter | gyroplane | autogiro
+        Little Nellie [5] | wallis wa-116
+      Tiltrotor [3] | tilt rotor | tilt-rotor
+        V-22 Osprey [2] | osprey | mv-22 | cv-22
+        Bell V-280 Valor [4] | v-280 | valor
+        Bell XV-15 [5] | xv-15
+        AgustaWestland AW609 [5] | aw609
+      Gyrodyne [5]
+        Fairey Rotodyne [5] | rotodyne
+    Glider [2] | unpowered aircraft
+      Sailplane [3] | soaring glider
+      Hang glider [2] | hang-glider | hanglider | rogallo wing
+      Paraglider [2] | paraglide | para glider
+      Motor glider [4] | touring motor glider
+      Military glider [4] | assault glider | troop glider
+        Airspeed Horsa [4] | horsa
+        Waco CG-4 [4] | cg-4a | waco glider
+      Lilienthal glider [5] | otto lilienthal glider
+    Airship [2] | dirigible | air ship
+      Zeppelin [2] | rigid airship
+        Hindenburg [1] | lz 129 | lz 129 hindenburg
+        Graf Zeppelin [3] | lz 127
+        USS Akron [4] | akron
+        USS Macon [4] | macon
+        R101 [4] | r 101
+      Blimp [1] | non-rigid airship
+        Goodyear Blimp [1] | goodyear | wingfoot one
+      Semi-rigid airship [4] | semirigid airship
+        Zeppelin NT [4]
+        Norge [5] | norge airship
+      Hybrid airship [4]
+        Airlander 10 [4] | airlander | flying bum
+    Balloon [2] | aerostat
+      Hot air balloon [1] | hot-air balloon | hotair balloon | montgolfier | montgolfière
+      Gas balloon [3] | hydrogen balloon | helium balloon
+      Rozière balloon [5] | roziere | roziere balloon
+        Breitling Orbiter 3 [5] | breitling orbiter
+    Unmanned aerial vehicle [2] | uav | drone | unmanned aircraft | uas
+      Quadcopter [1] | quadrotor | quad copter | multicopter | multirotor
+      FPV drone [3] | racing drone | fpv
+      Delivery drone [3]
+      MQ-9 Reaper [2] | reaper | mq-9
+      MQ-1 Predator [2] | predator | mq-1
+      RQ-4 Global Hawk [3] | global hawk | rq-4
+      Bayraktar TB2 [3] | tb2 | bayraktar
+      Shahed 136 [3] | shahed | geran-2
+      DJI Mavic [3] | mavic
+      DJI Phantom [3] | phantom drone
+      Ingenuity [3] | mars helicopter | ingenuity helicopter
+      Kettering Bug [5] | bug torpedo
+    Flying car [2] | roadable aircraft | sky car | skycar
+      Terrafugia Transition [4] | terrafugia
+      AeroMobil [4]
+      Moller Skycar [4] | moller m400
+      Klein Vision AirCar [4] | aircar
+      Taylor Aerocar [5] | aerocar
+    eVTOL [3] | air taxi | flying taxi | urban air mobility | evtol aircraft
+      Joby S4 [4] | joby
+      Archer Midnight [4] | midnight
+      EHang EH216 [4] | ehang | eh216
+      Lilium Jet [4] | lilium
+      Volocopter VoloCity [4] | volocopter
+    Jetpack [2] | jet pack | rocket pack
+      Bell Rocket Belt [4] | rocket belt
+      Martin Jetpack [4]
+      Jet suit [4] | gravity jet suit | iron man suit
+      Flyboard Air [5] | flyboard
+    Paramotor [3] | powered paraglider | ppg
+    Powered parachute [4] | ppc
+    Human-powered aircraft [4] | pedal-powered aircraft | hpa
+      Gossamer Condor [4]
+      Gossamer Albatross [4]
+      MIT Daedalus [5] | daedalus 88
+    Ornithopter [5] | flapping-wing aircraft
+  Spacecraft [2] | spaceship | space ship | space vehicle | spacecraft vehicle
+    Space capsule [2] | capsule | crew capsule
+      Apollo command module [2] | apollo csm | apollo capsule | apollo
+      Soyuz [2] | soyuz spacecraft | soyuz capsule
+      Vostok [3] | vostok 1
+      Voskhod [4] | voskhod 1
+      Mercury capsule [3] | project mercury | friendship 7 | mercury
+      Gemini capsule [3] | gemini | project gemini
+      Crew Dragon [2] | spacex dragon | dragon | dragon 2 | dragon capsule
+      Orion [3] | orion mpcv | orion capsule
+      Starliner [3] | cst-100 | boeing starliner
+      Shenzhou [4] | shenzhou spacecraft
+    Cargo spacecraft [4] | resupply spacecraft | cargo ship space
+      Progress [4] | progress ms
+      Cygnus [4]
+      HTV [5] | kounotori | h-ii transfer vehicle
+      Automated Transfer Vehicle [5] | atv spacecraft | jules verne
+      Tianzhou [5]
+    Spaceplane [3] | space plane
+      Space Shuttle [1] | shuttle | orbiter | space shuttle orbiter
+        Columbia [2] | space shuttle columbia
+        Challenger [2] | space shuttle challenger
+        Discovery [2] | space shuttle discovery
+        Atlantis [2] | space shuttle atlantis
+        Endeavour [2] | space shuttle endeavour | endeavor
+        Space Shuttle Enterprise [3] | ov-101
+      Buran [3] | buran orbiter
+      Boeing X-37 [3] | x-37b | x37
+      SpaceShipOne [3] | spaceship one
+      SpaceShipTwo [3] | vss unity | spaceship two
+      Dream Chaser [4] | dreamchaser
+    Space station [2] | orbital station
+      International Space Station [1] | iss | space station alpha
+      Mir [2] | mir space station
+      Skylab [2]
+      Tiangong [3] | tiangong space station | css | chinese space station
+      Salyut [3] | salyut 1
+    Lander [3] | space lander | planetary lander
+      Apollo Lunar Module [2] | lunar module | lem | lm | lunar excursion module | eagle
+      Viking lander [3] | viking 1 | viking 2
+      Phoenix lander [4] | phoenix
+      InSight [4] | insight lander
+      Philae [4] | philae lander
+      Huygens [4] | huygens probe
+      Chang'e 4 [4] | chang'e | change 4
+      Vikram lander [4] | chandrayaan-3 | vikram
+      Luna 9 [4]
+      Venera [4] | venera lander | venera 7
+      Odysseus [5] | im-1 | intuitive machines lander
+    Planetary rover [2] | rover | mars rover | space rover
+      Curiosity [1] | curiosity rover
+      Perseverance [1] | percy | perseverance rover
+      Opportunity [2] | oppy | opportunity rover
+      Spirit [3] | spirit rover
+      Sojourner [3]
+      Zhurong [4]
+      Lunokhod 1 [4] | lunokhod
+      Yutu [4] | jade rabbit | yutu-2
+      Pragyan [4] | pragyan rover
+      Lunar Roving Vehicle [2] | lrv | moon buggy | lunar rover | moon rover
+    Space probe [2] | probe | interplanetary probe | deep space probe
+      Voyager 1 [1] | voyager
+      Voyager 2 [2]
+      Pioneer 10 [3] | pioneer
+      Pioneer 11 [4]
+      New Horizons [2]
+      Cassini [2] | cassini-huygens
+      Galileo [3] | galileo probe
+      Juno [3] | juno probe
+      Parker Solar Probe [3] | parker
+      Rosetta [3]
+      Mariner 4 [4] | mariner
+      Magellan [4] | magellan probe
+      Dawn [4] | dawn probe
+      OSIRIS-REx [4] | osiris rex
+      Hayabusa2 [4] | hayabusa probe | hayabusa 2
+      Europa Clipper [4]
+      JUICE [5] | jupiter icy moons explorer
+      DART [4] | double asteroid redirection test
+    Satellite [2] | artificial satellite | sat
+      Sputnik 1 [1] | sputnik
+      Explorer 1 [3]
+      Vanguard 1 [4]
+      Hubble Space Telescope [1] | hubble
+      James Webb Space Telescope [2] | jwst | webb | james webb
+      Starlink [2] | starlink satellite
+      Telstar [3] | telstar 1
+      GPS satellite [3] | navstar
+      Landsat [4]
+      CubeSat [3] | cube sat
+  Rocket [1] | launch vehicle | space rocket | booster rocket | rockets
+    Saturn V [1] | saturn 5 | saturn five
+    Falcon 9 [1] | falcon nine
+    Falcon Heavy [2]
+    Starship [1] | spacex starship | bfr | super heavy
+    Space Launch System [2] | sls | artemis rocket
+    New Glenn [3]
+    New Shepard [3] | blue origin rocket
+    Soyuz rocket [3] | soyuz-2 | soyuz-fg | soyuz launcher
+    R-7 Semyorka [4] | r-7 | semyorka
+    V-2 rocket [2] | v-2 | v2 | a4 rocket
+    Atlas V [3] | atlas 5 | atlas
+    Delta IV Heavy [3] | delta iv | delta 4 heavy
+    Vulcan Centaur [4]
+    Ariane 5 [3] | ariane
+    Ariane 6 [4]
+    Electron [4] | rocket lab electron
+    Long March [3] | chang zheng | cz-5 | long march 5
+    Proton [4] | proton-m
+    N1 [4] | n-1 | n1 rocket
+    Energia [4]
+    Titan II [4] | titan rocket
+    Redstone [4] | mercury-redstone
+    PSLV [4] | polar satellite launch vehicle
+    Pegasus [5] | pegasus rocket
+    Goddard rocket [4] | goddard 1926 rocket
+    Sounding rocket [4] | research rocket
+  Boat [1] | watercraft | boats | bote
+    Sailboat [1] | sailing boat | sail boat | sailing yacht | sailer
+      Catamaran [2] | cat | catamaran boat
+        Hobie Cat [3] | hobie | hobiecat
+      Trimaran [3] | tri
+      Sailing dinghy [2] | dinghy | dingy
+        Laser [3] | ilca | laser dinghy
+        Optimist [3] | opti | optimist dinghy
+        Sunfish [3]
+      Sloop [2]
+      Ketch [3]
+      Yawl [4]
+      Cutter [4] | cutter rig
+      Felucca [4] | feluca
+      Proa [5] | prau
+      America's Cup yacht [4] | ac75 | americas cup boat
+      Iceboat [4] | ice yacht | ice boat
+      Sailboard [3] | windsurfer | windsurfing board | windsurf board | windsurf
+    Rowboat [1] | rowing boat | row boat | rowing dinghy
+      Racing shell [3] | rowing shell | scull | sculling boat | eight | crew shell
+      Dory [3]
+      Gondola [2] | venetian gondola
+      Skiff [3] | rowing skiff
+      Whaleboat [4] | whale boat
+      Wherry [5]
+      Currach [5] | curragh
+    Canoe [1] | canoo | kanu
+      Dugout canoe [3] | dugout | pirogue
+      Outrigger canoe [3] | outrigger | va'a | waka ama
+      Birchbark canoe [4] | birch bark canoe
+      Voyageur canoe [5] | canot du maitre | north canoe
+      Waka [5] | waka taua | maori canoe
+      Hōkūleʻa [5] | hokulea
+    Kayak [1] | kayac | kyak
+      Sea kayak [3] | touring kayak
+      Whitewater kayak [3] | creek boat | playboat
+      Sit-on-top kayak [3] | sot kayak | sit on top
+      Inflatable kayak [4] | ducky
+      Folding kayak [4] | folboat
+      Baidarka [5]
+      Surf ski [5] | surfski
+    Raft [2] | rafting boat
+      Whitewater raft [3] | inflatable raft | river raft
+      Life raft [3] | liferaft
+      Kon-Tiki [3] | kon tiki
+    Motorboat [1] | powerboat | motor boat | power boat | motorized boat
+      Speedboat [1] | speed boat
+      Cigarette boat [3] | go-fast boat | offshore powerboat | go fast boat
+      Bowrider [4] | bow rider
+      Cabin cruiser [3] | cabin boat
+      Pontoon boat [2] | party barge | pontoon | tritoon
+      Bass boat [3]
+      Center console [4] | center-console boat | centre console
+      Runabout [4]
+        Riva Aquarama [5] | riva | aquarama
+      Jet boat [3] | jetboat
+      Airboat [2] | fanboat | swamp boat | air boat | fan boat
+      Hydroplane [3] | thunderboat | unlimited hydroplane | hydroplane racer
+        Miss Budweiser [5]
+        Spirit of Australia [5]
+      RIB [3] | rigid inflatable boat | rhib | rigid-hull inflatable boat
+      Inflatable boat [2] | zodiac | rubber boat | rubber dinghy | inflatable dinghy
+      Ski boat [3] | wakeboard boat | wake boat | water ski boat
+      Jon boat [3] | johnboat | jonboat | flat-bottom boat
+      Longtail boat [4] | long-tail boat | long tail boat
+      Deck boat [5]
+    Personal watercraft [2] | jet ski | jetski | waverunner | wave runner | sea-doo | seadoo | pwc
+    Yacht [1] | yaht | yatch
+      Superyacht [2] | megayacht | gigayacht | super yacht
+        Azzam [4]
+      Motor yacht [3] | motoryacht
+      Royal yacht [4]
+        HMY Britannia [4] | britannia | royal yacht britannia
+    Fishing boat [1] | fishing vessel
+      Trawler [2] | dragger | fishing trawler
+      Purse seiner [4] | seiner
+      Longliner [4] | long liner
+      Gillnetter [4] | gill netter
+      Lobster boat [3]
+      Shrimp boat [3] | shrimper
+      Crab boat [3] | crabber | crab fishing boat
+      Drifter [5] | drift netter
+    Hydrofoil [3] | hydrofoil boat
+      Boeing Jetfoil [4] | jetfoil
+      Raketa [5] | raketa hydrofoil
+    Houseboat [2] | house boat
+      Kettuvallam [5] | kerala houseboat
+    Narrowboat [3] | narrow boat | canal boat | barge boat
+    Punt [3] | punting boat
+    Coracle [4] | coracle boat
+    Umiak [5] | umiaq
+    Sampan [3]
+    Dragon boat [3] | dragonboat
+    Pedal boat [3] | pedalo | swan boat | paddle boat
+    Lifeboat [2] | life boat | rnli lifeboat | rescue boat
+    Water taxi [3] | water-taxi | river taxi
+    Tender [4] | yacht tender | ship's tender
+    Bumper boat [4] | bumper boats
+    Flatboat [5] | flat boat
+    Jangada [5]
+    Reed boat [4] | totora boat | tule boat | reed raft
+    Bangka [5] | banca | paraw
+  Ship [1] | vessel | ships | sea vessel
+    Warship [2] | naval ship | navy ship | war ship | battle ship
+      Aircraft carrier [1] | carrier | flattop | flat top | supercarrier
+        Nimitz-class [2] | nimitz | uss nimitz
+        Gerald R. Ford-class [3] | uss gerald r. ford | ford-class | gerald ford
+        USS Enterprise (CVN-65) [3] | big e | cvn-65
+        USS Midway [3] | midway
+        Queen Elizabeth-class [3] | hms queen elizabeth | hms prince of wales
+        Admiral Kuznetsov [4] | kuznetsov
+        Liaoning [4] | type 001
+        Fujian [4] | type 003
+        Charles de Gaulle [4] | r91
+        Akagi [4]
+      Battleship [1] | battle-ship | ship of the line modern
+        Yamato [2] | ijn yamato
+        Musashi [4] | ijn musashi
+        Bismarck [2]
+        Tirpitz [3]
+        USS Missouri [2] | mighty mo | bb-63 | missouri
+        USS Iowa [3] | iowa-class
+        USS Arizona [2] | arizona
+        HMS Dreadnought [3] | dreadnought
+        Mikasa [5]
+      Battlecruiser [4] | battle cruiser
+        HMS Hood [3] | hood
+        Kirov-class [4] | kirov | pyotr velikiy
+      Cruiser [2] | heavy cruiser | light cruiser
+        Ticonderoga-class [3] | tico | ticonderoga
+        Aurora [4] | cruiser aurora
+        Moskva [4] | moskva cruiser
+      Destroyer [1] | tin can
+        Arleigh Burke-class [2] | arleigh burke | burke-class
+        Zumwalt-class [3] | zumwalt | ddg-1000
+        Fletcher-class [4] | fletcher
+        Type 45 [4] | daring-class
+        Type 055 [4] | renhai
+      Frigate [2] | warship frigate
+        Oliver Hazard Perry-class [4] | perry-class | ohp
+        FREMM [4] | fremm frigate
+        Type 23 [4] | duke-class
+      Corvette [3] | corvette ship
+        Flower-class [4] | flower class corvette
+        Visby-class [4] | visby
+      Littoral combat ship [4] | lcs
+        Freedom-class [4]
+        Independence-class [4]
+      Amphibious assault ship [3] | helicopter carrier | lhd | lha
+        Wasp-class [4] | uss wasp
+        Mistral-class [4] | mistral
+      Landing craft [3] | landing boat
+        Higgins boat [3] | lcvp
+      Landing ship tank [4] | lst
+      Minesweeper [3] | minehunter | mine countermeasures vessel
+      Patrol boat [2] | patrol vessel | gunboat
+      PT boat [3] | torpedo boat | motor torpedo boat
+        PT-109 [3] | pt 109
+      E-boat [4] | schnellboot | s-boot | s-boat
+      Ironclad [3] | ironclad warship
+        USS Monitor [3] | monitor
+        CSS Virginia [3] | merrimack | merrimac | uss merrimack
+        HMS Warrior [4] | warrior 1860
+        La Gloire [5] | gloire
+      Galley [3] | war galley
+        Trireme [2] | trieres
+        Bireme [3]
+        Quinquereme [4]
+        Galleass [5]
+      Q-ship [5] | q ship | mystery ship
+    Sailing ship [1] | tall ship | sailing vessel | windjammer
+      Galleon [2] | galeon | spanish galleon
+        Golden Hind [3] | golden hinde
+        Vasa [3] | wasa
+      Carrack [3] | nao | carraca
+        Santa María [2] | santa maria
+        Mary Rose [3]
+      Caravel [3] | caravela | carvel
+        Niña [3] | nina
+        Pinta [3]
+      Clipper [2] | clipper ship | tea clipper
+        Cutty Sark [2]
+        Flying Cloud [4]
+        Thermopylae [5]
+      Schooner [2] | schooner ship
+        Bluenose [3]
+      Brigantine [3]
+      Brig [3] | brig ship
+        HMS Beagle [3] | beagle
+      Barque [3] | bark
+      Barquentine [4] | barkentine
+        Endurance [3] | shackleton's endurance
+      Full-rigged ship [4] | ship-rigged | full rigger
+        HMS Bounty [3] | bounty
+      Ship of the line [2] | man-of-war | man o' war | man of war | first-rate
+        HMS Victory [2] | victory
+      Sailing frigate [4]
+        USS Constitution [2] | old ironsides | constitution
+      Junk [2] | chinese junk
+      Dhow [3] | dau
+      Longship [2] | viking ship | drakkar | viking longship
+        Oseberg ship [5] | oseberg
+      Cog [4] | kogge | hanseatic cog
+      Xebec [5] | chebec
+      Mayflower [2]
+    Cargo ship [1] | freighter | merchant ship | cargo vessel | merchantman
+      Container ship [1] | containership | box ship | boxship
+        Ever Given [2]
+        Emma Maersk [4]
+        MSC Irina [5]
+      Bulk carrier [3] | bulker | bulk freighter
+        SS Edmund Fitzgerald [3] | edmund fitzgerald | big fitz | fitzgerald
+      Oil tanker [2] | tanker ship | petroleum tanker | oiler
+        Exxon Valdez [3]
+      Supertanker [2] | vlcc | ulcc | super tanker
+        Seawise Giant [4] | knock nevis | jahre viking
+      LNG carrier [4] | lng tanker | gas carrier
+      Ro-ro ship [3] | ro-ro | roll-on/roll-off | roro | roll on roll off
+      Car carrier ship [4] | pctc | vehicle carrier | car carrier vessel
+      Heavy-lift ship [4] | semi-submersible heavy-lift ship | heavy lift vessel
+      Reefer ship [4] | refrigerated ship
+      Liberty ship [3]
+      Coaster [5] | coastal freighter
+    Passenger ship [2] | passenger vessel
+      Cruise ship [1] | cruise liner | cruiseship
+        Icon of the Seas [3]
+        Symphony of the Seas [3]
+        Oasis of the Seas [3]
+      Ocean liner [2] | liner | steamship liner | transatlantic liner
+        RMS Titanic [1] | titanic
+        RMS Olympic [4] | olympic
+        RMS Lusitania [2] | lusitania
+        RMS Mauretania [4] | mauretania
+        RMS Queen Mary [3] | queen mary
+        Queen Mary 2 [3] | qm2
+        Queen Elizabeth 2 [3] | qe2
+        SS United States [3] | big u
+        SS Normandie [4] | normandie
+        SS Andrea Doria [4] | andrea doria
+      Ferry [1] | ferryboat | ferry boat
+        Car ferry [2] | vehicle ferry | auto ferry
+        Chain ferry [4] | cable ferry | floating bridge
+        Staten Island Ferry [3]
+        Water bus [4] | vaporetto | waterbus
+    Steamship [2] | steamer | steamboat | steam ship | steam boat
+      SS Great Eastern [4] | great eastern
+      SS Great Britain [4] | great britain
+      Paddle steamer [2] | paddle wheeler | riverboat | paddlewheeler | paddleboat steamer
+        Sternwheeler [3] | stern-wheeler | sternwheel | mississippi riverboat
+          Delta Queen [5]
+        Sidewheeler [4] | side-wheeler | sidewheel
+          Clermont [4] | north river steamboat
+    Tugboat [1] | tug | towboat | tug boat | push boat
+    Icebreaker [2] | ice breaker | icebreaking ship
+      NS Lenin [4] | lenin
+      Arktika-class [4] | arktika
+      USCGC Polar Star [4] | polar star
+    Research vessel [3] | research ship | oceanographic ship
+      Calypso [3] | rv calypso
+      RRS Sir David Attenborough [4] | sir david attenborough
+      JOIDES Resolution [5]
+    Hospital ship [3]
+      USNS Comfort [4] | comfort
+      USNS Mercy [4] | mercy
+    Fireboat [3] | fire boat
+    Dredger [3] | dredge | dredging ship
+    Barge [2] | lighter | hopper barge
+    Lightship [4] | lightvessel | light vessel
+    Whaling ship [3] | whaler | whaleship
+      Essex [4] | whaleship essex
+    Factory ship [4] | fish factory ship | processing ship
+    Cable ship [5] | cable layer | cable-laying ship
+    Drillship [4] | drill ship
+    Coast guard cutter [3] | coastguard cutter | revenue cutter
+    Pilot boat [4] | pilot vessel
+  Submarine [1] | sub | submarines | submareen
+    Nuclear submarine [2] | nuclear sub | nuclear-powered submarine
+      Ballistic missile submarine [3] | ssbn | boomer
+        Ohio-class [3] | ohio | trident submarine
+        Typhoon-class submarine [3] | project 941 | typhoon sub
+        Borei-class [4] | borei
+        Vanguard-class [4] | vanguard
+      Attack submarine [3] | ssn | hunter-killer | fast attack submarine
+        Virginia-class [3] | virginia
+        Los Angeles-class [3] | los angeles | 688
+        Seawolf-class [4] | seawolf
+        Astute-class [4] | astute
+        Akula-class [4] | akula | project 971
+        Yasen-class [4] | yasen
+      Cruise missile submarine [4] | ssgn
+        Oscar-class [4] | oscar ii | project 949
+          Kursk [3] | k-141 kursk | k-141
+      USS Nautilus (SSN-571) [2] | uss nautilus | nautilus | ssn-571
+    Diesel-electric submarine [3] | ssk | diesel sub | diesel submarine
+      Kilo-class [4] | kilo
+      Type 212 [4] | u212
+      Gotland-class [4] | gotland
+      Sōryū-class [4] | soryu
+    U-boat [1] | unterseeboot | german submarine | uboat
+      Type VII [3] | type viic
+      Type IX [4] | type ixc
+        U-505 [4]
+      Type XXI [4] | elektroboot
+    Midget submarine [3] | midget sub | mini sub | x-craft
+      Kaiten [5] | manned torpedo
+    Submersible [2] | deep-submergence vehicle | dsv | deep sea submersible
+      DSV Alvin [2] | alvin
+      Deepsea Challenger [3] | james cameron sub
+      Titan [3] | oceangate titan | titan submersible
+      Limiting Factor [4] | dsv limiting factor | bakunawa
+      Shinkai 6500 [4] | shinkai
+      Jiaolong [5]
+    Bathyscaphe [3] | bathyscaph
+      Trieste [3] | bathyscaphe trieste
+    Bathysphere [4] | beebe bathysphere
+    Tourist submarine [4] | atlantis submarine
+    Turtle [4] | bushnell's turtle | american turtle
+    H.L. Hunley [3] | hunley | hl hunley
+    USS Holland [4] | holland vi | ss-1
+    Narco-submarine [4] | narco sub | narcosub | drug sub
+    Remotely operated vehicle [3] | rov | underwater rov
+    Autonomous underwater vehicle [4] | auv | underwater drone | uuv
+      Boaty McBoatface [3]
+  Hovercraft [2] | air-cushion vehicle | acv | hover craft | hovercaft
+    SR.N4 [4] | sr-n4 | mountbatten class
+    SR.N1 [5] | sr-n1
+    LCAC [3] | landing craft air cushion
+    Zubr-class [4] | zubr | pomornik
+    Personal hovercraft [4] | recreational hovercraft | light hovercraft
+  Ekranoplan [3] | ground-effect vehicle | wig craft | wing-in-ground craft | ground effect vehicle
+    Caspian Sea Monster [3] | km ekranoplan | km
+    Lun-class ekranoplan [4] | lun | md-160
+    A-90 Orlyonok [5] | orlyonok
+  Amphibious vehicle [3] | amphibian | amphibious car | amphib
+    DUKW [2] | duck | duck boat | amphibious truck | duck tour boat
+    Amphicar [3] | amphicar 770
+    Gibbs Aquada [4] | aquada
+    WaterCar Panther [4] | watercar
+    LARC-V [4] | larc
+    Amphibious ATV [4] | argo | 8x8 amphibious
+  Train [1] | railway train | railroad train | trains | choo choo
+    Locomotive [1] | engine | loco | train engine
+      Steam locomotive [1] | steam engine | steam train | steam loco
+        Flying Scotsman [2] | lner a3
+        Mallard [3] | lner a4 mallard
+        Union Pacific Big Boy [2] | big boy | 4000 class
+        Union Pacific 844 [5] | living legend
+        Stephenson's Rocket [2] | rocket locomotive | stephensons rocket
+        Locomotion No. 1 [4] | locomotion
+        Penydarren locomotive [5] | penydarren | trevithick locomotive
+        Puffing Billy [3]
+        Tom Thumb [4]
+        The General [3] | general locomotive
+        Tornado [5] | lner peppercorn a1 tornado | 60163
+        Shay locomotive [4] | shay | geared locomotive
+        Garratt [4] | beyer-garratt | garratt locomotive
+        Tank engine [3] | tank locomotive
+      Diesel locomotive [2] | diesel engine | diesel loco
+        EMD F7 [3] | f7 | f unit
+        EMD SD40-2 [4] | sd40-2 | sd40
+        EMD GP38-2 [4] | gp38 | geep
+        EMD SD70ACe [4] | sd70 | sd70ace
+        GE Dash 9-44CW [4] | dash 9 | c44-9w
+        GE ES44AC [4] | gevo | evolution series
+        British Rail Class 55 [4] | deltic | class 55
+      Electric locomotive [3] | electric engine | electric loco
+        PRR GG1 [4] | gg1
+        Siemens ACS-64 [4] | acs-64
+        Siemens Vectron [5] | vectron
+      Shunter [3] | switcher | yard engine | switch engine
+    High-speed train [2] | bullet train | hsr | high speed rail | high speed train
+      Shinkansen [1] | japanese bullet train
+        0 Series Shinkansen [3] | 0 series
+        N700 Series [3] | n700 | n700s
+        E5 Series [4] | e5
+        Doctor Yellow [4] | 923 series
+      TGV [2] | train à grande vitesse | train a grande vitesse
+      Eurostar [2] | eurostar e320
+      ICE [3] | intercity-express | ice 3 | intercity express
+      Acela [2] | acela express | nextgen acela
+      AVE [4] | alta velocidad española
+      Frecciarossa 1000 [4] | frecciarossa | etr 400 | etr 1000
+      Fuxing Hao [4] | cr400 | fuxing
+      CRH380A [4] | hexie | crh
+      KTX [4] | korea train express
+      Pendolino [4] | tilting train
+      Intercity 125 [4] | hst | inter city 125 | intercity 125 hst
+    Maglev [2] | magnetic levitation train | mag-lev | maglev train
+      Shanghai Maglev [3] | shanghai transrapid | transrapid
+      SCMaglev [4] | l0 series | chuo shinkansen
+      Linimo [5]
+    Passenger train [2] | passenger rail
+      Commuter train [2] | commuter rail | suburban train | regional train
+      Intercity train [3] | intercity
+      Sleeper train [3] | night train | overnight train
+        Orient Express [2] | venice simplon-orient-express | vsoe
+      Double-decker train [4] | bilevel | bi-level train
+    Freight train [1] | goods train | cargo train
+      Intermodal train [4] | double-stack train | stack train
+      Coal train [4] | unit train
+    Rail car [2] | railroad car | railway carriage | railcar | railway wagon | train car
+      Boxcar [2] | box car | goods van
+      Tank car [3] | tanker car | rail tanker
+      Hopper car [3] | hopper
+      Flatcar [3] | flat car | flatbed car
+      Gondola car [4] | gondola wagon
+      Caboose [1] | brake van | guard's van | crummy
+      Autorack [4] | auto rack | car carrier railcar
+      Well car [4] | double-stack car
+      Refrigerator car [4] | reefer car | refrigerated boxcar
+      Cattle car [4] | livestock car | stock wagon
+      Passenger car [2] | passenger coach | railway coach
+      Dining car [3] | restaurant car | dining carriage | diner car
+      Sleeping car [3] | pullman | sleeper car | wagon-lit
+      Observation car [4] | dome car | vista dome
+    Subway [1] | metro | underground | tube | u-bahn | rapid transit | subway train | metro train | el
+    Light rail [2] | lrt | light rail train
+    Tram [1] | streetcar | trolley | trolleycar | tramcar | street car | tram car
+      Cable car [2] | san francisco cable car | sf cable car
+      Horsecar [4] | horse tram | horse-drawn tram | horse car
+      PCC streetcar [4] | pcc car
+      Tram-train [4] | tram train
+      Double-decker tram [4] | hong kong tram | ding ding
+    Monorail [2] | mono rail
+      Wuppertal Schwebebahn [4] | schwebebahn | suspended railway
+      Seattle Center Monorail [4] | seattle monorail
+      Disneyland Monorail [3] | disney monorail
+    Funicular [3] | incline | inclined plane | cliff railway | funicular railway
+      Duquesne Incline [5]
+      Angels Flight [5]
+    Rack railway train [4] | cog railway | cog train | rack train | mountain railway
+    People mover [3] | automated people mover | apm | airport train
+      Morgantown PRT [5] | prt | personal rapid transit
+    Railbus [4] | rail bus
+    Diesel multiple unit [3] | dmu
+      Budd RDC [4] | rail diesel car | rdc
+    Electric multiple unit [3] | emu
+    Handcar [3] | pump trolley | jigger | hand car | pump car
+    Draisine [4] | rail bicycle | rail bike | railbike
+    Speeder [4] | track car | railway motorcar | putt-putt
+    Minecart [3] | mine car | mine cart | mine train | tub
+    Armored train [4] | armoured train
+    Rotary snowplow [5] | rotary snowplough | rail snowplow
+  Aerial lift [3] | ropeway | cable transport | aerial cableway
+    Gondola lift [2] | telecabine | télécabine | cable car gondola
+    Chairlift [2] | chair lift | ski lift
+    Aerial tramway [3] | aerial tram | cable car tramway | téléphérique
+      Roosevelt Island Tramway [5]
+    Funitel [5]
+  Military vehicle [2] | army vehicle | armoured vehicle | armored vehicle | military vehicles
+    Tank [1] | battle tank | armoured tank | army tank
+      Main battle tank [2] | mbt
+        M1 Abrams [1] | abrams | m1a1 | m1a2 | m1
+        Leopard 2 [2] | leo 2 | leopard
+        Leopard 1 [4] | leo 1
+        T-72 [2] | t72
+        T-80 [3] | t80
+        T-90 [2] | t90
+        T-14 Armata [3] | armata | t-14
+        T-54/55 [3] | t-55 | t-54
+        Challenger 2 [2] | challenger tank
+        Chieftain [4] | chieftain tank
+        Merkava [3]
+        Leclerc [3]
+        K2 Black Panther [3] | k2 | black panther
+        Type 99 [4] | ztz-99
+        M60 [3] | m60 patton
+      Medium tank [3]
+        M4 Sherman [1] | sherman | sherman tank | m4
+        T-34 [1] | t34
+        Panther [2] | panzer v | panther tank
+        Panzer IV [2] | panzer 4 | pz iv | panzerkampfwagen iv
+        Panzer III [3] | panzer 3
+        M3 Lee [4] | lee | grant | m3 grant
+        Centurion [3] | centurion tank
+        Cromwell [4] | cromwell tank
+        Type 97 Chi-Ha [4] | chi-ha
+      Heavy tank [3]
+        Tiger I [1] | tiger | tiger tank | panzer vi
+        Tiger II [2] | king tiger | königstiger | konigstiger | royal tiger
+        Maus [3] | panzer viii maus
+        IS-2 [3] | is2 | josef stalin tank
+        KV-1 [3] | kv1
+        Churchill [3] | churchill tank
+        M26 Pershing [3] | pershing
+        M103 [4]
+        T-35 [5]
+        Char B1 [4] | b1 bis
+      Light tank [3]
+        M3 Stuart [3] | stuart | honey
+        M24 Chaffee [4] | chaffee
+        M551 Sheridan [4] | sheridan
+        PT-76 [4]
+        Renault FT [3] | renault ft-17 | ft-17
+        Panzer I [4] | panzer 1
+        Panzer II [4] | panzer 2
+      Tank destroyer [3] | td | jagdpanzer
+        Jagdpanther [3]
+        Jagdtiger [4]
+        Hetzer [3] | jagdpanzer 38(t)
+        Elefant [4] | ferdinand
+        M10 Wolverine [4] | wolverine
+        M18 Hellcat [4]
+        M36 Jackson [4] | jackson
+        SU-100 [4]
+      Mark I tank [2] | mark i | british mark i | mother
+      A7V [4] | sturmpanzerwagen
+      Tankette [4] | tankette vehicle
+        Carden Loyd tankette [5] | carden loyd
+      Flame tank [4] | flamethrower tank
+    Armored personnel carrier [2] | apc | armoured personnel carrier | troop carrier
+      M113 [2] | m-113
+      BTR-80 [3] | btr
+      Stryker [2] | m1126 stryker
+      FV432 [4]
+      Patria AMV [4] | patria
+      Boxer [4] | gtk boxer
+      MOWAG Piranha [4] | piranha
+    Infantry fighting vehicle [3] | ifv
+      M2 Bradley [1] | bradley | bradley fighting vehicle
+      BMP-1 [2] | bmp | bmp-2
+      BMP-3 [3]
+      CV90 [3] | stridsfordon 90
+      Warrior [4] | fv510 | warrior ifv
+      Marder [4]
+      Puma [4] | puma ifv
+    Armored car [2] | armoured car | scout car
+      Rolls-Royce Armoured Car [4] | rolls royce armored car
+      BRDM-2 [3] | brdm
+      M8 Greyhound [4] | greyhound armored car
+      Sd.Kfz. 222 [4] | sdkfz 222
+      Panhard AML [4] | aml
+      Cadillac Gage Commando [4] | v-100 | commando
+      Lenco BearCat [3] | bearcat | swat truck
+    Humvee [1] | hmmwv | hum-vee | humvie
+    JLTV [3] | joint light tactical vehicle | oshkosh l-atv
+    Willys MB [1] | willys jeep | army jeep | gpw | military jeep | ww2 jeep
+    MRAP [2] | mine-resistant ambush protected | mine resistant vehicle
+      Cougar [3] | force protection cougar
+      MaxxPro [3] | navistar maxxpro
+      Buffalo [4] | buffalo mpv
+      M-ATV [4] | matv
+      Casspir [4]
+    Military truck [2] | army truck | troop truck
+      M35 [2] | deuce and a half | m35 truck
+      GMC CCKW [4] | jimmy | cckw
+      HEMTT [3] | m977
+      Oshkosh M1070 [4] | het | heavy equipment transporter
+      Ural-4320 [4] | ural truck
+      Unimog [2] | mercedes unimog
+    Self-propelled artillery [3] | self-propelled gun | spg | self-propelled howitzer | mobile artillery
+      M109 Paladin [2] | paladin | m109
+      PzH 2000 [3] | panzerhaubitze 2000
+      2S19 Msta [4] | msta
+      K9 Thunder [3] | k9
+      CAESAR [4] | caesar howitzer
+      M7 Priest [4] | priest
+      Karl-Gerät [5] | karl mortar | karl-gerat
+    Rocket artillery [3] | multiple rocket launcher | mlrs vehicle | rocket launcher truck
+      HIMARS [1] | m142 himars | m142
+      M270 MLRS [3] | mlrs | m270
+      BM-21 Grad [3] | grad
+      Katyusha [2] | bm-13 | stalin's organ
+      TOS-1 [4] | buratino | solntsepyok
+    Half-track [3] | halftrack | half track
+      Sd.Kfz. 251 [3] | hanomag | sdkfz 251
+      M3 Half-track [3] | m3 halftrack
+      Kettenkrad [4] | sd.kfz. 2 | tracked motorcycle
+      Citroën Kégresse [5] | kegresse half-track
+    Amphibious assault vehicle [3] | aav | amtrac | amtrack
+      AAV-7 [3] | aavp-7a1 | aav7
+      LVT [4] | landing vehicle tracked
+      Amphibious Combat Vehicle [4] | acv amphibious
+      Expeditionary Fighting Vehicle [5] | efv
+    Self-propelled anti-aircraft gun [4] | spaag | anti-aircraft vehicle | flak vehicle
+      ZSU-23-4 Shilka [4] | shilka
+      Gepard [4] | flakpanzer gepard
+      Pantsir [4] | pantsir-s1
+      Tunguska [4] | 2k22
+    Transporter erector launcher [4] | tel | missile launcher vehicle | mobile missile launcher
+      MAZ-543 [4] | scud launcher
+      Topol [5] | topol-m
+    Armored bulldozer [4] | armoured bulldozer | d9r | idf d9
+    Armored recovery vehicle [4] | arv
+    Armored vehicle-launched bridge [4] | avlb | bridge-laying tank | bridgelayer
+    Mine flail [4] | flail tank | mine-clearing vehicle
+    Technical [3] | gun truck | technical truck
+    Universal Carrier [4] | bren carrier | bren gun carrier
+  Construction vehicle [2] | construction equipment | heavy equipment | heavy machinery | construction machine
+    Excavator [1] | digger | trackhoe | hydraulic excavator | escavator
+      Mini excavator [2] | mini digger | compact excavator
+      Wheeled excavator [3] | wheel excavator
+      Long-reach excavator [4] | long reach excavator
+      Walking excavator [5] | spider excavator | menzi muck
+      Amphibious excavator [4] | swamp excavator | marsh buggy excavator
+      Bucket-wheel excavator [3] | bwe | bucket wheel excavator
+        Bagger 288 [3]
+        Bagger 293 [4]
+      Dragline excavator [3] | dragline
+        Big Muskie [4] | bucyrus 4250-w
+      Power shovel [3] | steam shovel | mining shovel | electric rope shovel
+        Big Brutus [5] | bucyrus-erie 1850-b
+    Backhoe loader [1] | backhoe | jcb | back hoe
+    Bulldozer [1] | dozer | bull dozer
+      Caterpillar D11 [3] | cat d11 | d11
+      Komatsu D575A [4] | super dozer | d575a
+    Wheel loader [2] | front loader | front-end loader | bucket loader | payloader | loader
+      LeTourneau L-2350 [5] | l-2350
+    Skid-steer loader [2] | skid steer | bobcat | skidsteer
+    Compact track loader [3] | ctl | track loader
+    Crane [1] | mobile crane | construction crane
+      Crawler crane [3] | crawler-mounted crane
+      Truck crane [3] | truck-mounted crane
+      Rough-terrain crane [4] | rough terrain crane
+      All-terrain crane [4] | all terrain crane
+      Pick and carry crane [5] | franna
+      Liebherr LTM 11200 [5] | ltm 11200-9.1
+    Road roller [2] | roller | compactor | road compactor
+      Steamroller [2] | steam roller
+      Pneumatic tire roller [4] | rubber-tired roller
+      Sheepsfoot roller [4] | padfoot roller
+    Motor grader [2] | grader | road grader
+    Scraper [3] | wheel tractor-scraper | pan | earth scraper
+    Concrete mixer truck [1] | cement mixer | cement truck | concrete truck | mixer truck | transit mixer | concrete mixer
+    Concrete pump truck [3] | concrete pump | boom pump
+    Asphalt paver [3] | paver | paving machine | asphalt finisher
+    Cold planer [4] | milling machine | road planer | asphalt milling machine
+    Trencher [3] | ditch witch | trenching machine
+    Pile driver [3] | piling rig | pile rig
+    Drilling rig [4] | drill rig
+    Pipelayer [5] | sideboom
+    Telehandler [3] | telescopic handler | lull | zoom boom
+    Aerial work platform [3] | awp | cherry picker | mewp | man lift
+      Scissor lift [2] | scissorlift
+      Boom lift [3] | knuckle boom lift
+    Tunnel boring machine [3] | tbm | mole
+      Big Bertha [4] | bertha
+  Agricultural vehicle [2] | farm vehicle | farm equipment | farm machinery | farm machine
+    Tractor [1] | farm tractor | tracter
+      Compact tractor [3] | sub-compact tractor
+      Row-crop tractor [4] | row crop tractor
+      Articulated tractor [4] | 4wd tractor | four-wheel-drive tractor
+      Two-wheel tractor [4] | walking tractor | walk-behind tractor | power tiller
+      Crawler tractor [3] | caterpillar tractor | track tractor | tracked tractor
+      Orchard tractor [5] | vineyard tractor | narrow tractor
+      Traction engine [3] | steam tractor | steam traction engine
+      Fordson Model F [4] | fordson
+      Ford N-series [4] | ford 8n | ford 9n | ford 2n
+      Ferguson TE20 [4] | little grey fergie | grey fergie | te20
+      Farmall H [3] | farmall
+      John Deere 4020 [3] | jd 4020 | 4020
+      Massey Ferguson 135 [4] | mf 135
+      Big Bud 747 [4] | big bud
+      JCB Fastrac [4] | fastrac
+      Belarus MTZ-80 [5] | belarus tractor | mtz-80
+    Combine harvester [1] | combine | harvester | combine harvestor
+      Claas Lexion [4] | lexion
+    Forage harvester [4] | silage harvester | self-propelled forage harvester
+    Cotton picker [3] | cotton harvester
+    Sugarcane harvester [4] | cane harvester
+    Potato harvester [4]
+    Grape harvester [5]
+    Sprayer [3] | crop sprayer | self-propelled sprayer
+    Swather [4] | windrower
+    Riding mower [2] | ride-on mower | lawn tractor | sit-on mower | riding lawn mower | garden tractor
+      Zero-turn mower [3] | zero turn | ztr mower
+  Industrial vehicle [3] | utility vehicle | material handling vehicle
+    Forklift [1] | fork truck | lift truck | forklift truck | fork lift
+      Counterbalance forklift [4] | counterbalance truck
+      Reach truck [4] | reach forklift
+      Rough terrain forklift [4]
+      Pallet jack [3] | pallet truck | electric pallet jack
+    Tow tractor [4] | tugger | industrial tug
+    Straddle carrier [4] | straddle truck | van carrier
+    Reach stacker [4]
+    Terminal tractor [4] | yard truck | yard dog | spotter truck | shunt truck
+    Automated guided vehicle [4] | agv
+    Ice resurfacer [3] | zamboni | ice resurfacing machine
+    Airport ground support vehicle [4] | gse | ground support equipment
+      Baggage tractor [3] | baggage tug | baggage cart tug
+      Pushback tractor [3] | pushback tug | aircraft tug
+      Airstair truck [4] | stair truck | air stair | boarding stairs truck
+      Belt loader [4]
+      Catering truck [4] | high loader | catering highloader
+      Aircraft refueler [4] | fuel bowser | refueling truck
+      Deicing truck [4] | de-icer | deicer
+      Mobile lounge [5] | plane-mate | plane mate
+    Mining vehicle [4] | underground mining vehicle
+      Continuous miner [4]
+      Load-haul-dump [5] | underground loader
+      Shuttle car [5] | mine shuttle car
+    Forestry vehicle [4] | logging machine | forestry machine
+      Feller buncher [4] | feller-buncher
+      Forestry harvester [4] | timber harvester | harvester forestry
+      Forwarder [4]
+      Skidder [4] | log skidder
+  Off-road vehicle [2] | orv | off-roader | offroad vehicle | off road vehicle
+    All-terrain vehicle [1] | atv | quad bike | four-wheeler | quad | four wheeler | quad bike atv
+      Three-wheeler ATV [4] | atc | all-terrain cycle | honda atc | three wheeler atv
+    Side-by-side [2] | utv | utility terrain vehicle | sxs | side by side
+      Polaris RZR [3] | rzr
+      Can-Am Maverick [3] | maverick x3
+      Kawasaki Mule [3] | mule
+      John Deere Gator [3] | gator
+    Dune buggy [2] | beach buggy | buggy
+      Meyers Manx [3] | manx | manx buggy
+      Sand rail [3] | sandrail | sand car
+    Rock crawler [3] | rock bouncer | crawler
+    Trophy truck [3] | baja truck | trophy-truck
+    Baja Bug [4] | baja beetle
+    Swamp buggy [4] | marsh buggy
+  Over-snow vehicle [3] | snow vehicle | oversnow vehicle
+    Snowmobile [1] | snow machine | snowmachine | ski-doo | skidoo | sno-go | snowmobil
+      Bombardier B7 [5] | bombardier snowmobile
+    Snowcat [2] | piste basher | snow groomer | piste groomer | snow cat
+      PistenBully [4] | pisten bully
+      Tucker Sno-Cat [4] | tucker sno cat
+    Bv206 [4] | hagglunds | hägglunds | bandvagn 206 | bv 206
+    Antarctic Snow Cruiser [5] | snow cruiser
+    Snow coach [4] | snowcoach
+    Snow bike [4] | snowbike | timbersled
+  Sled [1] | sledge | sledd
+    Dog sled [1] | dogsled | dog sledge | dog sleigh | husky sled
+    Sleigh [2] | horse sleigh | one-horse open sleigh | horse-drawn sleigh
+      Troika [4]
+    Reindeer sled [3] | reindeer sledge | reindeer sleigh
+    Toboggan [2]
+    Bobsled [2] | bobsleigh | bob
+    Luge [2] | luge sled
+    Skeleton [3] | skeleton sled
+    Kick sled [4] | kicksled | sparkstotting
+    Flexible Flyer [3] | flexible flyer sled
+    Snow tube [3] | tube sled | snow tubing
+    Saucer sled [3] | flying saucer sled | snow saucer | disc sled
+    Pulk [4] | pulka | pulk sled
+    Komatik [5] | qamutik
+    Skibob [5] | ski bob
+  Animal-drawn vehicle [2] | horse-drawn vehicle | horse drawn vehicle | horse and buggy
+    Carriage [1] | horse-drawn carriage | horse and carriage | horse carriage
+      Stagecoach [1] | stage coach | concord coach | stage
+      Mail coach [4] | royal mail coach
+      Gold State Coach [4] | gold coach | coronation coach | state coach
+      Hansom cab [3] | hansom
+      Hackney carriage [4] | hackney coach
+      Brougham [4]
+      Landau [4] | landaulet
+      Phaeton [4]
+      Barouche [4]
+      Buggy [2] | horse buggy | amish buggy | doctor's buggy
+      Surrey [4] | surrey with the fringe on top
+      Victoria [5] | victoria carriage
+      Calèche [4] | caleche | calash
+      Fiacre [5]
+      Droshky [5] | drozhky
+      Curricle [5]
+      Dogcart [5] | dog cart
+      Gig [4] | horse gig
+      Chaise [4] | post chaise
+      Trap [4] | pony trap | governess cart
+      Sulky [3] | harness racing sulky
+      Tonga [4] | tanga
+      Jaunting car [5] | jaunty car | irish jaunting car
+      Gharry [5] | gari
+      Berline [5] | berlin
+    Wagon [1] | waggon | horse-drawn wagon
+      Covered wagon [1] | prairie schooner | pioneer wagon
+      Conestoga wagon [2] | conestoga
+      Chuckwagon [2] | chuck wagon
+      Buckboard [3]
+      Hay wagon [3] | haywain | hay wain | hay cart
+      Dray [4] | brewer's dray | brewery wagon | dray cart
+      Vardo [4] | romani wagon | gypsy caravan | gypsy wagon | bow-top wagon
+      Circus wagon [4]
+      Ox wagon [4] | ox-wagon | voortrekker wagon
+      Twenty-mule team wagon [5] | 20 mule team
+    Cart [2] | horse cart | horse-drawn cart
+      Oxcart [2] | ox cart | bullock cart | bullock-cart
+      Donkey cart [3]
+      Camel cart [4]
+      Tumbrel [4] | tumbril
+      Red River cart [5]
+    Chariot [1] | war chariot | charriot
+      Quadriga [4]
+      Biga [5]
+      Scythed chariot [4]
+    Horsebus [4] | horse-drawn omnibus | horse omnibus
+    Travois [4]
+  Human-powered vehicle [3] | hpv | people-powered vehicle
+    Rickshaw [1] | pulled rickshaw | jinrikisha | ricksha | hand-pulled rickshaw | rikshaw
+    Sedan chair [3] | palanquin | litter | palankeen
+    Wheelbarrow [2] | barrow | wheel barrow
+    Handcart [3] | pushcart | hand cart | push cart
+    Pedal car [3] | pedal go-kart
+    Stroller [2] | pram | pushchair | baby carriage | perambulator | baby stroller
+    Shopping cart [3] | shopping trolley | grocery cart
+    Little red wagon [3] | radio flyer | toy wagon | kids wagon
+  Personal transporter [3] | personal mobility device | micromobility | pev | rideable
+    Kick scooter [1] | push scooter | razor scooter | kick-scooter | scooter kick
+    Electric scooter [1] | e-scooter | escooter | electric kick scooter
+    Segway [2] | segway pt
+    Hoverboard [2] | self-balancing scooter | self-balancing board | hover board
+    Onewheel [3] | one wheel
+    Electric unicycle [4] | euc
+    Skateboard [1] | skate board | skate
+      Longboard [2] | long board
+      Penny board [3] | penny
+      Electric skateboard [3] | e-skateboard | boosted board | eboard
+    Mobility scooter [2] | disability scooter | power scooter
+    Wheelchair [2] | wheel chair
+      Electric wheelchair [3] | power chair | powerchair | motorized wheelchair
+  Auto rickshaw [2] | tuk-tuk | tuk tuk | tuktuk | autorickshaw | three-wheeler | auto-rickshaw | bajaj | rickshaw auto
+    Bajaj RE [4] | bajaj auto rickshaw
+    Piaggio Ape [4] | ape | ape car | apecar
+    Electric rickshaw [3] | e-rickshaw | toto | e-rick
+  Recreational vehicle [2] | rv | camper | recreational vehicle rv
+    Motorhome [1] | motor home | motor-home
+      Class A motorhome [3] | class a | class a rv
+      Class C motorhome [3] | class c | class c rv
+      GMC Motorhome [5] | gmc motor home
+    Campervan [2] | camper van | class b motorhome | class b
+      Volkswagen Westfalia [3] | westfalia | westy | vw westfalia
+    Travel trailer [2] | caravan | camper trailer | camping trailer | touring caravan
+      Airstream [2] | airstream trailer
+      Teardrop trailer [3] | teardrop | teardrop camper
+      Fifth-wheel trailer [3] | fifth wheel | 5th wheel
+      Pop-up camper [3] | tent trailer | folding camper | pop-up | popup camper
+      Toy hauler [4]
+    Truck camper [3] | slide-in camper | pickup camper
+    Skoolie [4] | bus conversion | school bus conversion
+    Overland vehicle [4] | expedition vehicle | overlander
+  Trailer [2] | trailers | trailor
+    Semi-trailer [2] | semitrailer | semi trailer
+      Dry van trailer [4] | dry van | box trailer
+      Flatbed trailer [3] | flatbed semi
+      Reefer trailer [4] | refrigerated trailer
+      Lowboy [3] | low loader | lowbed | low-bed trailer | float
+      Curtainsider [4] | curtain-sider | tautliner
+    Utility trailer [2] | utility | cargo trailer
+    Horse trailer [2] | horse float | horsebox | horse box
+    Boat trailer [3]
+    Car trailer [3] | auto transport trailer | tow dolly
+    Livestock trailer [3] | stock trailer | cattle trailer
+    Gooseneck trailer [4] | gooseneck
+    Bicycle trailer [3] | bike trailer | child bike trailer
+  Go-kart [1] | go kart | gokart | kart | go-cart | go cart | gocart
+    Racing kart [3] | race kart | sprint kart
+    Shifter kart [4] | shifter | gearbox kart
+    Superkart [4]
+  Golf cart [2] | golf buggy | golf car | golf-cart
+  Land yacht [4] | sand yacht | landsailer | land sailer | sand sailer
+    Blokart [5]

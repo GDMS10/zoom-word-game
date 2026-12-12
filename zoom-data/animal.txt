@@ -1,0 +1,2702 @@
+Animal
+  Mammal [1] | mammals
+    Dog [1] | doggy | doggie | puppy | pup | domestic dog | canine
+      Labrador retriever [1] | labrador | lab | labrador retreiver
+      Golden retriever [1] | golden | golden retreiver
+      German shepherd [1] | alsatian | german shepard | gsd
+      Poodle [1] | standard poodle | toy poodle | miniature poodle
+      Bulldog [1] | english bulldog | british bulldog
+      French bulldog [2] | frenchie
+      Beagle [1]
+      Rottweiler [2] | rottie | rotweiler
+      Dachshund [2] | wiener dog | weiner dog | sausage dog | doxie | daschund
+      Chihuahua [1] | chiuaua | chihuaua
+      Pug [2]
+      Boxer [2]
+      Siberian husky [1] | husky
+      Alaskan malamute [3] | malamute
+      Shih tzu [2] | shitzu | shih-tzu
+      Yorkshire terrier [2] | yorkie
+      Great Dane [2]
+      Doberman pinscher [2] | doberman | dobermann
+      Pit bull [1] | pitbull | american pit bull terrier
+      Border collie [2]
+      Rough collie [3] | collie | lassie dog
+      Australian shepherd [3] | aussie | australian shepard
+      Corgi [2] | pembroke welsh corgi | cardigan welsh corgi | welsh corgi
+      Cocker spaniel [3] | english cocker spaniel | american cocker spaniel
+      Cavalier King Charles spaniel [3] | cavalier | king charles spaniel
+      Springer spaniel [4] | english springer spaniel
+      Bichon frise [3] | bichon
+      Maltese [3]
+      Pomeranian [2] | pom
+      Shiba inu [3] | shiba
+      Akita [3] | akita inu
+      Chow chow [3] | chow
+      Shar pei [3] | sharpei | chinese shar-pei
+      Saint Bernard [2] | st bernard | st. bernard
+      Bernese mountain dog [3] | berner
+      Newfoundland [3] | newfie
+      Great Pyrenees [3] | pyrenean mountain dog
+      Mastiff [3] | english mastiff
+      Bullmastiff [4]
+      Cane corso [4] | italian mastiff
+      Bloodhound [3]
+      Basset hound [3] | basset
+      Greyhound [2]
+      Whippet [3]
+      Italian greyhound [4] | iggy
+      Afghan hound [4] | afghan
+      Saluki [4]
+      Borzoi [4] | russian wolfhound
+      Irish wolfhound [4]
+      Scottish deerhound [5] | deerhound
+      Dalmatian [2] | dalmation
+      Weimaraner [4]
+      Vizsla [4] | hungarian vizsla
+      German shorthaired pointer [4] | gsp | pointer
+      Irish setter [4] | red setter
+      English setter [5]
+      Jack Russell terrier [3] | jack russell | parson russell terrier
+      Bull terrier [3] | english bull terrier
+      Staffordshire bull terrier [4] | staffy | staffie
+      West Highland white terrier [3] | westie
+      Scottish terrier [3] | scottie | scotty
+      Airedale terrier [4] | airedale
+      Schnauzer [3] | miniature schnauzer | giant schnauzer | standard schnauzer
+      Boston terrier [3]
+      Cairn terrier [4]
+      Bedlington terrier [5]
+      Fox terrier [4] | wire fox terrier | smooth fox terrier
+      Papillon [4]
+      Pekingese [3] | peke
+      Lhasa apso [4]
+      Havanese [4]
+      Samoyed [3] | sammy
+      Belgian Malinois [4] | malinois
+      Old English sheepdog [4] | bobtail
+      Shetland sheepdog [3] | sheltie
+      Keeshond [5]
+      Basenji [4]
+      Rhodesian ridgeback [4] | ridgeback
+      Xoloitzcuintli [5] | xolo | mexican hairless dog | xoloitzquintle
+      Chinese crested [4]
+      Komondor [5] | mop dog
+      Puli [5] | hungarian puli
+      Leonberger [5]
+      Tibetan mastiff [4]
+      Pharaoh hound [5]
+      Lagotto Romagnolo [5] | lagotto
+      Norwegian elkhound [5] | elkhound
+      Portuguese water dog [4] | portie
+      Affenpinscher [5] | monkey dog
+      Brussels griffon [5] | griffon bruxellois
+      Catahoula leopard dog [5] | catahoula
+      Labradoodle [2]
+      Goldendoodle [2] | groodle
+      Cockapoo [3]
+      Puggle [4]
+      Maltipoo [4]
+      Mutt [2] | mongrel | mixed breed | heinz 57
+    Cat [1] | kitty | kitten | house cat | housecat | domestic cat
+      Siamese [1] | siamese cat
+      Persian [1] | persian cat
+      Maine Coon [1] | maine coone | mainecoon
+      Ragdoll [2]
+      Bengal [2] | bengal cat
+      Sphynx [2] | sphinx | hairless cat | sphynx cat
+      British Shorthair [2] | british blue
+      Scottish Fold [2]
+      Abyssinian [3]
+      Russian Blue [2]
+      Norwegian Forest cat [3] | wegie | norwegian forest
+      Siberian [3] | siberian cat
+      Birman [4] | sacred cat of burma
+      Burmese [3]
+      Exotic Shorthair [3] | exotic
+      Devon Rex [3]
+      Cornish Rex [4]
+      Selkirk Rex [5]
+      American Shorthair [3]
+      Domestic shorthair [2] | dsh | moggy | moggie
+      Oriental Shorthair [4] | oriental
+      Turkish Angora [4] | angora cat
+      Turkish Van [4] | swimming cat
+      Manx [3]
+      Savannah [3] | savannah cat
+      Egyptian Mau [4]
+      Himalayan [3] | himmie | colorpoint persian
+      Tonkinese [4]
+      Ocicat [4]
+      Chartreux [5]
+      Bombay [4]
+      Munchkin [3]
+      American Curl [4]
+      Japanese Bobtail [4]
+      Havana Brown [5]
+      Korat [5]
+      LaPerm [5] | la perm
+      Singapura [5]
+      Snowshoe [4]
+      Lykoi [5] | werewolf cat
+      Peterbald [5]
+      Toyger [5]
+      Tabby [1] | tabby cat
+      Calico [2] | calico cat
+      Tuxedo cat [2] | tuxedo
+      Tortoiseshell [3] | tortie
+    Horse [1] | stallion | mare | foal | colt | filly | steed
+      Arabian [1] | arabian horse | arab
+      Thoroughbred [1]
+      Quarter horse [2] | american quarter horse
+      Mustang [1]
+      Clydesdale [2]
+      Shire [3] | shire horse
+      Percheron [3]
+      Belgian draft [3] | belgian horse | brabant
+      Friesian [3] | frisian horse
+      Andalusian [3] | pure spanish horse
+      Lipizzaner [3] | lipizzan
+      Appaloosa [2]
+      Paint horse [2] | american paint horse | paint
+      Pinto [3]
+      Palomino [3]
+      Morgan [3]
+      Tennessee walking horse [3] | tennessee walker
+      Standardbred [4]
+      Akhal-Teke [4] | akhal teke
+      Hanoverian [4]
+      Trakehner [5]
+      Holsteiner [5]
+      Missouri Fox Trotter [5] | fox trotter
+      Icelandic horse [4] | icelandic pony
+      Haflinger [4]
+      Fjord horse [4] | norwegian fjord
+      Mongolian horse [4]
+      Przewalski's horse [4] | przewalski horse | takhi | mongolian wild horse
+      Marwari [5]
+      Gypsy Vanner [4] | gypsy cob | irish cob | vanner
+      Pony [2] | ponies
+        Shetland pony [1] | shetland
+        Welsh pony [3] | welsh cob
+        Connemara pony [4] | connemara
+        Exmoor pony [5]
+        Dartmoor pony [5]
+        Falabella [4] | miniature horse | mini horse
+        Chincoteague pony [4] | assateague pony
+        Hackney pony [5]
+    Hoofed mammal [2] | ungulate | hoofed animal
+      Cattle [1] | cow | bull | ox | oxen | steer | heifer | calf
+        Holstein [1] | holstein friesian | holstein cow
+        Angus [1] | aberdeen angus | black angus
+        Hereford [2]
+        Jersey [2] | jersey cow
+        Guernsey [3]
+        Texas Longhorn [2] | longhorn
+        Highland cattle [2] | highland cow | hairy coo | scottish highland
+        Brahman [3] | brahma | zebu
+        Charolais [3]
+        Limousin [4]
+        Simmental [4]
+        Wagyu [3] | kobe
+        Brown Swiss [4]
+        Ayrshire [4]
+        Belted Galloway [4] | beltie | oreo cow
+        Dexter [5]
+        Ankole-Watusi [4] | watusi | ankole
+        Belgian Blue [4]
+        Shorthorn [4]
+      Pig [1] | hog | swine | piglet | boar | sow | piggy
+        Yorkshire [3] | large white
+        Berkshire [3]
+        Duroc [3]
+        Hampshire [4]
+        Tamworth [4]
+        Gloucestershire Old Spot [5] | old spot
+        Mangalica [4] | mangalitsa | woolly pig | sheep pig
+        Pot-bellied pig [2] | potbelly pig | pot belly pig | vietnamese pot-bellied pig
+        Kunekune [5]
+        Wild boar [2] | wild pig
+        Warthog [2]
+        Babirusa [4] | deer pig
+        Bearded pig [5]
+        Red river hog [5]
+        Giant forest hog [5]
+      Sheep [1] | ram | ewe | lamb
+        Merino [2]
+        Suffolk [3]
+        Dorset [4]
+        Romney [5]
+        Jacob sheep [4] | jacob
+        Valais Blacknose [4] | blacknose sheep
+        Cheviot [5]
+        Texel [5]
+        Lincoln [5]
+        Shetland sheep [4]
+        Bighorn sheep [2] | bighorn
+        Dall sheep [4] | dall's sheep
+        Mouflon [4]
+        Argali [4]
+        Urial [5]
+      Goat [1] | billy goat | nanny goat | kid
+        Nubian [3] | anglo-nubian
+        Boer goat [3] | boer
+        Pygmy goat [2]
+        Nigerian Dwarf [3]
+        Angora goat [3]
+        Cashmere goat [4]
+        Alpine goat [4] | french alpine
+        Saanen [4]
+        LaMancha [4] | lamancha
+        Toggenburg [5]
+        Fainting goat [3] | myotonic goat | tennessee fainting goat
+        Ibex [3] | alpine ibex
+        Markhor [5]
+        Wild goat [5] | bezoar ibex | bezoar goat
+      Deer [1]
+        White-tailed deer [1] | whitetail | white tail deer
+        Mule deer [2]
+        Elk [1] | wapiti
+        Moose [1] | eurasian elk
+        Reindeer [1] | caribou
+        Red deer [2]
+        Fallow deer [3]
+        Roe deer [3]
+        Sika deer [4]
+        Muntjac [4] | barking deer
+        Chital [4] | axis deer | spotted deer
+        Sambar [5] | sambar deer
+        Pudu [4]
+        Pere David's deer [5] | père david's deer | milu
+        Water deer [4] | chinese water deer | vampire deer
+        Key deer [4]
+        Brocket deer [5]
+        Marsh deer [5]
+      Antelope [2]
+        Gazelle [1] | thomson's gazelle | tommy
+        Impala [1]
+        Springbok [2]
+        Wildebeest [1] | gnu
+        Kudu [3] | greater kudu
+        Eland [3]
+        Oryx [3] | gemsbok | arabian oryx
+        Addax [5]
+        Sable antelope [4]
+        Gerenuk [4] | giraffe gazelle
+        Dik-dik [3] | dikdik | dik dik
+        Bongo [4]
+        Nyala [4]
+        Saiga [4]
+        Hartebeest [4]
+        Topi [5]
+        Klipspringer [5]
+        Blackbuck [4]
+        Nilgai [4] | blue bull
+        Duiker [4]
+        Waterbuck [4]
+        Steenbok [5]
+        Sitatunga [5]
+        Bontebok [5]
+        Chiru [5] | tibetan antelope
+      Camel [2]
+        Dromedary [2] | arabian camel | one-humped camel
+        Bactrian camel [2] | two-humped camel | bactrian
+        Wild Bactrian camel [5]
+      Llama [1] | lama
+      Alpaca [1]
+      Vicuna [4] | vicuña
+      Guanaco [4]
+      Bison [1] | american bison | buffalo
+      European bison [4] | wisent
+      Water buffalo [2] | carabao | asian water buffalo
+      Cape buffalo [2] | african buffalo
+      Yak [2]
+      Gaur [4] | indian bison
+      Banteng [5]
+      Muskox [3] | musk ox
+      Anoa [5]
+      Takin [5]
+      Chamois [4]
+      Serow [5]
+      Mountain goat [3]
+      Pronghorn [3] | american antelope
+      Giraffe [1] | girafe | giraffee
+      Okapi [3]
+      Zebra [1]
+        Plains zebra [1] | common zebra | burchell's zebra
+        Grevy's zebra [3] | imperial zebra
+        Mountain zebra [4]
+        Quagga [4]
+      Donkey [1] | ass | burro | jackass | jenny
+      Mule [2]
+      Hinny [5]
+      Onager [5] | persian onager
+      Kiang [5]
+      Rhinoceros [1] | rhino
+        White rhino [1] | white rhinoceros | square-lipped rhinoceros
+        Black rhino [2] | black rhinoceros | hook-lipped rhinoceros
+        Indian rhino [3] | greater one-horned rhinoceros | indian rhinoceros
+        Javan rhino [4] | javan rhinoceros
+        Sumatran rhino [4] | sumatran rhinoceros | hairy rhino
+        Woolly rhinoceros [4] | woolly rhino
+      Hippopotamus [1] | hippo | hippopotami
+        Common hippopotamus [2] | river hippo | common hippo
+        Pygmy hippopotamus [3] | pygmy hippo
+      Tapir [3]
+        Malayan tapir [3]
+        Baird's tapir [4]
+        South American tapir [4] | lowland tapir | brazilian tapir
+        Mountain tapir [5]
+      Peccary [4] | javelina
+      Chevrotain [5] | mouse deer
+      Musk deer [5]
+    Primate [2] | primates
+      Monkey [1]
+        Capuchin [2] | capuchin monkey
+        Spider monkey [2]
+        Howler monkey [2] | howler
+        Squirrel monkey [3]
+        Pygmy marmoset [5] | pigmy marmoset | finger monkey
+        Common marmoset [4] | marmoset
+        Cotton-top tamarin [4]
+        Golden lion tamarin [4] | tamarin
+        Emperor tamarin [4]
+        Baboon [1] | olive baboon | chacma baboon
+        Hamadryas baboon [4] | sacred baboon
+        Mandrill [2]
+        Drill [5]
+        Macaque [2] | rhesus macaque | rhesus monkey
+        Japanese macaque [3] | snow monkey
+        Barbary macaque [4] | barbary ape
+        Proboscis monkey [3]
+        Colobus [3] | colobus monkey
+        Golden snub-nosed monkey [4] | snub-nosed monkey
+        Langur [4] | hanuman langur
+        Gelada [4] | gelada baboon
+        Vervet monkey [4] | vervet | green monkey
+        Uakari [5] | bald uakari
+        Saki [5] | white-faced saki
+        Titi monkey [5]
+        Night monkey [5] | owl monkey | douroucouli
+        Woolly monkey [5]
+        Muriqui [5]
+        Patas monkey [5]
+        Mona monkey [5]
+        Douc [5] | red-shanked douc
+      Ape [1]
+        Chimpanzee [1] | chimp
+        Bonobo [2] | pygmy chimpanzee
+        Gorilla [1]
+          Mountain gorilla [2]
+          Western lowland gorilla [3] | lowland gorilla
+          Eastern lowland gorilla [4] | grauer's gorilla
+          Cross River gorilla [5]
+        Orangutan [1] | orang-utan | orangutang | orang utan
+        Gibbon [2] | lar gibbon | white-handed gibbon
+        Siamang [4]
+        Human [5] | homo sapiens | person | people
+      Lemur [2]
+        Ring-tailed lemur [1] | ringtail lemur
+        Aye-aye [3] | aye aye
+        Sifaka [3] | dancing lemur
+        Indri [4]
+        Mouse lemur [3]
+        Ruffed lemur [4] | black-and-white ruffed lemur
+        Bamboo lemur [5]
+      Loris [4] | slow loris
+      Galago [4] | bushbaby | bush baby
+      Tarsier [3]
+      Potto [5]
+    Carnivore [2] | carnivoran
+      Big cat [1]
+        Lion [1] | lioness
+        Tiger [1] | tigress
+          Bengal tiger [1]
+          Siberian tiger [2] | amur tiger
+          Sumatran tiger [3]
+          Malayan tiger [4]
+          Indochinese tiger [5]
+          South China tiger [5]
+        Leopard [1]
+        Black panther [2] | panther
+        Jaguar [1]
+        Cheetah [1]
+        Snow leopard [2] | ounce
+        Clouded leopard [3]
+        Cougar [2] | mountain lion | puma | catamount | florida panther
+        Liger [3]
+        Tigon [5] | tiglon
+      Wild cat [2] | small cat
+        Lynx [1] | eurasian lynx | canada lynx
+        Bobcat [1]
+        Caracal [2] | desert lynx
+        Serval [2]
+        Ocelot [2]
+        Margay [4]
+        Fishing cat [4]
+        Sand cat [3]
+        Pallas's cat [3] | manul | pallas cat
+        Black-footed cat [4]
+        Jaguarundi [4]
+        Rusty-spotted cat [5]
+        Flat-headed cat [5]
+        African wildcat [4]
+        European wildcat [4] | scottish wildcat
+        Leopard cat [4]
+        Oncilla [5] | tiger cat
+        Kodkod [5] | guigna
+        Geoffroy's cat [5]
+        Andean mountain cat [5]
+        Marbled cat [5]
+        Asian golden cat [5]
+      Bear [1]
+        Brown bear [1] | grizzly bear | grizzly | kodiak bear | kodiak
+        Polar bear [1] | ice bear
+        American black bear [1] | black bear
+        Giant panda [1] | panda | panda bear
+        Sun bear [3] | malayan sun bear
+        Sloth bear [3]
+        Spectacled bear [3] | andean bear
+        Asian black bear [3] | moon bear
+      Red panda [2] | lesser panda | firefox
+      Canine [2] | canid | wild dog
+        Wolf [1] | gray wolf | grey wolf | timber wolf
+          Arctic wolf [2] | white wolf | polar wolf
+          Red wolf [3]
+          Mexican wolf [4] | mexican gray wolf | lobo
+          Ethiopian wolf [4] | simien wolf
+        Fox [1]
+          Red fox [1]
+          Arctic fox [1] | polar fox | snow fox
+          Fennec fox [2] | fennec
+          Gray fox [3] | grey fox
+          Kit fox [3]
+          Swift fox [4]
+          Corsac fox [5]
+          Bat-eared fox [4]
+          Tibetan fox [4] | tibetan sand fox
+          Island fox [5]
+          Silver fox [3]
+          Darwin's fox [5]
+          Bengal fox [5]
+        Coyote [1]
+        Jackal [2] | golden jackal | black-backed jackal | side-striped jackal
+        Dingo [2]
+        African wild dog [3] | painted dog | cape hunting dog | painted wolf | lycaon
+        Dhole [4] | asiatic wild dog | red dog
+        Maned wolf [4]
+        Bush dog [5]
+        Raccoon dog [4] | tanuki
+        New Guinea singing dog [5] | singing dog
+      Mustelid [3] | weasel family
+        Weasel [1] | least weasel
+        Ferret [1]
+        Black-footed ferret [3]
+        Otter [1]
+          Sea otter [1]
+          River otter [2] | north american river otter
+          Giant otter [3] | giant river otter
+          Eurasian otter [4]
+          Asian small-clawed otter [4] | small-clawed otter
+        Badger [1] | european badger | american badger
+        Honey badger [2] | ratel
+        Wolverine [2] | glutton | skunk bear
+        Mink [2]
+        Stoat [3] | ermine | short-tailed weasel
+        Marten [3] | pine marten | american marten
+        Fisher [4] | fisher cat
+        Sable [4]
+        Polecat [3] | european polecat
+        Tayra [5]
+      Skunk [1] | striped skunk | spotted skunk
+      Hyena [2] | hyaena | spotted hyena | striped hyena | brown hyena
+      Aardwolf [4]
+      Raccoon [1] | racoon | coon | trash panda
+      Coati [3] | coatimundi
+      Kinkajou [4] | honey bear
+      Ringtail [4] | ringtail cat | cacomistle
+      Olingo [5]
+      Mongoose [2]
+        Meerkat [1] | suricate
+        Banded mongoose [4]
+        Indian grey mongoose [4] | indian gray mongoose
+        Yellow mongoose [5]
+        Dwarf mongoose [4]
+      Civet [3]
+      Binturong [4] | bearcat
+      Genet [4]
+      Fossa [4] | foosa
+    Marine mammal [2] | sea mammal
+      Whale [1]
+        Blue whale [1]
+        Humpback whale [1] | humpback
+        Orca [1] | killer whale
+        Sperm whale [1]
+        Gray whale [2] | grey whale
+        Right whale [3] | north atlantic right whale | southern right whale
+        Bowhead whale [3] | bowhead
+        Fin whale [3] | finback
+        Sei whale [4]
+        Minke whale [3] | minke
+        Bryde's whale [5]
+        Beluga [1] | beluga whale | white whale
+        Narwhal [1] | narwhale
+        Pilot whale [3]
+        Beaked whale [4] | cuvier's beaked whale
+        Pygmy sperm whale [5]
+        Dwarf sperm whale [5]
+        False killer whale [4]
+      Dolphin [1]
+        Bottlenose dolphin [1] | bottlenose
+        Spinner dolphin [3]
+        Common dolphin [3]
+        Risso's dolphin [4]
+        Dusky dolphin [5]
+        Hector's dolphin [4]
+        Amazon river dolphin [3] | boto | pink river dolphin
+        Irrawaddy dolphin [4]
+        Spotted dolphin [3] | atlantic spotted dolphin
+        Commerson's dolphin [5] | panda dolphin
+        White-sided dolphin [4] | pacific white-sided dolphin
+        Baiji [5] | yangtze river dolphin
+        Ganges river dolphin [5] | susu
+      Porpoise [2]
+        Harbor porpoise [3] | harbour porpoise
+        Vaquita [3]
+        Dall's porpoise [4]
+        Finless porpoise [5]
+      Seal [1]
+        Harbor seal [1] | harbour seal | common seal
+        Elephant seal [2]
+        Leopard seal [2]
+        Grey seal [3] | gray seal
+        Harp seal [2]
+        Monk seal [3] | hawaiian monk seal
+        Weddell seal [4]
+        Ringed seal [4]
+        Bearded seal [4]
+        Hooded seal [4]
+        Crabeater seal [5]
+        Ross seal [5]
+        Baikal seal [5] | nerpa
+        Fur seal [3]
+      Sea lion [1]
+        California sea lion [2]
+        Steller sea lion [3] | steller's sea lion
+        Australian sea lion [4]
+        Galapagos sea lion [4]
+      Walrus [1] | walri
+      Manatee [1] | sea cow
+      Dugong [2]
+    Rodent [2] | rodentia
+      Mouse [1] | mice
+        House mouse [1]
+        Field mouse [2] | wood mouse
+        Deer mouse [3]
+        Harvest mouse [4]
+        Spiny mouse [4]
+        Grasshopper mouse [5]
+        Pocket mouse [5]
+      Rat [1]
+        Brown rat [1] | norway rat | sewer rat | street rat
+        Black rat [2] | roof rat | ship rat
+        Fancy rat [3] | pet rat
+        Kangaroo rat [3]
+        Cotton rat [5]
+        Giant pouched rat [4] | gambian pouched rat | hero rat
+        Pack rat [4] | woodrat | packrat
+      Squirrel [1]
+        Gray squirrel [1] | grey squirrel | eastern gray squirrel
+        Red squirrel [2]
+        Fox squirrel [3]
+        Flying squirrel [2]
+        Ground squirrel [3]
+        Chipmunk [1]
+        Prairie dog [2]
+        Marmot [2]
+        Groundhog [1] | woodchuck | whistle pig | ground hog
+        Abert's squirrel [5] | tassel-eared squirrel
+        Giant squirrel [4] | indian giant squirrel | malabar giant squirrel
+      Hamster [1]
+        Syrian hamster [2] | golden hamster | teddy bear hamster
+        Dwarf hamster [2] | winter white | campbell's dwarf hamster
+        Roborovski hamster [4] | robo
+        Chinese hamster [4]
+        European hamster [5] | common hamster
+      Guinea pig [1] | cavy | guinea-pig
+      Gerbil [2] | mongolian gerbil
+      Chinchilla [2]
+      Degu [4]
+      Capybara [1]
+      Beaver [1] | north american beaver | eurasian beaver
+      Porcupine [1] | north american porcupine | crested porcupine
+      Vole [3] | meadow vole
+      Lemming [3]
+      Muskrat [3]
+      Gopher [2] | pocket gopher
+      Agouti [4]
+      Paca [5]
+      Mara [4] | patagonian mara | patagonian cavy
+      Nutria [4] | coypu
+      Jerboa [3]
+      Dormouse [3] | dormice
+      Naked mole-rat [3] | naked mole rat | sand puppy
+      Springhare [5]
+      Hutia [5]
+      Viscacha [5]
+      Pacarana [5]
+      Gundi [5]
+    Lagomorph [4] | rabbits and hares | lagomorphs
+      Rabbit [1] | bunny | bunny rabbit
+        Cottontail [2] | eastern cottontail
+        European rabbit [3]
+        Holland Lop [2] | lop | lop-eared rabbit
+        Netherland Dwarf [3]
+        Flemish Giant [3]
+        Lionhead rabbit [3] | lionhead
+        Rex rabbit [4] | rex
+        Angora rabbit [3]
+        Dutch rabbit [4]
+        Californian rabbit [5]
+        New Zealand White [4] | new zealand rabbit
+        Volcano rabbit [5]
+      Hare [2]
+        Jackrabbit [1] | jack rabbit | black-tailed jackrabbit
+        Snowshoe hare [2]
+        Arctic hare [3]
+        European hare [3] | brown hare
+        Mountain hare [4]
+      Pika [3]
+    Marsupial [2]
+      Kangaroo [1]
+        Red kangaroo [2]
+        Eastern grey kangaroo [3] | eastern gray kangaroo
+        Western grey kangaroo [4]
+        Tree kangaroo [3]
+        Antilopine kangaroo [5]
+      Wallaby [1] | wallabies
+      Wallaroo [4] | euro
+      Quokka [2]
+      Koala [1] | koala bear
+      Wombat [1]
+      Tasmanian devil [1]
+      Opossum [1] | possum | virginia opossum | oppossum
+      Brushtail possum [3] | common brushtail possum
+      Sugar glider [2]
+      Bandicoot [3]
+      Bilby [3] | rabbit-eared bandicoot
+      Numbat [4] | banded anteater
+      Quoll [4] | native cat
+      Thylacine [3] | tasmanian tiger | tasmanian wolf
+      Pademelon [5]
+      Potoroo [5]
+      Bettong [5]
+      Dunnart [5]
+      Cuscus [5]
+      Honey possum [5]
+      Antechinus [5]
+      Marsupial mole [5]
+    Monotreme [4] | monotremes
+      Platypus [1] | duck-billed platypus | duckbill | platypi
+      Echidna [2] | spiny anteater
+    Bat [1]
+      Fruit bat [1] | flying fox | megabat
+      Vampire bat [1] | common vampire bat
+      Little brown bat [3]
+      Big brown bat [4]
+      Horseshoe bat [3]
+      Mexican free-tailed bat [3] | brazilian free-tailed bat | free-tailed bat
+      Pipistrelle [4]
+      Hoary bat [5]
+      Honduran white bat [4] | white tent bat
+      Ghost bat [5]
+      Bumblebee bat [4] | kitti's hog-nosed bat
+      Long-eared bat [4] | brown long-eared bat
+      Leaf-nosed bat [5]
+      Hammer-headed bat [5]
+    Hedgehog [2]
+      African pygmy hedgehog [3] | four-toed hedgehog | pygmy hedgehog
+      European hedgehog [3]
+      Long-eared hedgehog [5]
+    Shrew [3]
+      Common shrew [4]
+      Pygmy shrew [4]
+      Etruscan shrew [5]
+      Water shrew [5]
+      Short-tailed shrew [5]
+    Mole [2]
+      Star-nosed mole [2]
+      Eastern mole [4]
+      European mole [4]
+    Elephant [1]
+      African elephant [1] | african bush elephant | savanna elephant
+      Asian elephant [1] | indian elephant
+      African forest elephant [3] | forest elephant
+      Woolly mammoth [3] | mammoth
+    Anteater [2]
+      Giant anteater [2]
+      Silky anteater [4]
+      Tamandua [4] | lesser anteater
+    Sloth [1]
+      Three-toed sloth [2]
+      Two-toed sloth [2]
+      Giant ground sloth [4] | megatherium
+    Armadillo [1]
+      Nine-banded armadillo [2]
+      Pink fairy armadillo [4]
+      Giant armadillo [4]
+      Three-banded armadillo [4]
+    Pangolin [2] | scaly anteater
+    Aardvark [2]
+    Hyrax [4] | rock hyrax | dassie | rock badger
+    Elephant shrew [4] | sengi
+    Tree shrew [5]
+    Colugo [5] | flying lemur
+  Bird [1] | birds | birdie
+    Bird of prey [2] | raptor | birds of prey
+      Eagle [1]
+        Bald eagle [1]
+        Golden eagle [1]
+        Harpy eagle [3]
+        Philippine eagle [4] | monkey-eating eagle
+        Steller's sea eagle [4]
+        White-tailed eagle [4] | sea eagle | white-tailed sea eagle
+        Martial eagle [5]
+        Crowned eagle [5] | african crowned eagle
+        African fish eagle [4]
+        Wedge-tailed eagle [4]
+        Bateleur [5]
+        Booted eagle [5]
+        Tawny eagle [5]
+        Verreaux's eagle [5] | black eagle
+      Hawk [1]
+        Red-tailed hawk [1] | redtail
+        Cooper's hawk [2]
+        Sharp-shinned hawk [3]
+        Red-shouldered hawk [3]
+        Harris's hawk [3] | harris hawk
+        Ferruginous hawk [4]
+        Broad-winged hawk [4]
+        Rough-legged hawk [4] | rough-legged buzzard
+        Swainson's hawk [4]
+        Northern goshawk [3] | goshawk
+        Sparrowhawk [3] | eurasian sparrowhawk
+        Common buzzard [4] | buzzard
+        Northern harrier [4] | harrier | marsh hawk | hen harrier
+      Falcon [1]
+        Peregrine falcon [1] | peregrine
+        Kestrel [2] | american kestrel
+        Merlin [3]
+        Gyrfalcon [3]
+        Prairie falcon [4]
+        Saker falcon [4] | saker
+        Lanner falcon [5]
+        Hobby [5] | eurasian hobby
+        Aplomado falcon [5]
+        Caracara [4] | crested caracara
+      Owl [1]
+        Barn owl [1]
+        Great horned owl [1]
+        Snowy owl [1]
+        Barred owl [2]
+        Burrowing owl [2]
+        Screech owl [2] | eastern screech owl
+        Great grey owl [3] | great gray owl
+        Spotted owl [3]
+        Elf owl [4]
+        Long-eared owl [3]
+        Short-eared owl [4]
+        Tawny owl [3]
+        Little owl [4]
+        Eurasian eagle-owl [3] | eagle owl
+        Blakiston's fish owl [5] | fish owl
+        Northern saw-whet owl [4] | saw-whet owl
+        Pygmy owl [4]
+        Boreal owl [5]
+        Spectacled owl [5]
+      Vulture [1]
+        Turkey vulture [1] | turkey buzzard
+        Black vulture [3]
+        California condor [2] | condor
+        Andean condor [2]
+        King vulture [3]
+        Bearded vulture [3] | lammergeier
+        Egyptian vulture [4]
+        Griffon vulture [4] | eurasian griffon
+        Lappet-faced vulture [5]
+        Cinereous vulture [5] | monk vulture
+        Hooded vulture [5]
+        White-backed vulture [5] | african white-backed vulture
+      Osprey [2] | sea hawk | fish hawk
+      Kite [3] | red kite | black kite | swallow-tailed kite | mississippi kite
+      Secretary bird [3] | secretarybird
+    Songbird [2] | perching bird | passerine
+      Sparrow [1]
+        House sparrow [1] | english sparrow
+        Song sparrow [3]
+        White-crowned sparrow [4]
+        White-throated sparrow [4]
+        Chipping sparrow [3]
+        Tree sparrow [4] | eurasian tree sparrow
+        Savannah sparrow [5]
+        Fox sparrow [5]
+      Robin [1] | american robin | european robin | robin redbreast
+      Cardinal [1] | northern cardinal | redbird
+      Corvid [3] | crow family
+        Crow [1] | american crow | carrion crow
+        Raven [1] | common raven
+        Magpie [2] | eurasian magpie | black-billed magpie
+        Rook [4]
+        Jackdaw [4]
+        Blue jay [1]
+        Steller's jay [3]
+        Eurasian jay [4]
+        Scrub jay [4] | florida scrub jay | california scrub-jay
+        Canada jay [4] | gray jay | whiskey jack
+        Green jay [5]
+        Nutcracker [5] | clark's nutcracker
+        Chough [5]
+      Finch [2]
+        Goldfinch [1] | american goldfinch | european goldfinch
+        House finch [2]
+        Zebra finch [3]
+        Gouldian finch [4] | rainbow finch
+        Canary [1] | domestic canary
+        Purple finch [4]
+        Bullfinch [4]
+        Chaffinch [4]
+        Darwin's finch [3] | galapagos finch
+        Crossbill [4] | red crossbill
+        Siskin [5] | pine siskin
+        Redpoll [5]
+        Evening grosbeak [5] | grosbeak
+      Warbler [3]
+        Yellow warbler [3]
+        Yellow-rumped warbler [4] | butter butt | myrtle warbler
+        Kirtland's warbler [5]
+        Prothonotary warbler [5]
+        Black-throated blue warbler [5]
+        American redstart [5] | redstart
+        Common yellowthroat [4] | yellowthroat
+        Ovenbird [5]
+        Cerulean warbler [5]
+      Thrush [3]
+        Wood thrush [3]
+        Hermit thrush [4]
+        Song thrush [4]
+        Mistle thrush [5]
+        Bluebird [2] | eastern bluebird | mountain bluebird | western bluebird
+        Veery [5]
+        Fieldfare [5]
+      Swallow [2]
+        Barn swallow [2]
+        Tree swallow [3]
+        Cliff swallow [4]
+        Purple martin [3] | martin
+        Bank swallow [4] | sand martin
+      Wren [2] | house wren | carolina wren | winter wren | eurasian wren
+      Chickadee [2] | black-capped chickadee | carolina chickadee
+      Tit [3] | great tit | blue tit | titmouse | tufted titmouse
+      Mockingbird [2] | northern mockingbird
+      Catbird [4] | gray catbird
+      Starling [2] | european starling | common starling
+      Myna [3] | mynah | common myna | hill myna
+      Oriole [2] | baltimore oriole
+      Blackbird [2] | red-winged blackbird | common blackbird | eurasian blackbird
+      Grackle [3] | common grackle | boat-tailed grackle | great-tailed grackle
+      Meadowlark [3] | western meadowlark | eastern meadowlark
+      Cowbird [4] | brown-headed cowbird
+      Bobolink [5]
+      Tanager [3] | scarlet tanager | summer tanager | western tanager
+      Bunting [3] | indigo bunting | painted bunting | snow bunting
+      Lark [3] | skylark | horned lark
+      Nightingale [3]
+      Lyrebird [3] | superb lyrebird
+      Bird-of-paradise [3] | bird of paradise | raggiana bird-of-paradise
+      Bowerbird [4] | satin bowerbird
+      Shrike [4] | butcherbird | loggerhead shrike
+      Waxwing [4] | cedar waxwing | bohemian waxwing
+      Nuthatch [3] | white-breasted nuthatch
+      Treecreeper [5] | brown creeper | creeper
+      Kinglet [4] | ruby-crowned kinglet | golden-crowned kinglet | goldcrest
+      Vireo [4] | red-eyed vireo
+      Flycatcher [4] | scissor-tailed flycatcher
+      Kingbird [4] | eastern kingbird
+      Phoebe [4] | eastern phoebe
+      Weaver [4] | weaverbird | village weaver
+      Sunbird [5]
+      Honeyeater [5]
+      Pitta [5]
+      Fairywren [4] | superb fairywren | fairy wren
+      Dipper [5] | american dipper | water ouzel
+      Pipit [5]
+      Wagtail [4] | pied wagtail | white wagtail
+      Towhee [4] | eastern towhee
+      Junco [3] | dark-eyed junco | snowbird
+    Parrot [1] | parrots | polly
+      Macaw [1]
+        Scarlet macaw [1]
+        Blue-and-yellow macaw [2] | blue and gold macaw | blue and yellow macaw
+        Hyacinth macaw [2]
+        Green-winged macaw [3] | red-and-green macaw
+        Military macaw [4]
+        Spix's macaw [3] | little blue macaw
+        Hahn's macaw [5] | mini macaw
+      Cockatoo [1]
+        Cockatiel [1] | quarrion
+        Sulphur-crested cockatoo [2]
+        Galah [3] | rose-breasted cockatoo | pink and grey
+        Palm cockatoo [3] | goliath cockatoo
+        Moluccan cockatoo [4] | salmon-crested cockatoo
+        Umbrella cockatoo [3] | white cockatoo
+        Major Mitchell's cockatoo [4] | pink cockatoo
+        Gang-gang cockatoo [5]
+        Red-tailed black cockatoo [4] | black cockatoo
+      Parakeet [1]
+        Budgerigar [1] | budgie | budgy | shell parakeet
+        Monk parakeet [3] | quaker parrot | quaker parakeet
+        Rose-ringed parakeet [3] | ring-necked parakeet | indian ringneck
+        Carolina parakeet [4]
+        Plum-headed parakeet [5]
+        Alexandrine parakeet [4] | alexandrine
+        Lineolated parakeet [5] | linnie
+      African grey parrot [1] | african gray | african grey | grey parrot | congo grey
+      Amazon parrot [2] | yellow-headed amazon | blue-fronted amazon
+      Lovebird [1] | peach-faced lovebird | rosy-faced lovebird
+      Conure [2] | sun conure | green-cheeked conure
+      Lorikeet [2] | rainbow lorikeet
+      Lory [4]
+      Kea [3]
+      Kakapo [3] | owl parrot
+      Kaka [5]
+      Eclectus parrot [3] | eclectus
+      Caique [4]
+      Pionus [5]
+      Rosella [3] | eastern rosella | crimson rosella
+      Parrotlet [4] | pacific parrotlet
+      Hanging parrot [5]
+      Senegal parrot [4]
+      Thick-billed parrot [5]
+    Waterfowl [2] | duck family
+      Duck [1]
+        Mallard [1]
+        Wood duck [2] | carolina duck
+        Mandarin duck [2]
+        Pekin duck [2] | white pekin | american pekin
+        Muscovy duck [3] | muscovy
+        Indian Runner duck [4] | runner duck
+        Northern pintail [3] | pintail
+        Northern shoveler [4] | shoveler
+        Teal [3] | green-winged teal | blue-winged teal
+        Canvasback [4]
+        Redhead [5]
+        Eider [3] | common eider
+        Merganser [3] | common merganser | hooded merganser | red-breasted merganser | goosander
+        Bufflehead [4]
+        Goldeneye [4] | common goldeneye
+        Harlequin duck [4]
+        Long-tailed duck [5] | oldsquaw
+        Scaup [4] | lesser scaup | greater scaup
+        Wigeon [4] | american wigeon | widgeon | baldpate
+        Gadwall [4]
+        American black duck [5] | black duck
+        Ruddy duck [4]
+        Steamer duck [5]
+        Torrent duck [5]
+        Whistling duck [4] | black-bellied whistling duck
+        Call duck [5]
+        Rouen duck [5]
+        Khaki Campbell [5]
+        Cayuga duck [5]
+      Goose [1] | geese
+        Canada goose [1] | canadian goose
+        Snow goose [2]
+        Greylag goose [4] | greylag
+        Domestic goose [3] | embden goose | toulouse goose
+        Barnacle goose [4]
+        Brant [4] | brent goose
+        Bar-headed goose [4]
+        Nene [4] | hawaiian goose
+        Egyptian goose [3]
+        Emperor goose [5]
+        Cackling goose [5]
+        Swan goose [5] | chinese goose
+        Greater white-fronted goose [5] | white-fronted goose
+        Red-breasted goose [5]
+      Swan [1]
+        Mute swan [1]
+        Trumpeter swan [2]
+        Black swan [2]
+        Tundra swan [3] | whistling swan | bewick's swan
+        Whooper swan [4]
+        Black-necked swan [4]
+    Seabird [2] | sea bird
+      Gull [1] | seagull | sea gull
+        Herring gull [2]
+        Ring-billed gull [3]
+        Laughing gull [3]
+        Great black-backed gull [4]
+        Black-headed gull [4]
+        Kittiwake [4] | black-legged kittiwake
+        California gull [4]
+        Ivory gull [5]
+        Western gull [5]
+      Tern [2]
+        Arctic tern [2]
+        Common tern [3]
+        Least tern [3]
+        Caspian tern [4]
+        Royal tern [4]
+        Sooty tern [5]
+        Inca tern [4]
+        White tern [5] | fairy tern
+      Pelican [1]
+        Brown pelican [1]
+        American white pelican [2] | white pelican
+        Great white pelican [4] | rosy pelican
+        Australian pelican [4]
+        Dalmatian pelican [5]
+        Peruvian pelican [5]
+      Puffin [1] | atlantic puffin | tufted puffin | horned puffin
+      Albatross [1] | wandering albatross | laysan albatross | black-browed albatross
+      Gannet [3] | northern gannet
+      Booby [3] | blue-footed booby | masked booby | red-footed booby
+      Cormorant [2] | double-crested cormorant | great cormorant | shag
+      Frigatebird [3] | frigate bird | man-o'-war bird
+      Petrel [3] | storm petrel | storm-petrel
+      Shearwater [4]
+      Fulmar [4] | northern fulmar
+      Auk [4] | razorbill | great auk
+      Murre [4] | common murre | guillemot
+      Skua [4] | jaeger
+      Tropicbird [4] | red-tailed tropicbird
+      Black skimmer [4] | skimmer
+      Noddy [5]
+    Penguin [1]
+      Emperor penguin [1]
+      King penguin [2]
+      Adelie penguin [2] | adélie penguin
+      Gentoo penguin [3]
+      Chinstrap penguin [3]
+      Macaroni penguin [3]
+      Rockhopper penguin [3]
+      African penguin [3] | jackass penguin | black-footed penguin
+      Little penguin [3] | fairy penguin | little blue penguin | blue penguin
+      Galapagos penguin [3]
+      Humboldt penguin [4] | peruvian penguin
+      Magellanic penguin [4]
+      Yellow-eyed penguin [4] | hoiho
+      Royal penguin [5]
+      Snares penguin [5]
+      Fiordland penguin [5]
+      Erect-crested penguin [5]
+    Ratite [3] | flightless bird | ratites
+      Ostrich [1]
+      Emu [1]
+      Cassowary [2] | southern cassowary
+      Rhea [3] | greater rhea | nandu
+      Kiwi [1] | kiwi bird
+      Moa [4]
+      Elephant bird [4]
+    Wading bird [2] | wader
+      Heron [1]
+        Great blue heron [1]
+        Grey heron [3] | gray heron
+        Green heron [3]
+        Night heron [3] | black-crowned night heron
+        Goliath heron [4]
+        Tricolored heron [4] | louisiana heron
+        Little blue heron [4]
+        Boat-billed heron [5]
+        Bittern [3] | american bittern | eurasian bittern
+      Egret [2]
+        Great egret [2] | great white egret
+        Snowy egret [2]
+        Cattle egret [3]
+        Little egret [4]
+        Reddish egret [4]
+      Flamingo [1]
+        American flamingo [2] | caribbean flamingo | pink flamingo
+        Greater flamingo [3]
+        Lesser flamingo [3]
+        Chilean flamingo [4]
+        Andean flamingo [5]
+        James's flamingo [5] | puna flamingo
+      Stork [2]
+        White stork [2]
+        Marabou stork [3] | marabou
+        Wood stork [3]
+        Jabiru [4]
+        Saddle-billed stork [4]
+        Black stork [4]
+        Openbill [5] | asian openbill
+        Greater adjutant [5] | adjutant stork
+      Crane [2]
+        Whooping crane [2]
+        Sandhill crane [2]
+        Red-crowned crane [3] | japanese crane | manchurian crane
+        Grey crowned crane [3] | crowned crane | gray crowned crane
+        Demoiselle crane [4]
+        Sarus crane [4]
+        Siberian crane [5] | snow crane
+        Blue crane [4] | stanley crane
+        Common crane [4] | eurasian crane
+      Ibis [2] | sacred ibis | scarlet ibis | white ibis | glossy ibis
+      Spoonbill [2] | roseate spoonbill | eurasian spoonbill
+      Shoebill [3] | shoebill stork | whalehead
+      Hamerkop [5] | hammerkop | hammerhead stork
+    Shorebird [3] | shore bird
+      Sandpiper [2] | spotted sandpiper | least sandpiper
+      Plover [2] | piping plover | ringed plover
+      Killdeer [2]
+      Avocet [3] | american avocet | pied avocet
+      Oystercatcher [3]
+      Stilt [4] | black-necked stilt
+      Curlew [4] | long-billed curlew | eurasian curlew
+      Sanderling [3]
+      Dunlin [4]
+      Turnstone [4] | ruddy turnstone
+      Godwit [4] | bar-tailed godwit | marbled godwit
+      Snipe [3] | wilson's snipe | common snipe
+      Woodcock [3] | american woodcock | timberdoodle
+      Phalarope [4]
+      Jacana [4] | lily trotter | jesus bird
+      Lapwing [4] | northern lapwing | peewit
+      Ruff [5]
+      Red knot [4] | knot
+      Dowitcher [5]
+      Willet [5]
+      Yellowlegs [5]
+      Dotterel [5]
+    Fowl [2] | poultry | game bird | gamebird | landfowl
+      Chicken [1] | hen | rooster | chick | cock | cockerel | pullet | chook
+        Rhode Island Red [1]
+        Leghorn [2] | white leghorn
+        Plymouth Rock [2] | barred rock
+        Silkie [2] | silkie chicken | silky
+        Orpington [2] | buff orpington
+        Wyandotte [3] | silver laced wyandotte
+        Australorp [3]
+        Sussex [3] | light sussex | speckled sussex
+        Brahma [3]
+        Cochin [3]
+        Polish [3] | polish chicken | top hat chicken
+        Ameraucana [4]
+        Araucana [4]
+        Easter Egger [3]
+        Marans [4] | cuckoo marans | black copper marans
+        Ayam Cemani [4] | cemani | goth chicken
+        Bantam [2]
+        Frizzle [4]
+        Sebright [5]
+        Faverolles [5]
+        Jersey Giant [4]
+        Naked Neck [4] | turken
+        Onagadori [5]
+        Serama [5] | malaysian serama
+        Red junglefowl [4] | junglefowl
+        Cornish [4] | cornish cross
+        Dorking [5]
+        Minorca [5]
+        Hamburg [5]
+      Turkey [1] | gobbler
+        Wild turkey [1]
+        Domestic turkey [2] | broad breasted white | bourbon red
+        Ocellated turkey [4]
+      Pheasant [2] | ring-necked pheasant | golden pheasant | lady amherst's pheasant | silver pheasant
+      Peafowl [1] | peacock | peahen | indian peafowl | green peafowl | congo peafowl
+      Quail [2] | bobwhite | northern bobwhite | california quail | japanese quail | coturnix
+      Grouse [2] | ruffed grouse | sage grouse | sharp-tailed grouse | spruce grouse
+      Ptarmigan [3] | willow ptarmigan | rock ptarmigan
+      Partridge [3] | grey partridge | red-legged partridge | chukar
+      Guinea fowl [2] | guineafowl | guinea hen
+      Prairie chicken [4] | greater prairie chicken | lesser prairie chicken
+      Capercaillie [4] | wood grouse
+      Megapode [5] | malleefowl | brush turkey | australian brushturkey
+      Curassow [5]
+      Chachalaca [5]
+      Guan [5]
+      Tragopan [5]
+      Monal [5] | himalayan monal
+    Pigeon [1] | dove
+      Rock pigeon [1] | rock dove | feral pigeon | city pigeon
+      Mourning dove [1]
+      Homing pigeon [2] | carrier pigeon | racing pigeon | homer
+      Passenger pigeon [3]
+      Dodo [2]
+      Fantail pigeon [4] | fantail
+      Victoria crowned pigeon [4] | crowned pigeon
+      Nicobar pigeon [4]
+      Wood pigeon [3] | common wood pigeon
+      Eurasian collared dove [3] | collared dove
+      Turtle dove [3] | european turtle dove
+      Diamond dove [4]
+      Inca dove [4]
+      White-winged dove [4]
+      Fruit dove [5]
+      Tooth-billed pigeon [5]
+      Pouter pigeon [5] | pouter
+      Tumbler pigeon [5] | tumbler
+      Jacobin pigeon [5] | jacobin
+    Hummingbird [1] | hummer | humming bird
+      Ruby-throated hummingbird [1]
+      Anna's hummingbird [2]
+      Rufous hummingbird [3]
+      Bee hummingbird [3]
+      Giant hummingbird [4]
+      Black-chinned hummingbird [4]
+      Allen's hummingbird [4]
+      Calliope hummingbird [4]
+      Costa's hummingbird [4]
+      Broad-tailed hummingbird [5]
+      Sword-billed hummingbird [4]
+      Mexican violetear [5] | violetear
+      Hermit hummingbird [5] | hermit
+      Marvelous spatuletail [5] | spatuletail
+    Woodpecker [1]
+      Downy woodpecker [2]
+      Hairy woodpecker [3]
+      Pileated woodpecker [2]
+      Red-headed woodpecker [2]
+      Red-bellied woodpecker [3]
+      Northern flicker [3] | flicker
+      Ivory-billed woodpecker [3] | ivorybill | lord god bird
+      Acorn woodpecker [4]
+      Yellow-bellied sapsucker [3] | sapsucker
+      Great spotted woodpecker [4]
+      Green woodpecker [4] | european green woodpecker
+      Gila woodpecker [5]
+      Wryneck [5]
+      Red-cockaded woodpecker [4]
+      Lewis's woodpecker [5]
+      Piculet [5]
+    Kingfisher [2]
+      Belted kingfisher [2]
+      Common kingfisher [3]
+      Kookaburra [2] | laughing kookaburra
+      Pied kingfisher [5]
+      Sacred kingfisher [5]
+    Cuckoo [3]
+      Roadrunner [1] | greater roadrunner
+      Common cuckoo [2]
+      Yellow-billed cuckoo [3]
+      Coucal [5]
+      Ani [5] | groove-billed ani
+      Koel [5] | asian koel
+    Toucan [2] | toco toucan | keel-billed toucan
+    Hornbill [2] | great hornbill | rhinoceros hornbill | ground hornbill
+    Hoatzin [4] | stinkbird
+    Nightjar [4] | whip-poor-will | nighthawk | goatsucker
+    Swift [3] | chimney swift | common swift
+    Bee-eater [3] | european bee-eater | rainbow bee-eater
+    Hoopoe [3]
+    Roller [4] | lilac-breasted roller
+    Trogon [4]
+    Quetzal [3] | resplendent quetzal
+    Loon [3] | common loon | great northern diver | diver
+    Grebe [3] | pied-billed grebe | great crested grebe | horned grebe
+    Coot [3] | american coot
+    Moorhen [4] | common gallinule | gallinule
+    Rail [4] | clapper rail | king rail | water rail
+    Takahe [5]
+    Bustard [4] | great bustard | kori bustard
+    Sandgrouse [5]
+    Potoo [4] | common potoo
+    Frogmouth [4] | tawny frogmouth
+    Oilbird [5] | guacharo
+    Turaco [4] | touraco
+    Tinamou [5]
+    Kagu [5]
+    Sunbittern [5]
+    Seriema [5]
+    Mousebird [5]
+    Barbet [5]
+    Honeyguide [5]
+    Motmot [5]
+    Jacamar [5]
+  Reptile [1] | reptiles
+    Snake [1] | serpent | snek
+      Python [1]
+        Burmese python [1]
+        Ball python [1] | royal python
+        Reticulated python [2] | retic
+        African rock python [3] | rock python
+        Green tree python [3]
+        Carpet python [3]
+        Blood python [4]
+        Children's python [5]
+        Indian python [4]
+        Woma python [5] | woma
+        Black-headed python [5]
+      Boa [2]
+        Boa constrictor [1] | red-tailed boa
+        Green anaconda [1] | anaconda | giant anaconda
+        Yellow anaconda [3]
+        Emerald tree boa [3]
+        Rosy boa [4]
+        Rubber boa [4]
+        Rainbow boa [3] | brazilian rainbow boa
+        Sand boa [4] | kenyan sand boa
+        Dumeril's boa [5]
+      Rattlesnake [1] | rattler
+        Western diamondback rattlesnake [1] | western diamondback | diamondback
+        Eastern diamondback rattlesnake [2] | eastern diamondback
+        Timber rattlesnake [2] | canebrake rattlesnake
+        Sidewinder [2] | horned rattlesnake
+        Mojave rattlesnake [3] | mojave green
+        Prairie rattlesnake [3]
+        Pygmy rattlesnake [4]
+        Massasauga [4]
+        Speckled rattlesnake [5]
+        Tiger rattlesnake [5]
+        Rock rattlesnake [5]
+      Viper [2]
+        Gaboon viper [3]
+        Puff adder [3]
+        Russell's viper [4]
+        Saw-scaled viper [4] | carpet viper
+        Horned viper [4] | desert horned viper | sahara horned viper
+        European adder [3] | common adder | adder | common european viper
+        Bush viper [4] | hairy bush viper | atheris
+        Rhinoceros viper [5] | river jack
+        Fer-de-lance [3] | fer de lance | terciopelo
+        Bushmaster [3]
+        Copperhead [2]
+        Cottonmouth [2] | water moccasin
+        Eyelash viper [3] | eyelash pit viper
+        Temple pit viper [5] | wagler's pit viper
+        Spider-tailed horned viper [5]
+      Cobra [1]
+        King cobra [1]
+        Indian cobra [2] | spectacled cobra
+        Spitting cobra [2] | mozambique spitting cobra | black-necked spitting cobra
+        Egyptian cobra [3] | asp
+        Cape cobra [4]
+        Monocled cobra [4]
+        Rinkhals [5] | ringhals
+        Forest cobra [5]
+      Mamba [2]
+        Black mamba [1]
+        Eastern green mamba [2] | green mamba
+        Western green mamba [4]
+        Jameson's mamba [5]
+      Sea snake [2] | sea krait | yellow-bellied sea snake | banded sea krait
+      Coral snake [2] | eastern coral snake | texas coral snake
+      Taipan [2] | inland taipan | fierce snake | coastal taipan
+      Brown snake [3] | eastern brown snake
+      Tiger snake [3]
+      Death adder [4]
+      Krait [3] | common krait | banded krait
+      Boomslang [3]
+      Garter snake [1] | garden snake | gardner snake | common garter snake
+      Corn snake [1] | red rat snake
+      Rat snake [2] | black rat snake
+      Kingsnake [2] | king snake | california kingsnake | eastern kingsnake
+      Milk snake [2] | milksnake
+      Hognose snake [3] | hog-nosed snake | eastern hognose | western hognose
+      Grass snake [3]
+      Water snake [3] | northern water snake
+      Racer [3] | black racer
+      Coachwhip [4]
+      Gopher snake [3] | bullsnake | bull snake | pine snake
+      Indigo snake [3] | eastern indigo snake
+      Vine snake [4]
+      Flying snake [3] | paradise tree snake | golden tree snake
+      Mangrove snake [5] | gold-ringed cat snake
+      Brown tree snake [4]
+      Ribbon snake [4]
+      Green snake [3] | rough green snake | smooth green snake
+      Blind snake [4] | worm snake | brahminy blind snake
+      Wolf snake [5]
+      Tentacled snake [5]
+      Egg-eating snake [5]
+      Keelback [5]
+    Lizard [1] | lizzard
+      Gecko [1]
+        Leopard gecko [1] | leo
+        Crested gecko [2] | crestie | eyelash gecko
+        Tokay gecko [3] | tokay
+        Day gecko [3] | giant day gecko | madagascar day gecko
+        Leaf-tailed gecko [4] | satanic leaf-tailed gecko | uroplatus
+        Gargoyle gecko [4]
+        Flying gecko [4] | parachute gecko
+        House gecko [3] | common house gecko
+        Mediterranean house gecko [4]
+        African fat-tailed gecko [4] | fat-tailed gecko
+        Knob-tailed gecko [5]
+        Frog-eyed gecko [5] | wonder gecko
+        Leachianus gecko [5] | leachie | new caledonian giant gecko
+        Mourning gecko [5]
+      Iguana [1]
+        Green iguana [1] | common iguana | american iguana
+        Marine iguana [2]
+        Rhinoceros iguana [3]
+        Desert iguana [4]
+        Blue iguana [4] | grand cayman blue iguana
+        Galapagos land iguana [3] | land iguana
+        Fiji banded iguana [5]
+        Chuckwalla [4]
+        Spiny-tailed iguana [4] | ctenosaur | black spiny-tailed iguana
+      Chameleon [1] | chamelion | chamaeleon
+        Veiled chameleon [2] | yemen chameleon
+        Panther chameleon [2]
+        Jackson's chameleon [3] | three-horned chameleon
+        Parson's chameleon [4]
+        Pygmy chameleon [4] | leaf chameleon
+        Meller's chameleon [5]
+        Carpet chameleon [5]
+        Fischer's chameleon [5]
+      Monitor lizard [2] | monitor | goanna
+        Komodo dragon [1] | komodo monitor | komodo
+        Nile monitor [3]
+        Savannah monitor [3]
+        Water monitor [3] | asian water monitor
+        Perentie [4]
+        Lace monitor [5] | tree goanna
+        Black-throated monitor [5]
+        Crocodile monitor [4]
+        Ackie monitor [4] | spiny-tailed monitor | ridge-tailed monitor
+        Emerald tree monitor [5] | green tree monitor
+      Skink [2]
+        Blue-tongued skink [2] | blue tongue lizard | bluetongue
+        Five-lined skink [3]
+        Fire skink [4]
+        Shingleback [4] | shingleback skink | sleepy lizard | stumpy-tailed lizard
+        Prehensile-tailed skink [5] | monkey-tailed skink | solomon islands skink
+        Sandfish [5]
+        Red-eyed crocodile skink [5] | crocodile skink
+      Bearded dragon [1] | beardie
+      Frilled lizard [2] | frill-necked lizard | frilled dragon
+      Thorny devil [3] | thorny dragon | moloch
+      Horned lizard [2] | horned toad | horny toad
+      Gila monster [1]
+      Mexican beaded lizard [4] | beaded lizard
+      Basilisk [3] | jesus christ lizard | jesus lizard | common basilisk
+      Anole [2] | green anole | carolina anole | brown anole
+      Uromastyx [4] | spiny-tailed lizard
+      Water dragon [3] | chinese water dragon | australian water dragon
+      Collared lizard [4]
+      Fence lizard [3] | eastern fence lizard | western fence lizard | blue belly
+      Glass lizard [4] | glass snake | legless lizard
+      Slow worm [4] | slowworm | blindworm
+      Tegu [3] | argentine tegu | black and white tegu
+      Whiptail [4] | whiptail lizard | racerunner
+      Alligator lizard [4]
+      Flying dragon [4] | draco | flying lizard
+      Armadillo lizard [4] | armadillo girdled lizard
+      Sungazer [5] | giant girdled lizard
+      Wall lizard [4] | common wall lizard
+      Sand lizard [4]
+      Caiman lizard [5]
+      Night lizard [5]
+      Lava lizard [5]
+    Turtle [1] | turtles and tortoises
+      Sea turtle [1]
+        Green sea turtle [1] | green turtle
+        Loggerhead [2] | loggerhead sea turtle | loggerhead turtle
+        Leatherback [2] | leatherback sea turtle | leatherback turtle
+        Hawksbill [2] | hawksbill sea turtle | hawksbill turtle
+        Kemp's ridley [3] | kemp's ridley sea turtle
+        Olive ridley [4] | olive ridley sea turtle | pacific ridley
+        Flatback [4] | flatback sea turtle
+      Tortoise [1]
+        Galapagos tortoise [1] | galapagos giant tortoise | giant tortoise
+        Aldabra giant tortoise [3] | aldabra tortoise
+        Sulcata tortoise [2] | african spurred tortoise | sulcata
+        Desert tortoise [3]
+        Gopher tortoise [3]
+        Russian tortoise [3] | horsfield's tortoise
+        Hermann's tortoise [4]
+        Greek tortoise [4] | spur-thighed tortoise
+        Leopard tortoise [3]
+        Radiated tortoise [4]
+        Indian star tortoise [4] | star tortoise
+        Pancake tortoise [5]
+        Red-footed tortoise [3] | redfoot
+        Marginated tortoise [5]
+        Hingeback tortoise [5]
+        Egyptian tortoise [5]
+        Ploughshare tortoise [5] | angonoka
+      Snapping turtle [1] | snapper | common snapping turtle
+      Alligator snapping turtle [2] | alligator snapper
+      Box turtle [1] | eastern box turtle | ornate box turtle
+      Painted turtle [2]
+      Red-eared slider [1] | slider | red eared slider turtle
+      Map turtle [3]
+      Musk turtle [3] | stinkpot | common musk turtle
+      Mud turtle [3]
+      Softshell turtle [2] | soft-shelled turtle | spiny softshell
+      Pig-nosed turtle [4] | fly river turtle
+      Mata mata [4] | matamata
+      Diamondback terrapin [3] | terrapin
+      Wood turtle [4]
+      Spotted turtle [4]
+      Blanding's turtle [4]
+      Bog turtle [4]
+      Cooter [4] | river cooter
+      Snake-necked turtle [4] | eastern long-necked turtle | long-necked turtle
+      Big-headed turtle [5]
+      Yangtze giant softshell turtle [5]
+      Mary River turtle [4] | punk turtle
+      Reeves' turtle [5]
+    Crocodilian [3] | crocodylian | crocodilians
+      Crocodile [1] | croc
+        Saltwater crocodile [1] | saltie | estuarine crocodile
+        Nile crocodile [1]
+        American crocodile [2]
+        Mugger crocodile [4] | mugger | marsh crocodile
+        Freshwater crocodile [3] | freshie | johnstone's crocodile
+        Dwarf crocodile [4]
+        Cuban crocodile [4]
+        Orinoco crocodile [5]
+        Siamese crocodile [5]
+        Philippine crocodile [5]
+        Morelet's crocodile [5]
+        Slender-snouted crocodile [5]
+      Alligator [1] | gator
+        American alligator [1]
+        Chinese alligator [3]
+      Caiman [2] | cayman
+        Spectacled caiman [2] | common caiman
+        Black caiman [2]
+        Yacare caiman [4] | jacare
+        Broad-snouted caiman [4]
+        Dwarf caiman [3] | cuvier's dwarf caiman
+        Smooth-fronted caiman [5]
+      Gharial [2] | gavial | ghariyal
+      False gharial [4] | tomistoma
+    Tuatara [3]
+    Dinosaur [2] | dino
+      Tyrannosaurus rex [1] | t rex | t-rex | trex | tyrannosaurus
+      Triceratops [1]
+      Stegosaurus [1]
+      Velociraptor [1]
+      Brachiosaurus [1]
+      Spinosaurus [2]
+      Ankylosaurus [2]
+      Diplodocus [2]
+      Apatosaurus [2]
+      Brontosaurus [2]
+      Allosaurus [2]
+      Parasaurolophus [2]
+      Iguanodon [3]
+      Pachycephalosaurus [3]
+      Deinonychus [3]
+      Giganotosaurus [3]
+      Carnotaurus [3]
+      Argentinosaurus [3]
+      Dilophosaurus [3]
+      Compsognathus [4]
+      Gallimimus [4]
+      Therizinosaurus [4]
+      Utahraptor [4]
+      Microraptor [4]
+      Protoceratops [4]
+      Oviraptor [4]
+      Baryonyx [4]
+      Maiasaura [4]
+      Styracosaurus [4]
+      Edmontosaurus [4]
+  Amphibian [1] | amphibians
+    Frog [1]
+      Bullfrog [1] | american bullfrog
+      Poison dart frog [1] | poison arrow frog | dart frog | poison frog
+        Golden poison frog [3] | golden poison dart frog
+        Strawberry poison frog [3] | strawberry poison-dart frog | blue jeans frog
+        Blue poison dart frog [3] | blue poison frog | azureus
+        Dyeing poison frog [4] | dyeing dart frog
+        Yellow-banded poison dart frog [4] | bumblebee poison frog
+        Phantasmal poison frog [5]
+      Red-eyed tree frog [1]
+      Tree frog [2] | treefrog | gray tree frog | grey tree frog
+      White's tree frog [3] | dumpy tree frog | australian green tree frog
+      Leopard frog [2] | northern leopard frog
+      Wood frog [3]
+      Spring peeper [3] | peeper
+      Glass frog [3]
+      Goliath frog [3]
+      African clawed frog [3] | clawed frog | xenopus
+      Horned frog [3] | pacman frog | pac-man frog
+      African bullfrog [4] | pixie frog
+      Tomato frog [4]
+      Budgett's frog [5]
+      Darwin's frog [5]
+      Hairy frog [5] | horror frog | wolverine frog
+      Wallace's flying frog [4] | flying frog
+      Purple frog [5] | pignose frog
+      Gastric-brooding frog [5]
+      Chorus frog [4]
+      Cricket frog [4]
+      Green frog [3]
+      Pickerel frog [4]
+      Common frog [3] | european common frog
+      Mantella [5] | golden mantella
+      Coqui [4] | coquí | common coqui
+      Rain frog [4] | desert rain frog
+      Tailed frog [5]
+    Toad [1]
+      Cane toad [1] | giant toad | marine toad
+      American toad [2]
+      Common toad [3] | european toad
+      Natterjack toad [4] | natterjack
+      Fire-bellied toad [3]
+      Spadefoot toad [3] | spadefoot
+      Colorado River toad [3] | sonoran desert toad
+      Surinam toad [4] | star-fingered toad
+      Golden toad [4]
+      Fowler's toad [4]
+      Oak toad [5]
+      Midwife toad [4]
+      Yellow-bellied toad [5]
+      Green toad [5]
+    Salamander [1]
+      Axolotl [1] | mexican walking fish | axolotyl | axalotl
+      Fire salamander [2]
+      Tiger salamander [2]
+      Spotted salamander [3]
+      Hellbender [3] | snot otter | allegheny alligator
+      Chinese giant salamander [3] | giant salamander
+      Japanese giant salamander [4]
+      Mudpuppy [3] | waterdog
+      Olm [4] | proteus | human fish
+      Red salamander [4]
+      Marbled salamander [4]
+      Siren [4] | greater siren
+      Amphiuma [5] | congo eel
+      Texas blind salamander [5]
+      Ensatina [5]
+      Red-backed salamander [4] | redback salamander
+      Slimy salamander [5]
+      Dusky salamander [5]
+    Newt [2]
+      Eastern newt [3] | red eft | red-spotted newt
+      Great crested newt [3] | crested newt
+      Smooth newt [4] | common newt
+      Rough-skinned newt [4]
+      California newt [4]
+      Fire-bellied newt [3] | chinese fire belly newt | japanese fire-bellied newt
+      Alpine newt [4]
+      Marbled newt [5]
+      Iberian ribbed newt [5] | sharp-ribbed newt
+      Crocodile newt [5]
+    Caecilian [4] | rubber eel
+  Fish [1] | fishes | fishy
+    Shark [1]
+      Great white shark [1] | great white | white shark | white pointer
+      Hammerhead shark [1] | hammerhead | great hammerhead
+      Tiger shark [1]
+      Bull shark [2]
+      Whale shark [1]
+      Basking shark [3]
+      Mako shark [2] | shortfin mako | mako
+      Blue shark [3]
+      Nurse shark [2]
+      Lemon shark [3]
+      Blacktip reef shark [3] | blacktip shark
+      Whitetip reef shark [3]
+      Oceanic whitetip shark [3]
+      Goblin shark [3]
+      Megamouth shark [4]
+      Greenland shark [3]
+      Thresher shark [3]
+      Sand tiger shark [3] | ragged-tooth shark | grey nurse shark
+      Wobbegong [4] | carpet shark
+      Angel shark [4] | angelshark
+      Frilled shark [4]
+      Cookiecutter shark [4]
+      Leopard shark [4]
+      Zebra shark [4]
+      Epaulette shark [5] | walking shark
+      Bamboo shark [5]
+      Dogfish [3] | spiny dogfish | spurdog
+      Horn shark [4]
+      Port Jackson shark [5]
+      Sawshark [5]
+      Porbeagle [5]
+      Salmon shark [5]
+      Silky shark [5]
+      Lantern shark [5]
+      Sixgill shark [5] | bluntnose sixgill
+      Caribbean reef shark [4]
+      Bonnethead [4]
+      Megalodon [3]
+    Ray [2]
+      Stingray [1] | sting ray | southern stingray
+      Manta ray [1] | manta | giant manta
+      Eagle ray [3] | spotted eagle ray
+      Electric ray [3] | torpedo ray
+      Sawfish [3]
+      Skate [3]
+      Guitarfish [4] | shovelnose ray
+      Mobula ray [4] | devil ray
+      Cownose ray [4]
+      Blue-spotted stingray [4] | bluespotted ribbontail ray
+      Freshwater stingray [4] | motoro
+      Bat ray [5]
+      Butterfly ray [5]
+      Thornback ray [5]
+    Salmon [1]
+      Atlantic salmon [2]
+      Chinook salmon [2] | king salmon | chinook
+      Sockeye salmon [2] | red salmon | sockeye
+      Coho salmon [3] | silver salmon | coho
+      Pink salmon [3] | humpy | humpback salmon
+      Chum salmon [4] | dog salmon | keta
+      Masu salmon [5] | cherry salmon
+    Trout [1]
+      Rainbow trout [1] | steelhead
+      Brown trout [2]
+      Brook trout [2] | brookie
+      Lake trout [3] | mackinaw
+      Cutthroat trout [3] | cutthroat
+      Golden trout [4]
+      Bull trout [4]
+      Arctic char [4] | char | charr
+      Dolly Varden [5]
+    Bass [2]
+      Largemouth bass [1] | bigmouth bass | bucketmouth
+      Smallmouth bass [2] | smallie
+      Striped bass [2] | striper
+      Spotted bass [4]
+      White bass [4]
+      Sea bass [3] | black sea bass | european sea bass
+      Peacock bass [4]
+      Guadalupe bass [5]
+    Catfish [1]
+      Channel catfish [2]
+      Blue catfish [3]
+      Flathead catfish [3] | flathead
+      Wels catfish [3] | wels | sheatfish
+      Mekong giant catfish [4]
+      Corydoras [3] | cory catfish | cory
+      Plecostomus [2] | pleco | suckermouth catfish
+      Glass catfish [4] | ghost catfish
+      Bullhead [3] | brown bullhead | yellow bullhead
+      Electric catfish [5]
+      Upside-down catfish [5]
+      Candiru [4]
+      Otocinclus [5] | oto
+      Redtail catfish [4]
+      Walking catfish [4]
+      Banjo catfish [5]
+      Pictus catfish [5]
+    Carp [2]
+      Goldfish [1]
+        Common goldfish [3]
+        Comet goldfish [2] | comet
+        Fantail goldfish [3] | fantail
+        Oranda [3]
+        Ryukin [4]
+        Black moor [3] | telescope goldfish | moor
+        Bubble eye goldfish [4] | bubble eye
+        Celestial eye goldfish [5] | celestial
+        Lionhead goldfish [4]
+        Ranchu [4]
+        Pearlscale goldfish [5] | pearlscale
+        Shubunkin [4]
+      Koi [1] | nishikigoi | koi carp
+      Common carp [2]
+      Grass carp [3] | white amur
+      Silver carp [3] | flying carp | asian carp
+      Bighead carp [4]
+      Crucian carp [4]
+      Mirror carp [4]
+      Black carp [5]
+    Eel [2]
+      Moray eel [1] | moray | green moray
+      Electric eel [1]
+      American eel [3]
+      European eel [3]
+      Garden eel [3]
+      Conger eel [3] | conger
+      Ribbon eel [4]
+      Snowflake moray [5]
+      Snipe eel [5]
+      Gulper eel [4] | pelican eel
+      Spiny eel [5]
+    Seahorse [1] | sea horse | hippocampus
+      Pygmy seahorse [3]
+      Lined seahorse [4]
+      Big-belly seahorse [4] | pot-bellied seahorse
+      Dwarf seahorse [4]
+      Thorny seahorse [5]
+    Leafy seadragon [3] | leafy sea dragon | leafy
+    Weedy seadragon [4] | common seadragon
+    Pipefish [4]
+    Aquarium fish [2] | tropical fish | tank fish
+      Betta [1] | siamese fighting fish | betta fish | fighting fish
+      Guppy [1] | millionfish
+      Neon tetra [1] | neon
+      Cardinal tetra [3]
+      Molly [2] | sailfin molly
+      Platy [2] | platyfish
+      Swordtail [3]
+      Freshwater angelfish [1] | angelfish | angel fish | scalare
+      Discus [2]
+      Oscar [2]
+      Zebrafish [3] | zebra danio | danio
+      Tiger barb [3]
+      Cherry barb [4]
+      Gourami [2] | dwarf gourami | pearl gourami | kissing gourami
+      Cichlid [2] | african cichlid | mbuna | convict cichlid
+      Rasbora [4] | harlequin rasbora
+      Killifish [4]
+      Loach [3] | kuhli loach | clown loach
+      Arowana [3] | dragon fish | asian arowana | silver arowana
+      Flowerhorn [4] | flowerhorn cichlid
+      GloFish [3] | glo fish
+      Rainbowfish [4] | boesemani rainbowfish
+      Paradise fish [4]
+      Ram cichlid [4] | german blue ram
+      Endler's livebearer [4] | endler guppy
+      Bichir [4] | dinosaur eel
+      Black ghost knifefish [4] | knifefish
+      Elephantnose fish [4] | elephant nose fish
+      Hatchetfish [4]
+      White cloud mountain minnow [5]
+      Pencilfish [5]
+      Archerfish [4]
+    Freshwater fish [2] | lake fish | river fish
+      Pike [2] | northern pike | jackfish
+      Muskellunge [3] | muskie | musky
+      Walleye [2] | yellow pike
+      Yellow perch [2] | perch
+      Bluegill [1]
+      Pumpkinseed [3] | pumpkinseed sunfish
+      Redear sunfish [4] | shellcracker
+      Crappie [2] | black crappie | white crappie | speckled perch
+      Sturgeon [2] | white sturgeon | lake sturgeon | beluga sturgeon
+      Paddlefish [3] | spoonbill
+      Gar [3] | alligator gar | longnose gar
+      Bowfin [4] | mudfish
+      Piranha [1] | red-bellied piranha
+      Pacu [3]
+      Arapaima [3] | pirarucu | paiche
+      Tilapia [2]
+      Nile perch [4]
+      Burbot [4] | eelpout | lawyer fish
+      Pickerel [4] | chain pickerel
+      Grayling [4] | arctic grayling
+      Whitefish [4] | lake whitefish
+      Sucker [4] | white sucker
+      Freshwater drum [4] | drum
+      Tigerfish [4] | goliath tigerfish
+      Snakehead [3] | northern snakehead | frankenfish
+      Lungfish [3] | african lungfish | australian lungfish
+      Payara [5] | vampire fish
+      Shad [4] | american shad
+      Smelt [4] | rainbow smelt
+      Tench [4]
+      Bream [4] | common bream
+      Zander [4] | pikeperch
+      Rock bass [5] | goggle-eye
+      Minnow [3] | fathead minnow
+      Shiner [4] | golden shiner
+      Mooneye [5]
+      Goldeye [5]
+      Cisco [5]
+    Saltwater fish [2] | sea fish | ocean fish | marine fish
+      Tuna [1]
+        Bluefin tuna [1] | atlantic bluefin | bluefin
+        Yellowfin tuna [2] | ahi | yellowfin
+        Albacore [2] | albacore tuna | white tuna
+        Skipjack tuna [3] | skipjack
+        Bigeye tuna [3]
+        Blackfin tuna [4]
+        Southern bluefin tuna [4]
+      Cod [1] | atlantic cod | pacific cod
+      Haddock [2]
+      Pollock [3] | alaska pollock | pollack
+      Halibut [2] | pacific halibut | atlantic halibut
+      Flounder [2] | fluke | summer flounder
+      Sole [3] | dover sole
+      Plaice [4]
+      Turbot [4]
+      Swordfish [1] | broadbill
+      Marlin [1] | blue marlin | black marlin | striped marlin
+      Sailfish [2]
+      Mackerel [2] | atlantic mackerel | king mackerel
+      Barracuda [1] | great barracuda
+      Herring [2] | atlantic herring
+      Sardine [2] | pilchard
+      Anchovy [2]
+      Mahi-mahi [2] | mahi mahi | dorado | dolphinfish | dolphin fish
+      Snapper [2] | red snapper
+      Grouper [2] | goliath grouper | giant grouper
+      Wahoo [4] | ono
+      Cobia [4]
+      Amberjack [4] | greater amberjack
+      Yellowtail [4] | hamachi
+      Pompano [4] | florida pompano
+      Tarpon [3]
+      Bonefish [4]
+      Permit [5]
+      Mullet [3] | striped mullet
+      Sheepshead [4]
+      Red drum [3] | redfish | channel bass
+      Black drum [4]
+      Weakfish [5] | gray trout
+      Tilefish [5]
+      Monkfish [3] | goosefish
+      Ocean sunfish [2] | mola | mola mola | sunfish
+      Flying fish [2] | flyingfish
+      Clownfish [1] | clown fish | anemonefish | nemo
+      Blue tang [1] | regal tang | dory | palette surgeonfish | hippo tang
+      Yellow tang [3]
+      Parrotfish [2] | parrot fish
+      Butterflyfish [3] | butterfly fish
+      Marine angelfish [3] | emperor angelfish | queen angelfish | french angelfish | saltwater angelfish
+      Lionfish [1] | lion fish | red lionfish | turkeyfish
+      Stonefish [2]
+      Scorpionfish [3]
+      Triggerfish [3] | picasso triggerfish | clown triggerfish
+      Wrasse [3] | cleaner wrasse
+      Humphead wrasse [4] | napoleon wrasse | maori wrasse
+      Mandarinfish [4] | mandarin dragonet
+      Damselfish [3]
+      Goby [3]
+      Blenny [4]
+      Boxfish [3] | cowfish | trunkfish | yellow boxfish
+      Pufferfish [1] | puffer | blowfish | fugu | puffer fish
+      Porcupinefish [3] | porcupine fish | spiny puffer
+      Frogfish [4]
+      Moorish idol [3]
+      Hogfish [5]
+      Remora [3] | suckerfish | shark sucker
+      Wolffish [4] | wolf eel | atlantic wolffish | sea wolf
+      Lumpfish [4] | lumpsucker
+      Opah [4] | moonfish
+      Oarfish [3] | king of herrings
+      John Dory [4]
+      Rockfish [4] | pacific rockfish
+      Toadfish [5]
+      Sea robin [4] | searobin
+      Spadefish [5]
+      Lingcod [5]
+      Sablefish [5] | black cod
+      Mudskipper [3]
+    Deep-sea fish [3] | deep sea fish
+      Anglerfish [1] | angler fish | deep sea anglerfish
+      Viperfish [3]
+      Blobfish [2]
+      Fangtooth [3]
+      Lanternfish [4]
+      Barreleye [4] | barreleye fish | spookfish
+      Black swallower [5]
+      Black dragonfish [4] | dragonfish
+      Grenadier [5] | rattail
+      Orange roughy [4]
+      Stoplight loosejaw [5]
+      Tripod fish [5] | tripodfish
+      Snailfish [5]
+      Bristlemouth [5]
+      Marine hatchetfish [4] | deep-sea hatchetfish
+    Lamprey [3] | sea lamprey
+    Hagfish [3] | slime eel
+    Coelacanth [3]
+  Insect [1] | bug | insects
+    Beetle [1]
+      Ladybug [1] | ladybird | lady beetle | ladybird beetle
+      Dung beetle [2] | scarab | scarab beetle
+      Stag beetle [2]
+      Rhinoceros beetle [2] | rhino beetle
+      Hercules beetle [3]
+      Goliath beetle [3]
+      Atlas beetle [4]
+      Titan beetle [4]
+      Firefly [1] | lightning bug
+      Weevil [2] | boll weevil | rice weevil
+      June bug [2] | june beetle | may beetle | cockchafer
+      Japanese beetle [2]
+      Colorado potato beetle [3]
+      Click beetle [3]
+      Tiger beetle [3]
+      Ground beetle [3]
+      Bombardier beetle [3]
+      Longhorn beetle [3] | long-horned beetle
+      Jewel beetle [3] | metallic wood-boring beetle
+      Emerald ash borer [3]
+      Blister beetle [4]
+      Darkling beetle [3] | mealworm beetle | mealworm
+      Dermestid beetle [4] | carpet beetle | hide beetle
+      Diving beetle [3] | water beetle | predaceous diving beetle
+      Whirligig beetle [4]
+      Bark beetle [3] | pine beetle | mountain pine beetle
+      Leaf beetle [4]
+      Cucumber beetle [4]
+      Carrion beetle [4] | burying beetle | sexton beetle
+      Rove beetle [4] | devil's coach horse
+      Tortoise beetle [4] | golden tortoise beetle
+      Giraffe weevil [4]
+      Violin beetle [5]
+      Blue death-feigning beetle [5]
+      Soldier beetle [5]
+      Flour beetle [5]
+      Ironclad beetle [5]
+    Butterfly [1]
+      Monarch [1] | monarch butterfly
+      Swallowtail [2] | tiger swallowtail | eastern tiger swallowtail | black swallowtail
+      Painted lady [2]
+      Blue morpho [2] | morpho
+      Red admiral [3]
+      Cabbage white [3] | cabbage butterfly | small white
+      Viceroy [3]
+      Mourning cloak [3] | camberwell beauty
+      Peacock butterfly [3]
+      Birdwing [3] | queen alexandra's birdwing
+      Glasswing butterfly [3] | glasswing
+      Owl butterfly [4]
+      Zebra longwing [4]
+      Gulf fritillary [4]
+      Fritillary [4] | great spangled fritillary
+      Common buckeye [4] | buckeye
+      Question mark [4] | question mark butterfly
+      Comma [5] | comma butterfly
+      Hairstreak [4]
+      Skipper [4]
+      Small copper [5] | copper
+      Common blue [4] | blue butterfly
+      Karner blue [5]
+      Sulphur [4] | clouded sulphur | orange sulphur
+      Brimstone [4]
+      Malachite [5]
+      Julia butterfly [5]
+      Postman butterfly [5]
+      Queen butterfly [4]
+      Small tortoiseshell [4] | tortoiseshell butterfly
+      Apollo [5] | apollo butterfly
+      Purple emperor [5]
+    Moth [2]
+      Luna moth [1]
+      Atlas moth [2]
+      Sphinx moth [3] | hawk moth | hawkmoth | hummingbird moth
+      Death's-head hawkmoth [4] | deaths head moth
+      Cecropia moth [3]
+      Polyphemus moth [3]
+      Io moth [4]
+      Rosy maple moth [3]
+      Spongy moth [3] | gypsy moth | lymantria
+      Clothes moth [3]
+      Silk moth [2] | silkmoth | silkworm | domestic silk moth
+      Tiger moth [3] | garden tiger moth
+      Peppered moth [3]
+      Codling moth [4]
+      Comet moth [4] | madagascan moon moth
+      Hercules moth [4]
+      Emperor moth [4]
+      Underwing moth [4]
+      Owlet moth [5]
+      Cinnabar moth [4]
+      Indian meal moth [4] | pantry moth
+      Bogong moth [4]
+      Isabella tiger moth [3] | woolly bear | woolly bear caterpillar
+      Tobacco hornworm [4] | hornworm | carolina sphinx
+      Imperial moth [4]
+      Puss moth [4]
+    Ant [1]
+      Fire ant [1] | red ant
+        Red imported fire ant [2] | rifa
+      Carpenter ant [2]
+      Army ant [2]
+      Leafcutter ant [2] | leaf-cutter ant | leaf cutter ant
+      Bullet ant [2]
+      Weaver ant [3] | green ant
+      Bulldog ant [3] | bull ant
+      Honeypot ant [3] | honey ant
+      Trap-jaw ant [3]
+      Pharaoh ant [4]
+      Argentine ant [4]
+      Odorous house ant [4] | sugar ant
+      Black garden ant [3] | black ant | garden ant
+      Driver ant [4] | siafu
+      Jack jumper ant [5]
+      Turtle ant [5]
+      Crazy ant [4]
+      Harvester ant [3] | red harvester ant
+      Pavement ant [4]
+      Acrobat ant [5]
+      Dracula ant [5]
+    Bee [1]
+      Honeybee [1] | honey bee | western honey bee
+      Bumblebee [1] | bumble bee | humble bee
+      Carpenter bee [2]
+      Mason bee [3] | orchard mason bee
+      Sweat bee [3]
+      Leafcutter bee [3] | leafcutting bee
+      Killer bee [2] | africanized bee | africanized honey bee
+      Stingless bee [4]
+      Mining bee [4]
+      Cuckoo bee [5]
+      Orchid bee [4] | euglossine bee
+      Squash bee [5]
+      Wallace's giant bee [5]
+      Digger bee [5]
+      Plasterer bee [5]
+    Wasp [1]
+      Yellowjacket [1] | yellow jacket
+      Hornet [1] | european hornet
+      Asian giant hornet [2] | murder hornet | giant hornet
+      Paper wasp [2]
+      Bald-faced hornet [3] | baldfaced hornet
+      Mud dauber [2] | dirt dauber
+      Tarantula hawk [3]
+      Cicada killer [3]
+      Velvet ant [3] | cow killer
+      Ichneumon wasp [4] | ichneumon
+      Fig wasp [4]
+      Gall wasp [4]
+      Emerald cockroach wasp [4] | jewel wasp
+      Potter wasp [4]
+      Spider wasp [4]
+      Sand wasp [5]
+      Fairyfly [5]
+      Braconid wasp [5]
+    Fly [2] | flies
+      Housefly [1] | house fly
+      Mosquito [1] | mozzie | skeeter | mosquitoe
+      Fruit fly [1] | drosophila | vinegar fly
+      Horsefly [2] | horse fly | gadfly
+      Deer fly [3]
+      Blowfly [2] | blow fly | greenbottle
+      Botfly [3] | bot fly
+      Tsetse fly [2] | tsetse | tse tse fly
+      Crane fly [2]
+      Hoverfly [3] | hover fly | flower fly | syrphid fly
+      Robber fly [3]
+      Sand fly [3] | sandfly
+      Black fly [3] | blackfly
+      Gnat [2] | fungus gnat
+      Midge [3] | no-see-um | biting midge | chironomid
+      Stable fly [4]
+      Flesh fly [4]
+      Drain fly [4] | moth fly
+      Bee fly [4]
+      Stalk-eyed fly [4]
+      Screwworm fly [4] | screwworm
+      Phorid fly [5] | scuttle fly
+      Tachinid fly [5]
+      Lovebug [4] | love bug | march fly
+    Dragonfly [1] | dragon fly | darning needle | mosquito hawk
+      Darner [3] | common green darner | green darner
+      Skimmer [3] | common whitetail | twelve-spotted skimmer
+      Clubtail [4]
+      Meadowhawk [4]
+      Emperor dragonfly [4] | blue emperor
+      Globe skimmer [4] | wandering glider
+      Petaltail [5]
+      Spiketail [5]
+    Damselfly [2] | damsel fly
+    Grasshopper [1]
+      Locust [1] | desert locust | migratory locust
+      Lubber grasshopper [3] | eastern lubber | lubber
+      Differential grasshopper [5]
+      Painted grasshopper [4] | rainbow grasshopper
+      Pygmy grasshopper [5] | groundhopper
+    Cricket [1]
+      House cricket [2]
+      Field cricket [2]
+      Mole cricket [3]
+      Camel cricket [3] | cave cricket | spider cricket | spricket
+      Jerusalem cricket [3] | potato bug | child of the earth
+      Weta [4] | giant weta
+      Katydid [2] | bush cricket | long-horned grasshopper
+      Tree cricket [5] | snowy tree cricket | thermometer cricket
+      Mormon cricket [4]
+      Wood cricket [5]
+      Ant cricket [5]
+    Cockroach [1] | roach
+      American cockroach [1] | palmetto bug
+      German cockroach [2]
+      Oriental cockroach [3]
+      Madagascar hissing cockroach [2] | hissing cockroach
+      Dubia roach [4] | orange-spotted roach | dubia
+      Brown-banded cockroach [4]
+      Smoky brown cockroach [4]
+      Death's head cockroach [5]
+      Rhinoceros cockroach [5] | giant burrowing cockroach
+      Australian cockroach [4]
+      Asian cockroach [5]
+      Surinam cockroach [5]
+    Termite [2] | white ant
+      Subterranean termite [3] | eastern subterranean termite
+      Drywood termite [4]
+      Formosan termite [4]
+      Dampwood termite [4]
+      Cathedral termite [5] | magnetic termite | mound-building termite
+    Mantis [1] | praying mantis | mantid | preying mantis | praying mantid
+      Chinese mantis [3]
+      European mantis [3]
+      Orchid mantis [2]
+      Ghost mantis [4]
+      Dead leaf mantis [4]
+      Spiny flower mantis [4]
+      Devil's flower mantis [4]
+      Carolina mantis [4]
+      Giant shield mantis [5]
+      Unicorn mantis [5]
+      Wandering violin mantis [5] | violin mantis
+    Stick insect [2] | walking stick | stick bug | phasmid
+    Leaf insect [3] | walking leaf
+    Lord Howe Island stick insect [5] | tree lobster
+    True bug [3] | hemiptera
+      Cicada [1] | periodical cicada | 17-year cicada
+      Stink bug [1] | brown marmorated stink bug | shield bug
+      Aphid [2] | greenfly | plant louse
+      Bed bug [1] | bedbug
+      Water strider [2] | pond skater | water skimmer | jesus bug
+      Assassin bug [2] | kissing bug | wheel bug
+      Giant water bug [3] | toe-biter | electric light bug | water bug
+      Water boatman [3]
+      Backswimmer [4]
+      Leafhopper [3]
+      Spotted lanternfly [3] | lanternfly | lantern fly
+      Planthopper [4]
+      Treehopper [4] | thorn bug
+      Spittlebug [4] | froghopper
+      Whitefly [3]
+      Mealybug [3]
+      Scale insect [4] | scale
+      Cochineal [4]
+      Squash bug [4]
+      Milkweed bug [4]
+      Boxelder bug [3] | box elder bug
+      Chinch bug [5]
+      Lygus bug [5]
+      Ambush bug [5]
+    Flea [2] | cat flea | dog flea
+    Louse [2] | lice | head louse | body louse | crab louse
+    Earwig [2] | pincher bug
+    Silverfish [2]
+    Firebrat [5]
+    Mayfly [2]
+    Stonefly [4]
+    Caddisfly [4] | caddis fly | caddisworm
+    Lacewing [3] | green lacewing
+    Antlion [3] | doodlebug
+    Dobsonfly [4] | hellgrammite
+    Owlfly [5]
+    Scorpionfly [4] | scorpion fly
+    Thrips [4] | thunderfly | thunderbug
+    Booklouse [4] | book lice | psocid
+    Webspinner [5] | embiid
+    Snakefly [5]
+    Alderfly [5]
+    Rock crawler [5] | ice crawler | grylloblattid
+    Gladiator [5] | heelwalker | mantophasmid
+    Zorapteran [5] | angel insect
+  Arachnid [2] | arachnids
+    Spider [1]
+      Tarantula [1]
+        Goliath birdeater [2] | goliath bird-eating spider | goliath tarantula
+        Mexican redknee tarantula [2] | red knee tarantula | mexican red-kneed tarantula
+        Chilean rose tarantula [3] | rose hair tarantula
+        Pinktoe tarantula [4] | pink toe
+        Cobalt blue tarantula [4]
+        Greenbottle blue tarantula [4] | gbb
+        Gooty sapphire [4] | gooty sapphire ornamental | peacock tarantula
+        Texas brown tarantula [4]
+        Antilles pinktoe [5]
+        Brazilian black tarantula [5]
+        Curly hair tarantula [4]
+        Chaco golden knee [5]
+      Black widow [1] | widow spider | southern black widow
+      Brown widow [4]
+      Redback spider [3] | redback | red-back spider
+      Brown recluse [1] | fiddleback | violin spider
+      Wolf spider [1]
+      Jumping spider [1] | jumper | salticid
+      Peacock spider [3]
+      Zebra spider [4]
+      Orb weaver [2] | orb-weaver | garden spider | orb weaver spider
+      Golden orb-weaver [3] | golden silk orb-weaver | banana spider
+      Yellow garden spider [3] | writing spider | argiope
+      Spiny orb-weaver [4] | spiny-backed orb weaver
+      Darwin's bark spider [5]
+      Funnel-web spider [2] | sydney funnel-web | funnel web
+      Huntsman spider [2] | huntsman | giant crab spider
+      Cellar spider [2] | daddy longlegs spider | daddy long legs spider
+      Trapdoor spider [2]
+      Crab spider [3] | flower crab spider
+      Brazilian wandering spider [2] | armed spider | phoneutria
+      Fishing spider [3] | dock spider
+      Nursery web spider [4]
+      Diving bell spider [4] | water spider
+      Bolas spider [5]
+      Sac spider [4] | yellow sac spider
+      Hobo spider [4]
+      Six-eyed sand spider [4] | sicarius
+      Ogre-faced spider [4] | net-casting spider
+      Mouse spider [4]
+      Bird-dropping spider [5]
+      Spitting spider [5]
+      Assassin spider [5] | pelican spider
+      Ant-mimic spider [5]
+      Woodlouse spider [4]
+      Purseweb spider [5]
+      Ladybird spider [5]
+      Cobweb spider [4] | american house spider | comb-footed spider
+      Giant house spider [4]
+      Lynx spider [4] | green lynx spider
+      Grass spider [4] | funnel weaver
+      Money spider [5] | sheetweb spider | dwarf spider
+    Scorpion [1]
+      Emperor scorpion [1]
+      Deathstalker [2] | death stalker | israeli yellow scorpion
+      Bark scorpion [2] | arizona bark scorpion
+      Fat-tailed scorpion [3] | androctonus
+      Asian forest scorpion [4]
+      Striped bark scorpion [4]
+      Giant hairy scorpion [3] | desert hairy scorpion
+      Brazilian yellow scorpion [5]
+      Flat rock scorpion [5]
+    Tick [1]
+      Deer tick [1] | black-legged tick | blacklegged tick | lyme tick
+      American dog tick [2] | dog tick | wood tick
+      Lone star tick [2]
+      Brown dog tick [3]
+      Castor bean tick [5]
+      Gulf Coast tick [5]
+    Mite [2]
+      Dust mite [1] | house dust mite
+      Chigger [2] | red bug | harvest mite
+      Spider mite [3] | red spider mite
+      Red velvet mite [3] | velvet mite
+      Scabies mite [3] | itch mite
+      Varroa mite [3] | varroa
+      Demodex mite [3] | eyelash mite | face mite
+      Clover mite [4]
+      Bird mite [5]
+    Harvestman [2] | daddy longlegs | daddy long-legs | harvestmen
+    Camel spider [2] | sun spider | wind scorpion | solifugid | solpugid
+    Whip scorpion [3] | vinegaroon | uropygid
+    Whip spider [3] | tailless whip scorpion | amblypygid
+    Pseudoscorpion [3] | book scorpion | false scorpion
+    Hooded tickspider [5] | ricinulid
+    Microwhip scorpion [5] | palpigrade
+  Crustacean [2] | crustaceans
+    Crab [1]
+      Blue crab [1] | atlantic blue crab | chesapeake blue crab
+      Dungeness crab [2]
+      King crab [1] | red king crab | alaskan king crab
+      Snow crab [2] | opilio | queen crab
+      Hermit crab [1]
+      Fiddler crab [2]
+      Coconut crab [2] | robber crab
+      Japanese spider crab [2] | spider crab
+      Stone crab [3] | florida stone crab
+      Ghost crab [3]
+      Mud crab [3] | mangrove crab
+      Christmas Island red crab [3] | red crab
+      Sally Lightfoot crab [4] | sally lightfoot
+      Yeti crab [4]
+      Decorator crab [4]
+      Pea crab [5]
+      Boxer crab [5] | pom-pom crab
+      Green crab [3] | european green crab | shore crab
+      Jonah crab [4]
+      Rock crab [4]
+      Halloween crab [4] | halloween moon crab
+      Vampire crab [4]
+      Porcelain crab [4]
+      Sponge crab [5]
+      Mitten crab [4] | chinese mitten crab
+      Tasmanian giant crab [5] | giant crab
+      Land crab [4] | blue land crab
+    Lobster [1]
+      American lobster [1] | maine lobster
+      European lobster [3]
+      Spiny lobster [2] | rock lobster | langouste
+      Slipper lobster [3] | shovel-nosed lobster | moreton bay bug | bay bug
+      Squat lobster [4]
+      Norway lobster [3] | langoustine | scampi | dublin bay prawn
+      Reef lobster [5]
+    Shrimp [1] | prawn
+      Mantis shrimp [1] | stomatopod | peacock mantis shrimp
+      Pistol shrimp [2] | snapping shrimp
+      Cleaner shrimp [3]
+      Brine shrimp [2] | sea monkey | sea-monkey | artemia
+      Cherry shrimp [3] | red cherry shrimp
+      Ghost shrimp [3] | glass shrimp
+      Amano shrimp [4]
+      Tiger prawn [3] | black tiger shrimp | giant tiger prawn
+      White shrimp [4]
+      Pink shrimp [4]
+      Harlequin shrimp [4]
+      Peppermint shrimp [4]
+      Bumblebee shrimp [5]
+      Fairy shrimp [3]
+      Tadpole shrimp [4] | triops
+      Skeleton shrimp [5]
+      Giant freshwater prawn [4] | malaysian prawn
+      Banded coral shrimp [4] | coral banded shrimp
+      Opossum shrimp [5] | mysid
+    Crayfish [1] | crawfish | crawdad | mudbug
+      Red swamp crayfish [3]
+      Signal crayfish [4]
+      Marbled crayfish [4] | marmorkrebs
+      Yabby [4]
+      Marron [5]
+      Tasmanian giant freshwater crayfish [5]
+      Electric blue crayfish [4] | blue crayfish
+      Rusty crayfish [4]
+    Krill [1] | antarctic krill
+    Barnacle [2] | goose barnacle | acorn barnacle
+    Woodlouse [2] | woodlice | pill bug | pillbug | roly-poly | rolly polly | sowbug | slater
+    Giant isopod [3]
+    Copepod [3]
+    Water flea [4] | daphnia
+    Amphipod [4] | scud | sand hopper | beach hopper | sand flea
+    Tongue-eating louse [4]
+    Ostracod [5] | seed shrimp
+  Mollusk [2] | mollusc | mollusks | molluscs
+    Snail [1]
+      Garden snail [1] | brown garden snail | escargot
+      Giant African land snail [2] | giant african snail
+      Apple snail [3] | mystery snail
+      Roman snail [4] | burgundy snail
+      Cone snail [2] | cone shell
+      Conch [2] | queen conch
+      Whelk [3]
+      Periwinkle [3] | winkle
+      Abalone [3] | paua | ormer
+      Limpet [3]
+      Nerite snail [4] | nerite
+      Ramshorn snail [4] | ramshorn
+      Pond snail [4]
+      Cowrie [4] | cowry
+      Moon snail [4]
+      Murex [5]
+      Volute [5]
+      Scaly-foot gastropod [5] | scaly-foot snail
+      Assassin snail [4]
+      Malaysian trumpet snail [5] | trumpet snail
+      Florida tree snail [5] | liguus
+    Slug [1]
+      Banana slug [2]
+      Leopard slug [3] | great grey slug
+      Garden slug [3] | grey field slug
+      Red slug [4] | european red slug
+      Spanish slug [5]
+    Sea slug [2]
+      Nudibranch [1]
+      Blue dragon [2] | blue glaucus | sea swallow | glaucus atlanticus
+      Spanish dancer [3]
+      Sea hare [3] | aplysia
+      Sea bunny [4]
+      Lettuce sea slug [4] | lettuce slug
+      Sea butterfly [4] | pteropod
+      Sea angel [4] | clione
+      Leaf sheep [4] | costasiella
+      Eastern emerald elysia [5] | solar-powered sea slug | elysia chlorotica
+    Octopus [1] | octopi | octopuses | octopodes
+      Common octopus [2]
+      Giant Pacific octopus [2] | giant octopus
+      Blue-ringed octopus [1]
+      Mimic octopus [2]
+      Dumbo octopus [2]
+      Coconut octopus [3] | veined octopus
+      Blanket octopus [4]
+      Glass octopus [4]
+      Seven-arm octopus [5]
+      Wunderpus [5]
+      Day octopus [5] | big blue octopus
+      Caribbean reef octopus [4]
+      Larger Pacific striped octopus [5]
+      Argonaut [4] | paper nautilus
+    Squid [1]
+      Giant squid [1]
+      Colossal squid [2]
+      Humboldt squid [3] | jumbo squid | red devil
+      Vampire squid [2]
+      Bobtail squid [3] | dumpling squid
+      Firefly squid [3] | hotaru-ika
+      Bigfin squid [4]
+      Glass squid [4]
+      Strawberry squid [4] | cock-eyed squid
+      Market squid [4] | california market squid | opalescent inshore squid
+      Flying squid [4]
+      Bigfin reef squid [4] | reef squid
+    Cuttlefish [2] | cuttle
+      Common cuttlefish [3] | european cuttlefish
+      Flamboyant cuttlefish [2]
+      Giant cuttlefish [3] | australian giant cuttlefish
+      Pharaoh cuttlefish [4]
+      Dwarf cuttlefish [5]
+      Broadclub cuttlefish [5]
+    Nautilus [2] | chambered nautilus | pearly nautilus
+    Ammonite [3]
+    Clam [1]
+      Giant clam [1]
+      Geoduck [2] | gooey duck | gweduck
+      Quahog [3] | hard clam | littleneck | cherrystone
+      Razor clam [2] | razor shell
+      Soft-shell clam [3] | steamer clam | steamer
+      Surf clam [4]
+      Cockle [3]
+      Manila clam [4]
+      Ocean quahog [5]
+      Venus clam [5]
+    Oyster [1]
+      Pacific oyster [3]
+      Eastern oyster [3] | atlantic oyster | american oyster
+      Pearl oyster [2]
+      Olympia oyster [5]
+      Sydney rock oyster [4] | rock oyster
+      European flat oyster [4] | flat oyster | belon
+    Mussel [1]
+      Blue mussel [2]
+      Zebra mussel [2]
+      Green-lipped mussel [3]
+      Quagga mussel [4]
+      Freshwater pearl mussel [4]
+      California mussel [5]
+    Scallop [1] | bay scallop | sea scallop | queen scallop
+    Shipworm [4] | teredo
+    Chiton [3]
+    Tusk shell [5] | tooth shell | scaphopod
+  Cnidarian [3] | cnidaria | coelenterate
+    Jellyfish [1] | jelly | sea jelly
+      Moon jellyfish [1] | moon jelly
+      Box jellyfish [1] | sea wasp
+      Lion's mane jellyfish [2] | lion's mane | lions mane
+      Irukandji jellyfish [3] | irukandji
+      Portuguese man o' war [1] | man o war | man of war | man-of-war | bluebottle
+      Immortal jellyfish [2] | turritopsis
+      Sea nettle [3] | atlantic sea nettle
+      Upside-down jellyfish [3] | cassiopea
+      Fried egg jellyfish [3] | egg-yolk jellyfish
+      Cannonball jellyfish [4] | cabbagehead
+      Crystal jelly [4] | aequorea
+      Mauve stinger [4]
+      Barrel jellyfish [4]
+      Pacific sea nettle [4]
+      Nomura's jellyfish [4] | echizen kurage
+      Spotted lagoon jelly [5]
+      Atolla jellyfish [5] | atolla
+      Flower hat jelly [5]
+      Blue blubber jellyfish [5] | blue blubber
+      By-the-wind sailor [4] | velella
+      Stalked jellyfish [5]
+    Coral [1]
+      Brain coral [1]
+      Staghorn coral [2]
+      Elkhorn coral [2]
+      Mushroom coral [3]
+      Fire coral [3]
+      Sea fan [3] | gorgonian
+      Soft coral [3]
+      Black coral [4]
+      Pillar coral [4]
+      Bubble coral [4]
+      Table coral [4]
+      Lettuce coral [5]
+      Organ pipe coral [5]
+      Blue coral [5]
+      Torch coral [4]
+      Hammer coral [5]
+      Leather coral [5]
+      Red coral [4] | precious coral
+    Sea anemone [1] | anemone
+      Giant green anemone [3]
+      Magnificent sea anemone [4] | ritteri anemone
+      Bubble-tip anemone [3]
+      Carpet anemone [4]
+      Plumose anemone [5]
+      Beadlet anemone [4]
+      Tube anemone [4]
+    Hydra [3]
+    Sea pen [4]
+  Echinoderm [3] | echinoderms
+    Starfish [1] | sea star
+      Crown-of-thorns starfish [2] | crown of thorns
+      Sunflower sea star [3] | sunflower starfish
+      Brittle star [2] | serpent star | ophiuroid
+      Basket star [4]
+      Cushion star [4]
+      Chocolate chip sea star [4]
+      Blue sea star [3] | blue linckia
+      Common starfish [3]
+      Ochre sea star [4] | purple sea star
+      Bat star [5]
+      Leather star [5]
+      Royal starfish [5]
+      Sea daisy [5]
+    Sea urchin [1] | urchin
+      Sand dollar [1]
+      Purple sea urchin [3]
+      Red sea urchin [4]
+      Long-spined sea urchin [4] | diadema
+      Slate pencil urchin [4] | pencil urchin
+      Fire urchin [4]
+      Flower urchin [4]
+      Heart urchin [5] | sea potato
+    Sea cucumber [1] | trepang | beche-de-mer
+      Sea pig [3] | scotoplanes
+      Sea apple [4]
+      Leopard sea cucumber [5]
+    Sea lily [3] | crinoid | feather star
+  Worm [2] | worms
+    Earthworm [1] | nightcrawler | night crawler | angleworm
+      Common earthworm [2]
+      Red wiggler [2] | redworm | tiger worm
+      Giant Gippsland earthworm [4]
+      Jumping worm [4] | crazy worm | asian jumping worm
+    Leech [1] | medicinal leech
+    Flatworm [2] | planarian | planaria | marine flatworm
+    Tapeworm [2]
+    Roundworm [2] | nematode
+    Hookworm [3]
+    Pinworm [3] | threadworm
+    Heartworm [3]
+    Guinea worm [4]
+    Fluke [3] | liver fluke | trematode
+    Bristle worm [3] | polychaete | fireworm
+    Bobbit worm [3]
+    Christmas tree worm [3]
+    Feather duster worm [3] | fan worm
+    Lugworm [4]
+    Ragworm [4] | clam worm | sandworm
+    Ribbon worm [4] | nemertean
+    Velvet worm [3] | onychophoran
+    Arrow worm [5] | chaetognath
+    Peanut worm [5] | sipunculid
+    Spoon worm [5] | penis fish | echiuran
+    Acorn worm [5]
+    Horsehair worm [4] | gordian worm | horsehair snake
+    Giant tube worm [3] | riftia
+    Pompeii worm [4]
+    Zombie worm [5] | osedax
+  Sponge [3] | sea sponge | porifera
+    Barrel sponge [3] | giant barrel sponge
+    Glass sponge [4] | venus' flower basket
+    Bath sponge [3]
+    Tube sponge [4]
+    Vase sponge [5]
+    Carnivorous sponge [5]
+    Boring sponge [5]
+  Myriapod [4] | myriapods
+    Centipede [1]
+      House centipede [2]
+      Giant centipede [2] | amazonian giant centipede | peruvian giant yellowleg
+      Stone centipede [4]
+      Soil centipede [4]
+    Millipede [1]
+      Giant African millipede [2]
+      Pill millipede [3]
+      Flat-backed millipede [4]
+      Illacme plenipes [5] | illacme
+      Bristly millipede [5]
+    Symphylan [5] | garden centipede
+    Pauropod [5]
+  Invertebrate [3] | invertebrates | other invertebrate
+    Horseshoe crab [2]
+    Sea spider [4] | pycnogonid
+    Trilobite [3]
+    Springtail [3] | snow flea | collembola
+    Tardigrade [2] | water bear | moss piglet
+    Comb jelly [3] | ctenophore | sea gooseberry
+    Rotifer [4]
+    Sea squirt [3] | tunicate | ascidian
+    Lancelet [5] | amphioxus
+    Bryozoan [5] | moss animal
+    Brachiopod [5] | lamp shell
